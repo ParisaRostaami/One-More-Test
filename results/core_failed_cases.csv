@@ -1,0 +1,47 @@
+task,rho,lam,pid,y,error,seeds_wrong,mean_tests,typical_path,full_panel_lr_p,full_panel_also_wrong,b3_also_wrong
+breast_cancer,1.0,0.1,13,1,missed disease (FN),2,2.6666666666666665,area > concave points > radius > texture > smoothness,0.5953348283917422,False,False
+breast_cancer,1.0,0.1,38,1,missed disease (FN),2,1.0,concave points,0.6351949681228181,False,True
+breast_cancer,1.0,0.1,40,1,missed disease (FN),3,2.3333333333333335,perimeter > concavity,0.069306797959246,True,True
+breast_cancer,1.0,0.1,41,1,missed disease (FN),2,1.6666666666666667,concave points > perimeter,0.739107533894507,False,True
+breast_cancer,1.0,0.1,73,1,missed disease (FN),3,3.6666666666666665,area > concavity > texture,0.0502011577965362,True,True
+breast_cancer,1.0,0.1,81,0,false alarm (FP),2,2.6666666666666665,concave points > perimeter > texture > compactness > radius,0.4075147560599528,False,False
+breast_cancer,1.0,0.1,126,1,missed disease (FN),3,2.6666666666666665,perimeter > concavity > area,0.9494479033441237,False,False
+breast_cancer,1.0,0.1,135,1,missed disease (FN),3,1.6666666666666667,area > concave points,0.11321779682990163,True,True
+breast_cancer,1.0,0.1,146,1,missed disease (FN),2,2.6666666666666665,area > concave points > radius,0.5456772871970963,False,True
+breast_cancer,1.0,0.1,261,1,missed disease (FN),2,1.0,concave points,0.9169101132646115,False,True
+breast_cancer,1.0,0.1,263,1,missed disease (FN),3,2.0,perimeter > concavity,0.2451302888194554,True,True
+breast_cancer,1.0,0.1,290,0,false alarm (FP),3,2.3333333333333335,area,0.00016879066723386664,False,False
+breast_cancer,1.0,0.1,291,0,false alarm (FP),2,4.666666666666667,concave points > perimeter > texture > compactness > radius > area > concavity,0.4544713363703396,False,False
+breast_cancer,1.0,0.1,297,1,missed disease (FN),3,1.6666666666666667,perimeter > concavity,0.0020305221417277666,True,True
+breast_cancer,1.0,0.1,340,0,false alarm (FP),2,7.666666666666667,perimeter > concavity > radius > fractal dimension > area > texture > compactness > smoothness > symmetry > concave points,0.2814556883938622,False,False
+breast_cancer,1.0,0.1,363,0,false alarm (FP),2,7.333333333333333,perimeter > concavity > area,0.4898524744475226,False,False
+breast_cancer,1.0,0.1,385,1,missed disease (FN),3,3.6666666666666665,perimeter > concavity,0.8323900618330349,False,False
+breast_cancer,1.0,0.1,413,0,false alarm (FP),2,3.3333333333333335,perimeter > concavity > area,0.5984725043512809,True,True
+breast_cancer,1.0,0.1,414,1,missed disease (FN),2,1.3333333333333333,concave points,0.9180021508945604,False,True
+breast_cancer,1.0,0.1,489,1,missed disease (FN),2,2.6666666666666665,concave points > perimeter > texture > area,0.6706005652102691,False,False
+breast_cancer,1.0,0.1,491,0,false alarm (FP),2,1.6666666666666667,perimeter,0.2022441213116767,False,False
+breast_cancer,1.0,0.1,541,0,false alarm (FP),3,3.0,area > concavity > texture,0.6445601852557611,True,True
+breast_cancer,5.0,0.1,40,1,missed disease (FN),3,2.6666666666666665,perimeter > concavity,0.069306797959246,True,True
+breast_cancer,5.0,0.1,41,1,missed disease (FN),3,1.0,perimeter,0.739107533894507,False,False
+breast_cancer,5.0,0.1,44,1,missed disease (FN),2,2.6666666666666665,area > concave points > texture > radius > concavity,0.8966684534669397,False,False
+breast_cancer,5.0,0.1,73,1,missed disease (FN),3,5.0,texture > concave points > radius > area,0.0502011577965362,True,True
+breast_cancer,5.0,0.1,89,0,false alarm (FP),2,4.0,area > texture,0.34081898867566607,True,True
+breast_cancer,5.0,0.1,126,1,missed disease (FN),3,3.0,perimeter > concavity > radius > compactness,0.9494479033441237,False,False
+breast_cancer,5.0,0.1,128,0,false alarm (FP),2,5.666666666666667,texture > concave points > area,0.09855444903943857,False,False
+breast_cancer,5.0,0.1,135,1,missed disease (FN),3,1.6666666666666667,area > concave points,0.11321779682990163,True,True
+breast_cancer,5.0,0.1,146,1,missed disease (FN),2,6.666666666666667,area > concave points > texture > concavity > radius > perimeter > fractal dimension > smoothness > symmetry,0.5456772871970963,False,False
+breast_cancer,5.0,0.1,157,0,false alarm (FP),3,2.0,radius,0.35659623817103586,True,True
+breast_cancer,5.0,0.1,225,0,false alarm (FP),2,1.6666666666666667,texture > concave points,0.3300545537655228,True,True
+breast_cancer,5.0,0.1,263,1,missed disease (FN),3,4.333333333333333,perimeter > concavity > compactness,0.2451302888194554,False,False
+breast_cancer,5.0,0.1,290,0,false alarm (FP),2,3.0,texture > concave points,0.00016879066723386664,False,False
+breast_cancer,5.0,0.1,291,0,false alarm (FP),2,6.0,perimeter > texture > concavity > radius > concave points > area > compactness > fractal dimension > symmetry > smoothness,0.4544713363703396,True,True
+breast_cancer,5.0,0.1,297,1,missed disease (FN),3,2.0,perimeter > concavity,0.0020305221417277666,True,True
+breast_cancer,5.0,0.1,340,0,false alarm (FP),3,5.666666666666667,perimeter > concavity > radius > concave points > area > compactness,0.2814556883938622,True,True
+breast_cancer,5.0,0.1,363,0,false alarm (FP),2,4.333333333333333,perimeter > radius,0.4898524744475226,True,True
+breast_cancer,5.0,0.1,375,0,false alarm (FP),2,4.0,perimeter > texture > concavity > radius > concave points > area > compactness > fractal dimension > smoothness,0.0557309912672156,False,False
+breast_cancer,5.0,0.1,379,1,missed disease (FN),3,1.3333333333333333,perimeter > radius,0.9938351698433442,False,False
+breast_cancer,5.0,0.1,413,0,false alarm (FP),3,5.333333333333333,perimeter > concavity > radius > compactness > concave points > area > symmetry > texture,0.5984725043512809,True,True
+breast_cancer,5.0,0.1,414,1,missed disease (FN),2,2.0,perimeter > texture,0.9180021508945604,False,True
+breast_cancer,5.0,0.1,421,0,false alarm (FP),3,2.3333333333333335,perimeter > radius,0.1576817186934613,False,True
+breast_cancer,5.0,0.1,491,0,false alarm (FP),3,1.6666666666666667,perimeter > radius,0.2022441213116767,True,True
+breast_cancer,5.0,0.1,541,0,false alarm (FP),3,3.6666666666666665,texture > concavity > perimeter,0.6445601852557611,True,True

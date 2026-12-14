@@ -1,0 +1,25 @@
+task,rho,lam,method,n_tests,share
+heart:cleveland,1.0,0.1,PPO,0,0.7865786578657866
+heart:cleveland,1.0,0.1,PPO,1,0.16501650165016502
+heart:cleveland,1.0,0.1,PPO,2,0.028602860286028604
+heart:cleveland,1.0,0.1,PPO,3,0.009900990099009901
+heart:cleveland,1.0,0.1,PPO,4,0.005500550055005501
+heart:cleveland,1.0,0.1,PPO,5,0.0044004400440044
+heart:cleveland,1.0,0.1,B3 (tau chosen on validation),0,0.7293729372937293
+heart:cleveland,1.0,0.1,B3 (tau chosen on validation),1,0.1111111111111111
+heart:cleveland,1.0,0.1,B3 (tau chosen on validation),2,0.050605060506050605
+heart:cleveland,1.0,0.1,B3 (tau chosen on validation),3,0.0231023102310231
+heart:cleveland,1.0,0.1,B3 (tau chosen on validation),4,0.020902090209020903
+heart:cleveland,1.0,0.1,B3 (tau chosen on validation),5,0.06490649064906491
+heart:cleveland,5.0,0.1,PPO,0,0.7282728272827282
+heart:cleveland,5.0,0.1,PPO,1,0.1771177117711771
+heart:cleveland,5.0,0.1,PPO,2,0.058305830583058306
+heart:cleveland,5.0,0.1,PPO,3,0.025302530253025302
+heart:cleveland,5.0,0.1,PPO,4,0.006600660066006601
+heart:cleveland,5.0,0.1,PPO,5,0.0044004400440044
+heart:cleveland,5.0,0.1,B3 (tau chosen on validation),0,0.6842684268426843
+heart:cleveland,5.0,0.1,B3 (tau chosen on validation),1,0.11661166116611661
+heart:cleveland,5.0,0.1,B3 (tau chosen on validation),2,0.0539053905390539
+heart:cleveland,5.0,0.1,B3 (tau chosen on validation),3,0.0242024202420242
+heart:cleveland,5.0,0.1,B3 (tau chosen on validation),4,0.013201320132013201
+heart:cleveland,5.0,0.1,B3 (tau chosen on validation),5,0.1078107810781078

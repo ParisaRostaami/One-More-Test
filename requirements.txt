@@ -1,0 +1,14 @@
+# Versions used to produce the reported results (Python 3.11).
+# Newer minor versions should work; exact pins make the numbers reproducible.
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+imageio==2.37.3
+joblib==1.5.3
+gymnasium==1.3.0
+torch==2.14.0
+stable-baselines3==2.9.0
+sb3-contrib==2.9.0
+pytest

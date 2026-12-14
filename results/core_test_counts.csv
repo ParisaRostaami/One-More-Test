@@ -1,0 +1,40 @@
+task,rho,lam,method,n_tests,share
+breast_cancer,1.0,0.1,PPO,1,0.6467486818980668
+breast_cancer,1.0,0.1,PPO,2,0.23550087873462214
+breast_cancer,1.0,0.1,PPO,3,0.06444053895723492
+breast_cancer,1.0,0.1,PPO,4,0.022261277094317515
+breast_cancer,1.0,0.1,PPO,5,0.013473930872876391
+breast_cancer,1.0,0.1,PPO,6,0.005858230814294083
+breast_cancer,1.0,0.1,PPO,7,0.004100761570005858
+breast_cancer,1.0,0.1,PPO,8,0.0023432923257176333
+breast_cancer,1.0,0.1,PPO,9,0.0023432923257176333
+breast_cancer,1.0,0.1,PPO,10,0.0029291154071470417
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),1,0.7662565905096661
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),2,0.09958992384299942
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),3,0.046280023432923256
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),4,0.012302284710017574
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),5,0.007615700058582308
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),6,0.0046865846514352666
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),7,0.006444053895723492
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),9,0.0046865846514352666
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),10,0.05213825424721734
+breast_cancer,5.0,0.1,PPO,1,0.5084944346807264
+breast_cancer,5.0,0.1,PPO,2,0.28295254833040423
+breast_cancer,5.0,0.1,PPO,3,0.09607498535442296
+breast_cancer,5.0,0.1,PPO,4,0.04452255418863503
+breast_cancer,5.0,0.1,PPO,5,0.02401874633860574
+breast_cancer,5.0,0.1,PPO,6,0.016403046280023433
+breast_cancer,5.0,0.1,PPO,7,0.007615700058582308
+breast_cancer,5.0,0.1,PPO,8,0.007029876977152899
+breast_cancer,5.0,0.1,PPO,9,0.005272407732864675
+breast_cancer,5.0,0.1,PPO,10,0.007615700058582308
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),1,0.6151142355008787
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),2,0.14821323960164032
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),3,0.07674282366725249
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),4,0.015817223198594025
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),5,0.013473930872876391
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),6,0.011716461628588167
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),7,0.005858230814294083
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),8,0.004100761570005858
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),9,0.006444053895723492
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),10,0.10251903925014645

@@ -1,0 +1,3381 @@
+method,seed,pid,ret
+Q-learning (eps floor 0.1),0,237,-0.06000000000000001
+Q-learning (eps floor 0.1),0,226,-0.04000000000000001
+Q-learning (eps floor 0.1),0,67,-0.04000000000000001
+Q-learning (eps floor 0.1),0,174,-0.06000000000000001
+Q-learning (eps floor 0.1),0,102,-0.06000000000000001
+Q-learning (eps floor 0.1),0,183,-0.06000000000000001
+Q-learning (eps floor 0.1),0,82,-0.04000000000000001
+Q-learning (eps floor 0.1),0,369,-0.06000000000000001
+Q-learning (eps floor 0.1),0,50,-0.08000000000000002
+Q-learning (eps floor 0.1),0,138,-0.08000000000000002
+Q-learning (eps floor 0.1),0,187,-0.04000000000000001
+Q-learning (eps floor 0.1),0,462,-0.04000000000000001
+Q-learning (eps floor 0.1),0,179,-0.06000000000000001
+Q-learning (eps floor 0.1),0,35,-0.04000000000000001
+Q-learning (eps floor 0.1),0,378,-0.06000000000000001
+Q-learning (eps floor 0.1),0,502,-0.06000000000000001
+Q-learning (eps floor 0.1),0,152,-0.04000000000000001
+Q-learning (eps floor 0.1),0,171,-0.06000000000000001
+Q-learning (eps floor 0.1),0,14,-0.08000000000000002
+Q-learning (eps floor 0.1),0,23,-0.06000000000000001
+Q-learning (eps floor 0.1),0,243,-0.04000000000000001
+Q-learning (eps floor 0.1),0,445,-0.04000000000000001
+Q-learning (eps floor 0.1),0,139,-0.04000000000000001
+Q-learning (eps floor 0.1),0,247,-0.06000000000000001
+Q-learning (eps floor 0.1),0,271,-0.04000000000000001
+Q-learning (eps floor 0.1),0,345,-0.04000000000000001
+Q-learning (eps floor 0.1),0,249,-0.04000000000000001
+Q-learning (eps floor 0.1),0,233,-0.06000000000000001
+Q-learning (eps floor 0.1),0,501,-0.08000000000000002
+Q-learning (eps floor 0.1),0,80,-0.06000000000000001
+Q-learning (eps floor 0.1),0,170,-0.06000000000000001
+Q-learning (eps floor 0.1),0,398,-0.06000000000000001
+Q-learning (eps floor 0.1),0,275,-0.04000000000000001
+Q-learning (eps floor 0.1),0,544,-0.08000000000000002
+Q-learning (eps floor 0.1),0,342,-0.06000000000000001
+Q-learning (eps floor 0.1),0,309,-0.04000000000000001
+Q-learning (eps floor 0.1),0,267,-0.04000000000000001
+Q-learning (eps floor 0.1),0,100,-0.06000000000000001
+Q-learning (eps floor 0.1),0,495,-0.04000000000000001
+Q-learning (eps floor 0.1),0,96,-0.06000000000000001
+Q-learning (eps floor 0.1),0,95,-0.06000000000000001
+Q-learning (eps floor 0.1),0,473,-0.06000000000000001
+Q-learning (eps floor 0.1),0,288,-0.06000000000000001
+Q-learning (eps floor 0.1),0,265,-0.06000000000000001
+Q-learning (eps floor 0.1),0,87,-0.06000000000000001
+Q-learning (eps floor 0.1),0,534,-0.06000000000000001
+Q-learning (eps floor 0.1),0,218,-0.06000000000000001
+Q-learning (eps floor 0.1),0,467,-0.04000000000000001
+Q-learning (eps floor 0.1),0,215,-0.10000000000000002
+Q-learning (eps floor 0.1),0,402,-0.04000000000000001
+Q-learning (eps floor 0.1),0,421,-0.06000000000000001
+Q-learning (eps floor 0.1),0,515,-0.06000000000000001
+Q-learning (eps floor 0.1),0,131,-0.04000000000000001
+Q-learning (eps floor 0.1),0,413,-0.04000000000000001
+Q-learning (eps floor 0.1),0,16,-0.04000000000000001
+Q-learning (eps floor 0.1),0,175,-0.06000000000000001
+Q-learning (eps floor 0.1),0,105,-0.10000000000000002
+Q-learning (eps floor 0.1),0,508,-0.08000000000000002
+Q-learning (eps floor 0.1),0,428,-0.06000000000000001
+Q-learning (eps floor 0.1),0,510,-0.06000000000000001
+Q-learning (eps floor 0.1),0,525,-0.06000000000000001
+Q-learning (eps floor 0.1),0,192,-0.06000000000000001
+Q-learning (eps floor 0.1),0,333,-0.06000000000000001
+Q-learning (eps floor 0.1),0,110,-0.06000000000000001
+Q-learning (eps floor 0.1),0,113,-0.04000000000000001
+Q-learning (eps floor 0.1),0,30,-0.04000000000000001
+Q-learning (eps floor 0.1),0,1,-0.06000000000000001
+Q-learning (eps floor 0.1),0,194,-5.08
+Q-learning (eps floor 0.1),0,129,-0.06000000000000001
+Q-learning (eps floor 0.1),0,565,-0.06000000000000001
+Q-learning (eps floor 0.1),0,172,-0.04000000000000001
+Q-learning (eps floor 0.1),0,557,-0.06000000000000001
+Q-learning (eps floor 0.1),0,257,-0.04000000000000001
+Q-learning (eps floor 0.1),0,323,-0.04000000000000001
+Q-learning (eps floor 0.1),0,258,-0.04000000000000001
+Q-learning (eps floor 0.1),0,360,-0.06000000000000001
+Q-learning (eps floor 0.1),0,268,-0.08000000000000002
+Q-learning (eps floor 0.1),0,177,-0.04000000000000001
+Q-learning (eps floor 0.1),0,125,-0.04000000000000001
+Q-learning (eps floor 0.1),0,112,-0.04000000000000001
+Q-learning (eps floor 0.1),0,11,-0.06000000000000001
+Q-learning (eps floor 0.1),0,486,-0.04000000000000001
+Q-learning (eps floor 0.1),0,231,-0.06000000000000001
+Q-learning (eps floor 0.1),0,304,-0.06000000000000001
+Q-learning (eps floor 0.1),0,165,-0.04000000000000001
+Q-learning (eps floor 0.1),0,180,-0.04000000000000001
+Q-learning (eps floor 0.1),0,51,-0.04000000000000001
+Q-learning (eps floor 0.1),0,529,-0.06000000000000001
+Q-learning (eps floor 0.1),0,344,-0.06000000000000001
+Q-learning (eps floor 0.1),0,135,-0.08000000000000002
+Q-learning (eps floor 0.1),0,279,-0.04000000000000001
+Q-learning (eps floor 0.1),0,511,-0.04000000000000001
+Q-learning (eps floor 0.1),0,20,-0.06000000000000001
+Q-learning (eps floor 0.1),0,294,-0.06000000000000001
+Q-learning (eps floor 0.1),0,228,-1.1
+Q-learning (eps floor 0.1),0,434,-0.04000000000000001
+Q-learning (eps floor 0.1),0,238,-0.04000000000000001
+Q-learning (eps floor 0.1),0,311,-0.04000000000000001
+Q-learning (eps floor 0.1),0,276,-0.04000000000000001
+Q-learning (eps floor 0.1),0,393,-0.04000000000000001
+Q-learning (eps floor 0.1),0,34,-0.04000000000000001
+Q-learning (eps floor 0.1),0,458,-0.04000000000000001
+Q-learning (eps floor 0.1),0,283,-0.06000000000000001
+Q-learning (eps floor 0.1),0,370,-0.04000000000000001
+Q-learning (eps floor 0.1),0,224,-0.08000000000000002
+Q-learning (eps floor 0.1),0,57,-0.06000000000000001
+Q-learning (eps floor 0.1),0,543,-0.04000000000000001
+Q-learning (eps floor 0.1),0,409,-0.08000000000000002
+Q-learning (eps floor 0.1),0,427,-0.04000000000000001
+Q-learning (eps floor 0.1),0,154,-0.08000000000000002
+Q-learning (eps floor 0.1),0,392,-0.04000000000000001
+Q-learning (eps floor 0.1),0,40,-5.04
+Q-learning (eps floor 0.1),0,364,-0.04000000000000001
+Q-learning (eps floor 0.1),0,552,-0.08000000000000002
+Q-learning (eps floor 0.1),0,211,-0.04000000000000001
+Q-learning (eps floor 0.1),0,22,-0.08000000000000002
+Q-learning (eps floor 0.1),0,567,-0.04000000000000001
+Q-learning (eps floor 0.1),0,134,-0.04000000000000001
+Q-learning (eps floor 0.1),0,430,-0.04000000000000001
+Q-learning (eps floor 0.1),0,146,-5.08
+Q-learning (eps floor 0.1),0,108,-0.04000000000000001
+Q-learning (eps floor 0.1),0,322,-0.08000000000000002
+Q-learning (eps floor 0.1),0,217,-0.08000000000000002
+Q-learning (eps floor 0.1),0,352,-0.04000000000000001
+Q-learning (eps floor 0.1),0,188,-0.04000000000000001
+Q-learning (eps floor 0.1),0,341,-0.04000000000000001
+Q-learning (eps floor 0.1),0,3,-0.10000000000000002
+Q-learning (eps floor 0.1),0,547,-0.06000000000000001
+Q-learning (eps floor 0.1),0,490,-0.08000000000000002
+Q-learning (eps floor 0.1),0,143,-0.06000000000000001
+Q-learning (eps floor 0.1),0,414,-5.04
+Q-learning (eps floor 0.1),0,66,-0.06000000000000001
+Q-learning (eps floor 0.1),0,76,-0.06000000000000001
+Q-learning (eps floor 0.1),0,465,-1.06
+Q-learning (eps floor 0.1),0,156,-0.04000000000000001
+Q-learning (eps floor 0.1),0,466,-0.08000000000000002
+Q-learning (eps floor 0.1),0,390,-0.04000000000000001
+Q-learning (eps floor 0.1),0,193,-0.08000000000000002
+Q-learning (eps floor 0.1),0,280,-0.04000000000000001
+Q-learning (eps floor 0.1),0,536,-0.10000000000000002
+Q-learning (eps floor 0.1),0,441,-0.04000000000000001
+Q-learning (eps floor 0.1),0,21,-0.04000000000000001
+Q-learning (eps floor 0.1),0,431,-0.08000000000000002
+Q-learning (eps floor 0.1),0,444,-0.08000000000000002
+Q-learning (eps floor 0.1),0,499,-0.04000000000000001
+Q-learning (eps floor 0.1),0,301,-0.04000000000000001
+Q-learning (eps floor 0.1),0,319,-0.06000000000000001
+Q-learning (eps floor 0.1),0,282,-0.04000000000000001
+Q-learning (eps floor 0.1),0,307,-0.06000000000000001
+Q-learning (eps floor 0.1),0,240,-0.06000000000000001
+Q-learning (eps floor 0.1),0,317,-0.04000000000000001
+Q-learning (eps floor 0.1),0,302,-0.06000000000000001
+Q-learning (eps floor 0.1),0,73,-5.06
+Q-learning (eps floor 0.1),0,115,-0.06000000000000001
+Q-learning (eps floor 0.1),0,287,-0.06000000000000001
+Q-learning (eps floor 0.1),0,191,-0.04000000000000001
+Q-learning (eps floor 0.1),0,496,-1.1
+Q-learning (eps floor 0.1),0,104,-0.08000000000000002
+Q-learning (eps floor 0.1),0,176,-0.04000000000000001
+Q-learning (eps floor 0.1),0,7,-0.08000000000000002
+Q-learning (eps floor 0.1),0,487,-0.04000000000000001
+Q-learning (eps floor 0.1),0,351,-0.04000000000000001
+Q-learning (eps floor 0.1),0,377,-0.04000000000000001
+Q-learning (eps floor 0.1),0,78,-0.04000000000000001
+Q-learning (eps floor 0.1),0,315,-0.06000000000000001
+Q-learning (eps floor 0.1),0,29,-5.08
+Q-learning (eps floor 0.1),0,425,-0.06000000000000001
+Q-learning (eps floor 0.1),0,184,-0.06000000000000001
+Q-learning (eps floor 0.1),0,504,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,237,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,226,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,67,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,174,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,102,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,183,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,82,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,369,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,50,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,138,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,187,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,462,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,179,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,35,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,378,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,502,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,152,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,171,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,14,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,23,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,243,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,445,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,139,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,247,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,271,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,345,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,249,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,233,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,501,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,80,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,170,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,398,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,275,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,544,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,342,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,309,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,267,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,100,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,495,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,96,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,95,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,473,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,288,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,265,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,87,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,534,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,218,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,467,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,215,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,402,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,421,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,515,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,131,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,413,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,16,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,175,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,105,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,508,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,428,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,510,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,525,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,192,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,333,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,110,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,113,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,30,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,1,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,194,-5.08
+"Q-learning (GLIE, eps -> 0.01)",0,129,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,565,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,172,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,557,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,257,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,323,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,258,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,360,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,268,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,177,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,125,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,112,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,11,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,486,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,231,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,304,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,165,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,180,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,51,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,529,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,344,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,135,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,279,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,511,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,20,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,294,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,228,-1.1
+"Q-learning (GLIE, eps -> 0.01)",0,434,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,238,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,311,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,276,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,393,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,34,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,458,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,283,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,370,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,224,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,57,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,543,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,409,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,427,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,154,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,392,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,40,-5.08
+"Q-learning (GLIE, eps -> 0.01)",0,364,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,552,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,211,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,22,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,567,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,134,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,430,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,146,-5.08
+"Q-learning (GLIE, eps -> 0.01)",0,108,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,322,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,217,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,352,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,188,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,341,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,3,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,547,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,490,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,143,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,414,-5.08
+"Q-learning (GLIE, eps -> 0.01)",0,66,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,76,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,465,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,156,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,466,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,390,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,193,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,280,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,536,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,441,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,21,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,431,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,444,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,499,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,301,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,319,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,282,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,307,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,240,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,317,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,302,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,73,-5.06
+"Q-learning (GLIE, eps -> 0.01)",0,115,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,287,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,191,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,496,-1.08
+"Q-learning (GLIE, eps -> 0.01)",0,104,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,176,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,7,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",0,487,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,351,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,377,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,78,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,315,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,29,-5.08
+"Q-learning (GLIE, eps -> 0.01)",0,425,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,184,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",0,504,-0.04000000000000001
+Q-learning (eps floor 0.1),1,251,-0.020000000000000004
+Q-learning (eps floor 0.1),1,97,-0.020000000000000004
+Q-learning (eps floor 0.1),1,172,-0.04000000000000001
+Q-learning (eps floor 0.1),1,388,-0.020000000000000004
+Q-learning (eps floor 0.1),1,317,-0.04000000000000001
+Q-learning (eps floor 0.1),1,501,-0.06000000000000001
+Q-learning (eps floor 0.1),1,282,-0.04000000000000001
+Q-learning (eps floor 0.1),1,64,-0.06000000000000001
+Q-learning (eps floor 0.1),1,146,-5.06
+Q-learning (eps floor 0.1),1,106,-0.020000000000000004
+Q-learning (eps floor 0.1),1,360,-0.020000000000000004
+Q-learning (eps floor 0.1),1,374,-0.06000000000000001
+Q-learning (eps floor 0.1),1,42,-0.04000000000000001
+Q-learning (eps floor 0.1),1,79,-0.06000000000000001
+Q-learning (eps floor 0.1),1,536,-0.08000000000000002
+Q-learning (eps floor 0.1),1,333,-0.020000000000000004
+Q-learning (eps floor 0.1),1,510,-0.020000000000000004
+Q-learning (eps floor 0.1),1,272,-0.04000000000000001
+Q-learning (eps floor 0.1),1,418,-0.08000000000000002
+Q-learning (eps floor 0.1),1,37,-0.020000000000000004
+Q-learning (eps floor 0.1),1,26,-0.04000000000000001
+Q-learning (eps floor 0.1),1,497,-0.06000000000000001
+Q-learning (eps floor 0.1),1,375,-0.08000000000000002
+Q-learning (eps floor 0.1),1,245,-0.020000000000000004
+Q-learning (eps floor 0.1),1,126,-0.08000000000000002
+Q-learning (eps floor 0.1),1,125,-0.06000000000000001
+Q-learning (eps floor 0.1),1,313,-0.020000000000000004
+Q-learning (eps floor 0.1),1,124,-0.06000000000000001
+Q-learning (eps floor 0.1),1,248,-0.020000000000000004
+Q-learning (eps floor 0.1),1,194,-0.04000000000000001
+Q-learning (eps floor 0.1),1,197,-0.08000000000000002
+Q-learning (eps floor 0.1),1,38,-5.06
+Q-learning (eps floor 0.1),1,162,-0.04000000000000001
+Q-learning (eps floor 0.1),1,519,-0.08000000000000002
+Q-learning (eps floor 0.1),1,49,-1.08
+Q-learning (eps floor 0.1),1,516,-0.04000000000000001
+Q-learning (eps floor 0.1),1,493,-0.020000000000000004
+Q-learning (eps floor 0.1),1,68,-0.020000000000000004
+Q-learning (eps floor 0.1),1,34,-0.04000000000000001
+Q-learning (eps floor 0.1),1,160,-0.06000000000000001
+Q-learning (eps floor 0.1),1,372,-0.04000000000000001
+Q-learning (eps floor 0.1),1,426,-0.020000000000000004
+Q-learning (eps floor 0.1),1,224,-0.06000000000000001
+Q-learning (eps floor 0.1),1,462,-0.08000000000000002
+Q-learning (eps floor 0.1),1,94,-0.04000000000000001
+Q-learning (eps floor 0.1),1,457,-0.08000000000000002
+Q-learning (eps floor 0.1),1,30,-0.04000000000000001
+Q-learning (eps floor 0.1),1,219,-0.04000000000000001
+Q-learning (eps floor 0.1),1,390,-0.020000000000000004
+Q-learning (eps floor 0.1),1,201,-0.04000000000000001
+Q-learning (eps floor 0.1),1,350,-0.020000000000000004
+Q-learning (eps floor 0.1),1,293,-0.020000000000000004
+Q-learning (eps floor 0.1),1,75,-0.04000000000000001
+Q-learning (eps floor 0.1),1,474,-0.020000000000000004
+Q-learning (eps floor 0.1),1,459,-0.020000000000000004
+Q-learning (eps floor 0.1),1,354,-0.020000000000000004
+Q-learning (eps floor 0.1),1,92,-0.08000000000000002
+Q-learning (eps floor 0.1),1,365,-0.04000000000000001
+Q-learning (eps floor 0.1),1,553,-0.020000000000000004
+Q-learning (eps floor 0.1),1,218,-0.04000000000000001
+Q-learning (eps floor 0.1),1,458,-0.08000000000000002
+Q-learning (eps floor 0.1),1,327,-0.020000000000000004
+Q-learning (eps floor 0.1),1,432,-0.04000000000000001
+Q-learning (eps floor 0.1),1,357,-0.06000000000000001
+Q-learning (eps floor 0.1),1,112,-0.06000000000000001
+Q-learning (eps floor 0.1),1,407,-0.06000000000000001
+Q-learning (eps floor 0.1),1,85,-0.04000000000000001
+Q-learning (eps floor 0.1),1,98,-0.020000000000000004
+Q-learning (eps floor 0.1),1,211,-0.020000000000000004
+Q-learning (eps floor 0.1),1,155,-0.020000000000000004
+Q-learning (eps floor 0.1),1,168,-0.04000000000000001
+Q-learning (eps floor 0.1),1,195,-0.08000000000000002
+Q-learning (eps floor 0.1),1,542,-1.08
+Q-learning (eps floor 0.1),1,273,-0.020000000000000004
+Q-learning (eps floor 0.1),1,305,-0.020000000000000004
+Q-learning (eps floor 0.1),1,28,-0.04000000000000001
+Q-learning (eps floor 0.1),1,478,-0.020000000000000004
+Q-learning (eps floor 0.1),1,396,-1.08
+Q-learning (eps floor 0.1),1,314,-0.020000000000000004
+Q-learning (eps floor 0.1),1,513,-0.08000000000000002
+Q-learning (eps floor 0.1),1,240,-0.08000000000000002
+Q-learning (eps floor 0.1),1,144,-0.020000000000000004
+Q-learning (eps floor 0.1),1,291,-0.06000000000000001
+Q-learning (eps floor 0.1),1,549,-0.020000000000000004
+Q-learning (eps floor 0.1),1,258,-0.04000000000000001
+Q-learning (eps floor 0.1),1,489,-0.08000000000000002
+Q-learning (eps floor 0.1),1,331,-0.08000000000000002
+Q-learning (eps floor 0.1),1,395,-0.06000000000000001
+Q-learning (eps floor 0.1),1,50,-0.020000000000000004
+Q-learning (eps floor 0.1),1,398,-0.020000000000000004
+Q-learning (eps floor 0.1),1,320,-0.020000000000000004
+Q-learning (eps floor 0.1),1,55,-0.020000000000000004
+Q-learning (eps floor 0.1),1,429,-0.06000000000000001
+Q-learning (eps floor 0.1),1,345,-0.020000000000000004
+Q-learning (eps floor 0.1),1,480,-0.06000000000000001
+Q-learning (eps floor 0.1),1,100,-0.08000000000000002
+Q-learning (eps floor 0.1),1,213,-0.06000000000000001
+Q-learning (eps floor 0.1),1,301,-0.06000000000000001
+Q-learning (eps floor 0.1),1,215,-0.08000000000000002
+Q-learning (eps floor 0.1),1,158,-0.020000000000000004
+Q-learning (eps floor 0.1),1,546,-0.020000000000000004
+Q-learning (eps floor 0.1),1,384,-0.08000000000000002
+Q-learning (eps floor 0.1),1,358,-0.020000000000000004
+Q-learning (eps floor 0.1),1,524,-0.020000000000000004
+Q-learning (eps floor 0.1),1,3,-0.08000000000000002
+Q-learning (eps floor 0.1),1,527,-0.020000000000000004
+Q-learning (eps floor 0.1),1,129,-0.04000000000000001
+Q-learning (eps floor 0.1),1,60,-0.020000000000000004
+Q-learning (eps floor 0.1),1,509,-0.04000000000000001
+Q-learning (eps floor 0.1),1,498,-0.04000000000000001
+Q-learning (eps floor 0.1),1,114,-0.020000000000000004
+Q-learning (eps floor 0.1),1,541,-1.08
+Q-learning (eps floor 0.1),1,298,-0.06000000000000001
+Q-learning (eps floor 0.1),1,348,-0.020000000000000004
+Q-learning (eps floor 0.1),1,433,-0.04000000000000001
+Q-learning (eps floor 0.1),1,351,-0.04000000000000001
+Q-learning (eps floor 0.1),1,295,-0.06000000000000001
+Q-learning (eps floor 0.1),1,332,-0.020000000000000004
+Q-learning (eps floor 0.1),1,312,-0.08000000000000002
+Q-learning (eps floor 0.1),1,33,-0.04000000000000001
+Q-learning (eps floor 0.1),1,91,-5.06
+Q-learning (eps floor 0.1),1,515,-0.020000000000000004
+Q-learning (eps floor 0.1),1,338,-0.020000000000000004
+Q-learning (eps floor 0.1),1,483,-0.06000000000000001
+Q-learning (eps floor 0.1),1,62,-0.04000000000000001
+Q-learning (eps floor 0.1),1,469,-0.08000000000000002
+Q-learning (eps floor 0.1),1,442,-0.06000000000000001
+Q-learning (eps floor 0.1),1,179,-0.020000000000000004
+Q-learning (eps floor 0.1),1,202,-0.04000000000000001
+Q-learning (eps floor 0.1),1,214,-0.04000000000000001
+Q-learning (eps floor 0.1),1,95,-0.04000000000000001
+Q-learning (eps floor 0.1),1,417,-0.04000000000000001
+Q-learning (eps floor 0.1),1,216,-0.020000000000000004
+Q-learning (eps floor 0.1),1,302,-0.04000000000000001
+Q-learning (eps floor 0.1),1,41,-5.02
+Q-learning (eps floor 0.1),1,558,-0.06000000000000001
+Q-learning (eps floor 0.1),1,371,-0.08000000000000002
+Q-learning (eps floor 0.1),1,552,-0.08000000000000002
+Q-learning (eps floor 0.1),1,356,-0.06000000000000001
+Q-learning (eps floor 0.1),1,256,-0.04000000000000001
+Q-learning (eps floor 0.1),1,455,-0.08000000000000002
+Q-learning (eps floor 0.1),1,118,-0.04000000000000001
+Q-learning (eps floor 0.1),1,492,-0.04000000000000001
+Q-learning (eps floor 0.1),1,132,-0.06000000000000001
+Q-learning (eps floor 0.1),1,341,-0.020000000000000004
+Q-learning (eps floor 0.1),1,421,-0.06000000000000001
+Q-learning (eps floor 0.1),1,349,-0.020000000000000004
+Q-learning (eps floor 0.1),1,523,-0.08000000000000002
+Q-learning (eps floor 0.1),1,12,-0.04000000000000001
+Q-learning (eps floor 0.1),1,556,-0.020000000000000004
+Q-learning (eps floor 0.1),1,561,-0.020000000000000004
+Q-learning (eps floor 0.1),1,325,-0.06000000000000001
+Q-learning (eps floor 0.1),1,266,-0.020000000000000004
+Q-learning (eps floor 0.1),1,58,-0.06000000000000001
+Q-learning (eps floor 0.1),1,328,-0.04000000000000001
+Q-learning (eps floor 0.1),1,164,-0.04000000000000001
+Q-learning (eps floor 0.1),1,46,-0.020000000000000004
+Q-learning (eps floor 0.1),1,306,-0.06000000000000001
+Q-learning (eps floor 0.1),1,2,-0.04000000000000001
+Q-learning (eps floor 0.1),1,554,-0.08000000000000002
+Q-learning (eps floor 0.1),1,307,-0.020000000000000004
+Q-learning (eps floor 0.1),1,292,-0.08000000000000002
+Q-learning (eps floor 0.1),1,72,-0.04000000000000001
+Q-learning (eps floor 0.1),1,174,-0.020000000000000004
+Q-learning (eps floor 0.1),1,246,-0.06000000000000001
+Q-learning (eps floor 0.1),1,205,-5.06
+Q-learning (eps floor 0.1),1,102,-0.020000000000000004
+Q-learning (eps floor 0.1),1,499,-0.04000000000000001
+Q-learning (eps floor 0.1),1,255,-5.08
+"Q-learning (GLIE, eps -> 0.01)",1,251,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,97,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,172,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,388,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,317,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,501,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,282,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,64,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,146,-5.06
+"Q-learning (GLIE, eps -> 0.01)",1,106,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,360,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,374,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,42,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,79,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,536,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,333,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,510,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,272,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,418,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,37,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,26,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,497,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,375,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,245,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,126,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,125,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,313,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,124,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,248,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,194,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,197,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,38,-5.06
+"Q-learning (GLIE, eps -> 0.01)",1,162,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,519,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,49,-1.06
+"Q-learning (GLIE, eps -> 0.01)",1,516,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,493,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,68,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,34,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,160,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,372,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,426,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,224,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,462,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,94,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,457,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,30,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,219,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,390,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,201,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,350,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,293,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,75,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,474,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,459,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,354,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,92,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,365,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,553,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,218,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,458,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,327,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,432,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,357,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,112,-1.06
+"Q-learning (GLIE, eps -> 0.01)",1,407,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,85,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,98,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,211,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,155,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,168,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,195,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,542,-1.06
+"Q-learning (GLIE, eps -> 0.01)",1,273,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,305,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,28,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,478,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,396,-1.06
+"Q-learning (GLIE, eps -> 0.01)",1,314,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,513,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,240,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,144,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,291,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,549,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,258,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,489,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,331,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,395,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,50,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,398,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,320,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,55,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,429,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,345,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,480,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,100,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,213,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,301,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,215,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,158,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,546,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,384,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,358,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,524,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,3,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,527,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,129,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,60,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,509,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,498,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,114,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,541,-1.06
+"Q-learning (GLIE, eps -> 0.01)",1,298,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,348,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,433,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,351,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,295,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,332,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,312,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,33,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,91,-5.06
+"Q-learning (GLIE, eps -> 0.01)",1,515,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,338,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,483,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,62,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,469,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,442,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,179,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,202,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,214,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,95,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,417,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,216,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,302,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,41,-5.02
+"Q-learning (GLIE, eps -> 0.01)",1,558,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,371,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,552,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,356,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,256,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,455,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,118,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,492,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,132,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,341,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,421,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,349,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,523,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,12,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,556,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,561,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,325,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,266,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,58,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,328,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,164,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,46,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,306,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,2,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,554,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,307,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,292,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",1,72,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,174,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,246,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,205,-5.06
+"Q-learning (GLIE, eps -> 0.01)",1,102,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",1,499,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",1,255,-5.08
+Q-learning (eps floor 0.1),2,141,-0.04000000000000001
+Q-learning (eps floor 0.1),2,91,-5.08
+Q-learning (eps floor 0.1),2,407,-1.08
+Q-learning (eps floor 0.1),2,523,-0.06000000000000001
+Q-learning (eps floor 0.1),2,398,-0.04000000000000001
+Q-learning (eps floor 0.1),2,406,-0.06000000000000001
+Q-learning (eps floor 0.1),2,16,-0.04000000000000001
+Q-learning (eps floor 0.1),2,512,-0.04000000000000001
+Q-learning (eps floor 0.1),2,421,-0.06000000000000001
+Q-learning (eps floor 0.1),2,516,-0.04000000000000001
+Q-learning (eps floor 0.1),2,13,-0.04000000000000001
+Q-learning (eps floor 0.1),2,94,-0.04000000000000001
+Q-learning (eps floor 0.1),2,381,-0.04000000000000001
+Q-learning (eps floor 0.1),2,115,-1.08
+Q-learning (eps floor 0.1),2,557,-0.04000000000000001
+Q-learning (eps floor 0.1),2,299,-0.04000000000000001
+Q-learning (eps floor 0.1),2,232,-0.04000000000000001
+Q-learning (eps floor 0.1),2,412,-0.04000000000000001
+Q-learning (eps floor 0.1),2,223,-0.04000000000000001
+Q-learning (eps floor 0.1),2,444,-0.06000000000000001
+Q-learning (eps floor 0.1),2,348,-0.04000000000000001
+Q-learning (eps floor 0.1),2,403,-0.06000000000000001
+Q-learning (eps floor 0.1),2,312,-0.04000000000000001
+Q-learning (eps floor 0.1),2,307,-0.04000000000000001
+Q-learning (eps floor 0.1),2,547,-0.04000000000000001
+Q-learning (eps floor 0.1),2,562,-0.04000000000000001
+Q-learning (eps floor 0.1),2,501,-0.04000000000000001
+Q-learning (eps floor 0.1),2,332,-0.04000000000000001
+Q-learning (eps floor 0.1),2,83,-0.04000000000000001
+Q-learning (eps floor 0.1),2,296,-0.04000000000000001
+Q-learning (eps floor 0.1),2,60,-0.04000000000000001
+Q-learning (eps floor 0.1),2,95,-0.04000000000000001
+Q-learning (eps floor 0.1),2,552,-0.04000000000000001
+Q-learning (eps floor 0.1),2,408,-0.04000000000000001
+Q-learning (eps floor 0.1),2,465,-0.06000000000000001
+Q-learning (eps floor 0.1),2,236,-0.04000000000000001
+Q-learning (eps floor 0.1),2,326,-0.04000000000000001
+Q-learning (eps floor 0.1),2,375,-0.04000000000000001
+Q-learning (eps floor 0.1),2,441,-0.04000000000000001
+Q-learning (eps floor 0.1),2,96,-0.04000000000000001
+Q-learning (eps floor 0.1),2,230,-0.04000000000000001
+Q-learning (eps floor 0.1),2,482,-0.04000000000000001
+Q-learning (eps floor 0.1),2,473,-0.04000000000000001
+Q-learning (eps floor 0.1),2,418,-0.04000000000000001
+Q-learning (eps floor 0.1),2,466,-0.06000000000000001
+Q-learning (eps floor 0.1),2,117,-0.04000000000000001
+Q-learning (eps floor 0.1),2,409,-1.08
+Q-learning (eps floor 0.1),2,1,-0.04000000000000001
+Q-learning (eps floor 0.1),2,7,-0.04000000000000001
+Q-learning (eps floor 0.1),2,310,-0.04000000000000001
+Q-learning (eps floor 0.1),2,478,-0.04000000000000001
+Q-learning (eps floor 0.1),2,491,-0.06000000000000001
+Q-learning (eps floor 0.1),2,401,-0.04000000000000001
+Q-learning (eps floor 0.1),2,131,-0.04000000000000001
+Q-learning (eps floor 0.1),2,281,-0.04000000000000001
+Q-learning (eps floor 0.1),2,220,-0.04000000000000001
+Q-learning (eps floor 0.1),2,84,-0.06000000000000001
+Q-learning (eps floor 0.1),2,225,-0.04000000000000001
+Q-learning (eps floor 0.1),2,30,-0.04000000000000001
+Q-learning (eps floor 0.1),2,284,-0.04000000000000001
+Q-learning (eps floor 0.1),2,254,-0.04000000000000001
+Q-learning (eps floor 0.1),2,106,-1.1
+Q-learning (eps floor 0.1),2,494,-0.04000000000000001
+Q-learning (eps floor 0.1),2,321,-0.04000000000000001
+Q-learning (eps floor 0.1),2,526,-0.06000000000000001
+Q-learning (eps floor 0.1),2,458,-0.04000000000000001
+Q-learning (eps floor 0.1),2,373,-0.04000000000000001
+Q-learning (eps floor 0.1),2,9,-0.04000000000000001
+Q-learning (eps floor 0.1),2,133,-0.06000000000000001
+Q-learning (eps floor 0.1),2,341,-0.04000000000000001
+Q-learning (eps floor 0.1),2,447,-0.06000000000000001
+Q-learning (eps floor 0.1),2,99,-0.04000000000000001
+Q-learning (eps floor 0.1),2,249,-0.04000000000000001
+Q-learning (eps floor 0.1),2,470,-0.04000000000000001
+Q-learning (eps floor 0.1),2,217,-0.04000000000000001
+Q-learning (eps floor 0.1),2,44,-0.04000000000000001
+Q-learning (eps floor 0.1),2,85,-0.04000000000000001
+Q-learning (eps floor 0.1),2,19,-0.04000000000000001
+Q-learning (eps floor 0.1),2,20,-0.04000000000000001
+Q-learning (eps floor 0.1),2,460,-0.04000000000000001
+Q-learning (eps floor 0.1),2,355,-0.04000000000000001
+Q-learning (eps floor 0.1),2,49,-1.08
+Q-learning (eps floor 0.1),2,536,-0.08000000000000002
+Q-learning (eps floor 0.1),2,274,-0.06000000000000001
+Q-learning (eps floor 0.1),2,445,-0.08000000000000002
+Q-learning (eps floor 0.1),2,448,-1.08
+Q-learning (eps floor 0.1),2,405,-0.04000000000000001
+Q-learning (eps floor 0.1),2,257,-0.04000000000000001
+Q-learning (eps floor 0.1),2,503,-0.04000000000000001
+Q-learning (eps floor 0.1),2,21,-0.04000000000000001
+Q-learning (eps floor 0.1),2,156,-0.04000000000000001
+Q-learning (eps floor 0.1),2,534,-0.04000000000000001
+Q-learning (eps floor 0.1),2,357,-1.08
+Q-learning (eps floor 0.1),2,436,-0.08000000000000002
+Q-learning (eps floor 0.1),2,319,-0.04000000000000001
+Q-learning (eps floor 0.1),2,556,-0.04000000000000001
+Q-learning (eps floor 0.1),2,205,-5.06
+Q-learning (eps floor 0.1),2,62,-0.04000000000000001
+Q-learning (eps floor 0.1),2,252,-0.04000000000000001
+Q-learning (eps floor 0.1),2,264,-0.04000000000000001
+Q-learning (eps floor 0.1),2,88,-1.08
+Q-learning (eps floor 0.1),2,543,-1.08
+Q-learning (eps floor 0.1),2,63,-0.04000000000000001
+Q-learning (eps floor 0.1),2,262,-0.04000000000000001
+Q-learning (eps floor 0.1),2,163,-1.08
+Q-learning (eps floor 0.1),2,434,-0.04000000000000001
+Q-learning (eps floor 0.1),2,34,-0.04000000000000001
+Q-learning (eps floor 0.1),2,285,-1.08
+Q-learning (eps floor 0.1),2,463,-0.04000000000000001
+Q-learning (eps floor 0.1),2,508,-0.04000000000000001
+Q-learning (eps floor 0.1),2,149,-1.08
+Q-learning (eps floor 0.1),2,467,-0.04000000000000001
+Q-learning (eps floor 0.1),2,255,-5.04
+Q-learning (eps floor 0.1),2,475,-0.04000000000000001
+Q-learning (eps floor 0.1),2,347,-0.06000000000000001
+Q-learning (eps floor 0.1),2,548,-0.04000000000000001
+Q-learning (eps floor 0.1),2,102,-0.04000000000000001
+Q-learning (eps floor 0.1),2,313,-0.04000000000000001
+Q-learning (eps floor 0.1),2,515,-0.04000000000000001
+Q-learning (eps floor 0.1),2,335,-0.04000000000000001
+Q-learning (eps floor 0.1),2,419,-0.04000000000000001
+Q-learning (eps floor 0.1),2,187,-0.04000000000000001
+Q-learning (eps floor 0.1),2,268,-0.08000000000000002
+Q-learning (eps floor 0.1),2,289,-0.04000000000000001
+Q-learning (eps floor 0.1),2,73,-5.04
+Q-learning (eps floor 0.1),2,346,-0.08000000000000002
+Q-learning (eps floor 0.1),2,414,-5.04
+Q-learning (eps floor 0.1),2,68,-0.04000000000000001
+Q-learning (eps floor 0.1),2,316,-0.04000000000000001
+Q-learning (eps floor 0.1),2,559,-0.08000000000000002
+Q-learning (eps floor 0.1),2,152,-0.04000000000000001
+Q-learning (eps floor 0.1),2,219,-0.04000000000000001
+Q-learning (eps floor 0.1),2,476,-0.06000000000000001
+Q-learning (eps floor 0.1),2,43,-0.04000000000000001
+Q-learning (eps floor 0.1),2,498,-0.04000000000000001
+Q-learning (eps floor 0.1),2,221,-0.04000000000000001
+Q-learning (eps floor 0.1),2,239,-0.04000000000000001
+Q-learning (eps floor 0.1),2,428,-0.04000000000000001
+Q-learning (eps floor 0.1),2,190,-0.04000000000000001
+Q-learning (eps floor 0.1),2,195,-0.04000000000000001
+Q-learning (eps floor 0.1),2,233,-0.04000000000000001
+Q-learning (eps floor 0.1),2,58,-0.04000000000000001
+Q-learning (eps floor 0.1),2,208,-1.08
+Q-learning (eps floor 0.1),2,64,-0.04000000000000001
+Q-learning (eps floor 0.1),2,207,-0.04000000000000001
+Q-learning (eps floor 0.1),2,420,-0.04000000000000001
+Q-learning (eps floor 0.1),2,46,-0.04000000000000001
+Q-learning (eps floor 0.1),2,528,-0.04000000000000001
+Q-learning (eps floor 0.1),2,496,-0.04000000000000001
+Q-learning (eps floor 0.1),2,24,-0.04000000000000001
+Q-learning (eps floor 0.1),2,456,-0.04000000000000001
+Q-learning (eps floor 0.1),2,344,-0.04000000000000001
+Q-learning (eps floor 0.1),2,57,-0.04000000000000001
+Q-learning (eps floor 0.1),2,278,-1.08
+Q-learning (eps floor 0.1),2,386,-0.04000000000000001
+Q-learning (eps floor 0.1),2,121,-0.04000000000000001
+Q-learning (eps floor 0.1),2,459,-0.04000000000000001
+Q-learning (eps floor 0.1),2,122,-0.04000000000000001
+Q-learning (eps floor 0.1),2,109,-1.1
+Q-learning (eps floor 0.1),2,228,-1.08
+Q-learning (eps floor 0.1),2,339,-0.04000000000000001
+Q-learning (eps floor 0.1),2,105,-5.04
+Q-learning (eps floor 0.1),2,37,-0.04000000000000001
+Q-learning (eps floor 0.1),2,213,-0.06000000000000001
+Q-learning (eps floor 0.1),2,413,-1.06
+Q-learning (eps floor 0.1),2,287,-0.04000000000000001
+Q-learning (eps floor 0.1),2,286,-0.04000000000000001
+Q-learning (eps floor 0.1),2,356,-0.06000000000000001
+Q-learning (eps floor 0.1),2,193,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,141,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,91,-5.06
+"Q-learning (GLIE, eps -> 0.01)",2,407,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,523,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,398,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,406,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,16,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,512,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,421,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,516,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,13,-5.06
+"Q-learning (GLIE, eps -> 0.01)",2,94,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,381,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,115,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,557,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,299,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,232,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,412,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,223,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,444,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,348,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,403,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,312,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,307,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,547,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,562,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,501,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,332,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,83,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,296,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,60,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,95,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,552,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,408,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,465,-1.06
+"Q-learning (GLIE, eps -> 0.01)",2,236,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,326,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,375,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,441,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,96,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,230,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,482,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,473,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,418,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,466,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,117,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,409,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,1,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,7,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,310,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,478,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,491,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,401,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,131,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,281,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,220,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,84,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,225,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,30,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,284,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,254,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,106,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,494,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,321,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,526,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,458,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,373,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,9,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,133,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,341,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,447,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,99,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,249,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,470,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,217,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,44,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,85,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,19,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,20,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,460,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,355,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,49,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,536,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,274,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,445,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,448,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,405,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,257,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,503,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,21,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,156,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,534,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,357,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,436,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,319,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,556,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,205,-5.04
+"Q-learning (GLIE, eps -> 0.01)",2,62,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,252,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,264,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,88,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,543,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,63,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,262,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,163,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,434,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,34,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,285,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,463,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,508,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,149,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,467,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,255,-5.04
+"Q-learning (GLIE, eps -> 0.01)",2,475,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,347,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,548,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,102,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,313,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,515,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,335,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,419,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,187,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,268,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,289,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,73,-5.04
+"Q-learning (GLIE, eps -> 0.01)",2,346,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,414,-5.04
+"Q-learning (GLIE, eps -> 0.01)",2,68,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,316,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,559,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",2,152,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,219,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,476,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,43,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,498,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,221,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,239,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,428,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,190,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,195,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,233,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,58,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,208,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,64,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,207,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,420,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,46,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,528,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,496,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,24,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,456,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,344,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,57,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,278,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,386,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,121,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,459,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,122,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,109,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,228,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,339,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,105,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,37,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,213,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,413,-1.08
+"Q-learning (GLIE, eps -> 0.01)",2,287,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,286,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,356,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",2,193,-0.06000000000000001
+Q-learning (eps floor 0.1),3,172,-0.04000000000000001
+Q-learning (eps floor 0.1),3,202,-0.04000000000000001
+Q-learning (eps floor 0.1),3,501,-0.06000000000000001
+Q-learning (eps floor 0.1),3,93,-0.06000000000000001
+Q-learning (eps floor 0.1),3,99,-0.06000000000000001
+Q-learning (eps floor 0.1),3,0,-0.04000000000000001
+Q-learning (eps floor 0.1),3,243,-0.04000000000000001
+Q-learning (eps floor 0.1),3,242,-0.06000000000000001
+Q-learning (eps floor 0.1),3,37,-0.04000000000000001
+Q-learning (eps floor 0.1),3,25,-0.04000000000000001
+Q-learning (eps floor 0.1),3,114,-0.04000000000000001
+Q-learning (eps floor 0.1),3,368,-0.04000000000000001
+Q-learning (eps floor 0.1),3,562,-0.04000000000000001
+Q-learning (eps floor 0.1),3,547,-0.04000000000000001
+Q-learning (eps floor 0.1),3,462,-0.04000000000000001
+Q-learning (eps floor 0.1),3,381,-0.04000000000000001
+Q-learning (eps floor 0.1),3,193,-0.06000000000000001
+Q-learning (eps floor 0.1),3,419,-0.04000000000000001
+Q-learning (eps floor 0.1),3,274,-0.06000000000000001
+Q-learning (eps floor 0.1),3,534,-0.06000000000000001
+Q-learning (eps floor 0.1),3,450,-0.06000000000000001
+Q-learning (eps floor 0.1),3,399,-0.04000000000000001
+Q-learning (eps floor 0.1),3,348,-0.04000000000000001
+Q-learning (eps floor 0.1),3,457,-0.04000000000000001
+Q-learning (eps floor 0.1),3,161,-0.04000000000000001
+Q-learning (eps floor 0.1),3,474,-0.04000000000000001
+Q-learning (eps floor 0.1),3,179,-0.04000000000000001
+Q-learning (eps floor 0.1),3,444,-0.04000000000000001
+Q-learning (eps floor 0.1),3,252,-0.04000000000000001
+Q-learning (eps floor 0.1),3,5,-0.08000000000000002
+Q-learning (eps floor 0.1),3,132,-0.06000000000000001
+Q-learning (eps floor 0.1),3,186,-0.04000000000000001
+Q-learning (eps floor 0.1),3,440,-1.08
+Q-learning (eps floor 0.1),3,461,-0.04000000000000001
+Q-learning (eps floor 0.1),3,82,-0.04000000000000001
+Q-learning (eps floor 0.1),3,459,-0.04000000000000001
+Q-learning (eps floor 0.1),3,291,-1.08
+Q-learning (eps floor 0.1),3,89,-0.04000000000000001
+Q-learning (eps floor 0.1),3,508,-0.04000000000000001
+Q-learning (eps floor 0.1),3,320,-0.04000000000000001
+Q-learning (eps floor 0.1),3,116,-0.04000000000000001
+Q-learning (eps floor 0.1),3,174,-0.04000000000000001
+Q-learning (eps floor 0.1),3,323,-0.04000000000000001
+Q-learning (eps floor 0.1),3,466,-0.06000000000000001
+Q-learning (eps floor 0.1),3,67,-0.04000000000000001
+Q-learning (eps floor 0.1),3,241,-0.04000000000000001
+Q-learning (eps floor 0.1),3,236,-0.04000000000000001
+Q-learning (eps floor 0.1),3,74,-0.06000000000000001
+Q-learning (eps floor 0.1),3,113,-0.04000000000000001
+Q-learning (eps floor 0.1),3,356,-0.06000000000000001
+Q-learning (eps floor 0.1),3,421,-0.04000000000000001
+Q-learning (eps floor 0.1),3,139,-0.04000000000000001
+Q-learning (eps floor 0.1),3,442,-0.04000000000000001
+Q-learning (eps floor 0.1),3,465,-1.06
+Q-learning (eps floor 0.1),3,558,-0.06000000000000001
+Q-learning (eps floor 0.1),3,81,-1.08
+Q-learning (eps floor 0.1),3,136,-0.04000000000000001
+Q-learning (eps floor 0.1),3,485,-0.04000000000000001
+Q-learning (eps floor 0.1),3,122,-0.04000000000000001
+Q-learning (eps floor 0.1),3,404,-0.04000000000000001
+Q-learning (eps floor 0.1),3,278,-0.04000000000000001
+Q-learning (eps floor 0.1),3,449,-0.04000000000000001
+Q-learning (eps floor 0.1),3,115,-0.04000000000000001
+Q-learning (eps floor 0.1),3,391,-0.04000000000000001
+Q-learning (eps floor 0.1),3,480,-0.04000000000000001
+Q-learning (eps floor 0.1),3,95,-0.04000000000000001
+Q-learning (eps floor 0.1),3,437,-0.04000000000000001
+Q-learning (eps floor 0.1),3,345,-0.04000000000000001
+Q-learning (eps floor 0.1),3,306,-0.04000000000000001
+Q-learning (eps floor 0.1),3,41,-5.06
+Q-learning (eps floor 0.1),3,48,-0.04000000000000001
+Q-learning (eps floor 0.1),3,163,-1.08
+Q-learning (eps floor 0.1),3,138,-0.04000000000000001
+Q-learning (eps floor 0.1),3,454,-0.04000000000000001
+Q-learning (eps floor 0.1),3,69,-0.04000000000000001
+Q-learning (eps floor 0.1),3,489,-0.06000000000000001
+Q-learning (eps floor 0.1),3,57,-0.04000000000000001
+Q-learning (eps floor 0.1),3,205,-5.04
+Q-learning (eps floor 0.1),3,201,-0.04000000000000001
+Q-learning (eps floor 0.1),3,56,-0.04000000000000001
+Q-learning (eps floor 0.1),3,559,-0.06000000000000001
+Q-learning (eps floor 0.1),3,302,-0.04000000000000001
+Q-learning (eps floor 0.1),3,307,-0.04000000000000001
+Q-learning (eps floor 0.1),3,428,-0.04000000000000001
+Q-learning (eps floor 0.1),3,385,-5.1
+Q-learning (eps floor 0.1),3,297,-5.04
+Q-learning (eps floor 0.1),3,513,-0.04000000000000001
+Q-learning (eps floor 0.1),3,514,-0.06000000000000001
+Q-learning (eps floor 0.1),3,375,-0.04000000000000001
+Q-learning (eps floor 0.1),3,9,-0.06000000000000001
+Q-learning (eps floor 0.1),3,17,-0.04000000000000001
+Q-learning (eps floor 0.1),3,415,-0.06000000000000001
+Q-learning (eps floor 0.1),3,31,-0.04000000000000001
+Q-learning (eps floor 0.1),3,147,-0.06000000000000001
+Q-learning (eps floor 0.1),3,168,-0.04000000000000001
+Q-learning (eps floor 0.1),3,365,-0.04000000000000001
+Q-learning (eps floor 0.1),3,30,-0.04000000000000001
+Q-learning (eps floor 0.1),3,55,-0.04000000000000001
+Q-learning (eps floor 0.1),3,470,-0.04000000000000001
+Q-learning (eps floor 0.1),3,517,-0.04000000000000001
+Q-learning (eps floor 0.1),3,2,-0.04000000000000001
+Q-learning (eps floor 0.1),3,500,-0.04000000000000001
+Q-learning (eps floor 0.1),3,101,-0.04000000000000001
+Q-learning (eps floor 0.1),3,331,-0.04000000000000001
+Q-learning (eps floor 0.1),3,413,-1.1
+Q-learning (eps floor 0.1),3,15,-0.04000000000000001
+Q-learning (eps floor 0.1),3,456,-0.04000000000000001
+Q-learning (eps floor 0.1),3,140,-0.04000000000000001
+Q-learning (eps floor 0.1),3,159,-0.04000000000000001
+Q-learning (eps floor 0.1),3,191,-0.04000000000000001
+Q-learning (eps floor 0.1),3,502,-0.04000000000000001
+Q-learning (eps floor 0.1),3,325,-0.04000000000000001
+Q-learning (eps floor 0.1),3,110,-0.04000000000000001
+Q-learning (eps floor 0.1),3,507,-0.04000000000000001
+Q-learning (eps floor 0.1),3,178,-0.04000000000000001
+Q-learning (eps floor 0.1),3,254,-0.04000000000000001
+Q-learning (eps floor 0.1),3,515,-0.06000000000000001
+Q-learning (eps floor 0.1),3,405,-0.04000000000000001
+Q-learning (eps floor 0.1),3,315,-0.04000000000000001
+Q-learning (eps floor 0.1),3,430,-0.04000000000000001
+Q-learning (eps floor 0.1),3,543,-1.1
+Q-learning (eps floor 0.1),3,78,-0.04000000000000001
+Q-learning (eps floor 0.1),3,536,-5.1
+Q-learning (eps floor 0.1),3,422,-0.04000000000000001
+Q-learning (eps floor 0.1),3,203,-0.04000000000000001
+Q-learning (eps floor 0.1),3,90,-0.04000000000000001
+Q-learning (eps floor 0.1),3,154,-0.04000000000000001
+Q-learning (eps floor 0.1),3,358,-0.04000000000000001
+Q-learning (eps floor 0.1),3,516,-0.04000000000000001
+Q-learning (eps floor 0.1),3,47,-0.08000000000000002
+Q-learning (eps floor 0.1),3,487,-0.04000000000000001
+Q-learning (eps floor 0.1),3,285,-0.04000000000000001
+Q-learning (eps floor 0.1),3,195,-0.04000000000000001
+Q-learning (eps floor 0.1),3,305,-0.04000000000000001
+Q-learning (eps floor 0.1),3,564,-0.04000000000000001
+Q-learning (eps floor 0.1),3,10,-0.06000000000000001
+Q-learning (eps floor 0.1),3,157,-1.06
+Q-learning (eps floor 0.1),3,76,-0.04000000000000001
+Q-learning (eps floor 0.1),3,311,-0.04000000000000001
+Q-learning (eps floor 0.1),3,350,-0.04000000000000001
+Q-learning (eps floor 0.1),3,417,-0.04000000000000001
+Q-learning (eps floor 0.1),3,390,-0.04000000000000001
+Q-learning (eps floor 0.1),3,371,-0.04000000000000001
+Q-learning (eps floor 0.1),3,14,-0.06000000000000001
+Q-learning (eps floor 0.1),3,265,-0.04000000000000001
+Q-learning (eps floor 0.1),3,541,-0.10000000000000002
+Q-learning (eps floor 0.1),3,317,-0.04000000000000001
+Q-learning (eps floor 0.1),3,359,-0.04000000000000001
+Q-learning (eps floor 0.1),3,453,-0.04000000000000001
+Q-learning (eps floor 0.1),3,332,-0.04000000000000001
+Q-learning (eps floor 0.1),3,269,-0.06000000000000001
+Q-learning (eps floor 0.1),3,149,-0.04000000000000001
+Q-learning (eps floor 0.1),3,148,-0.10000000000000002
+Q-learning (eps floor 0.1),3,344,-0.04000000000000001
+Q-learning (eps floor 0.1),3,79,-0.06000000000000001
+Q-learning (eps floor 0.1),3,270,-0.04000000000000001
+Q-learning (eps floor 0.1),3,330,-0.04000000000000001
+Q-learning (eps floor 0.1),3,303,-0.04000000000000001
+Q-learning (eps floor 0.1),3,272,-0.04000000000000001
+Q-learning (eps floor 0.1),3,424,-0.04000000000000001
+Q-learning (eps floor 0.1),3,8,-0.06000000000000001
+Q-learning (eps floor 0.1),3,255,-5.04
+Q-learning (eps floor 0.1),3,289,-0.04000000000000001
+Q-learning (eps floor 0.1),3,482,-0.04000000000000001
+Q-learning (eps floor 0.1),3,59,-0.04000000000000001
+Q-learning (eps floor 0.1),3,263,-0.06000000000000001
+Q-learning (eps floor 0.1),3,144,-0.04000000000000001
+Q-learning (eps floor 0.1),3,54,-0.04000000000000001
+Q-learning (eps floor 0.1),3,261,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,172,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,202,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,501,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,93,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,99,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,0,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,243,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,242,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,37,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,25,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,114,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,368,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,562,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,547,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,462,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,381,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,193,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,419,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,274,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,534,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,450,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,399,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,348,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,457,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,161,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,474,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,179,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,444,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,252,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,5,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,132,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,186,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,440,-1.08
+"Q-learning (GLIE, eps -> 0.01)",3,461,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,82,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,459,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,291,-1.08
+"Q-learning (GLIE, eps -> 0.01)",3,89,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,508,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,320,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,116,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,174,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,323,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,466,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,67,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,241,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,236,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,74,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,113,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,356,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,421,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,139,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,442,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,465,-1.04
+"Q-learning (GLIE, eps -> 0.01)",3,558,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,81,-1.08
+"Q-learning (GLIE, eps -> 0.01)",3,136,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,485,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,122,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,404,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,278,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,449,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,115,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,391,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,480,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,95,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,437,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,345,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,306,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,41,-5.02
+"Q-learning (GLIE, eps -> 0.01)",3,48,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,163,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,138,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,454,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,69,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,489,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,57,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,205,-5.06
+"Q-learning (GLIE, eps -> 0.01)",3,201,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,56,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,559,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,302,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,307,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,428,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,385,-5.08
+"Q-learning (GLIE, eps -> 0.01)",3,297,-5.02
+"Q-learning (GLIE, eps -> 0.01)",3,513,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,514,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,375,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,9,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,17,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,415,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,31,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,147,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,168,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,365,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,30,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,55,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,470,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,517,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,2,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,500,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,101,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,331,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,413,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,15,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,456,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,140,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,159,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,191,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,502,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,325,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,110,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,507,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,178,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,254,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,515,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,405,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,315,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,430,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,543,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,78,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,536,-5.08
+"Q-learning (GLIE, eps -> 0.01)",3,422,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,203,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,90,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,154,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,358,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,516,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,47,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,487,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,285,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,195,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,305,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,564,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,10,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,157,-1.04
+"Q-learning (GLIE, eps -> 0.01)",3,76,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,311,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,350,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,417,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,390,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,371,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,14,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,265,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,541,-1.04
+"Q-learning (GLIE, eps -> 0.01)",3,317,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,359,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,453,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,332,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,269,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,149,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,148,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,344,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,79,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,270,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,330,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,303,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,272,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,424,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,8,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",3,255,-5.1
+"Q-learning (GLIE, eps -> 0.01)",3,289,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,482,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,59,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,263,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,144,-0.020000000000000004
+"Q-learning (GLIE, eps -> 0.01)",3,54,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",3,261,-0.04000000000000001
+Q-learning (eps floor 0.1),4,169,-0.06000000000000001
+Q-learning (eps floor 0.1),4,516,-0.04000000000000001
+Q-learning (eps floor 0.1),4,536,-5.06
+Q-learning (eps floor 0.1),4,225,-0.06000000000000001
+Q-learning (eps floor 0.1),4,252,-0.04000000000000001
+Q-learning (eps floor 0.1),4,188,-0.04000000000000001
+Q-learning (eps floor 0.1),4,132,-0.08000000000000002
+Q-learning (eps floor 0.1),4,448,-1.08
+Q-learning (eps floor 0.1),4,60,-0.04000000000000001
+Q-learning (eps floor 0.1),4,423,-0.06000000000000001
+Q-learning (eps floor 0.1),4,140,-0.04000000000000001
+Q-learning (eps floor 0.1),4,95,-0.04000000000000001
+Q-learning (eps floor 0.1),4,514,-0.08000000000000002
+Q-learning (eps floor 0.1),4,150,-0.08000000000000002
+Q-learning (eps floor 0.1),4,523,-0.06000000000000001
+Q-learning (eps floor 0.1),4,75,-0.04000000000000001
+Q-learning (eps floor 0.1),4,206,-0.04000000000000001
+Q-learning (eps floor 0.1),4,392,-0.04000000000000001
+Q-learning (eps floor 0.1),4,316,-0.04000000000000001
+Q-learning (eps floor 0.1),4,431,-1.06
+Q-learning (eps floor 0.1),4,294,-0.08000000000000002
+Q-learning (eps floor 0.1),4,190,-0.06000000000000001
+Q-learning (eps floor 0.1),4,39,-0.08000000000000002
+Q-learning (eps floor 0.1),4,223,-0.04000000000000001
+Q-learning (eps floor 0.1),4,196,-0.06000000000000001
+Q-learning (eps floor 0.1),4,47,-0.08000000000000002
+Q-learning (eps floor 0.1),4,433,-0.04000000000000001
+Q-learning (eps floor 0.1),4,360,-0.06000000000000001
+Q-learning (eps floor 0.1),4,189,-0.06000000000000001
+Q-learning (eps floor 0.1),4,526,-0.06000000000000001
+Q-learning (eps floor 0.1),4,201,-0.04000000000000001
+Q-learning (eps floor 0.1),4,236,-0.04000000000000001
+Q-learning (eps floor 0.1),4,375,-0.06000000000000001
+Q-learning (eps floor 0.1),4,296,-0.04000000000000001
+Q-learning (eps floor 0.1),4,422,-0.04000000000000001
+Q-learning (eps floor 0.1),4,473,-0.08000000000000002
+Q-learning (eps floor 0.1),4,560,-0.06000000000000001
+Q-learning (eps floor 0.1),4,353,-0.04000000000000001
+Q-learning (eps floor 0.1),4,70,-0.04000000000000001
+Q-learning (eps floor 0.1),4,501,-0.06000000000000001
+Q-learning (eps floor 0.1),4,400,-0.04000000000000001
+Q-learning (eps floor 0.1),4,357,-0.08000000000000002
+Q-learning (eps floor 0.1),4,414,-0.04000000000000001
+Q-learning (eps floor 0.1),4,209,-0.06000000000000001
+Q-learning (eps floor 0.1),4,88,-0.06000000000000001
+Q-learning (eps floor 0.1),4,314,-0.04000000000000001
+Q-learning (eps floor 0.1),4,557,-0.04000000000000001
+Q-learning (eps floor 0.1),4,488,-0.04000000000000001
+Q-learning (eps floor 0.1),4,506,-0.04000000000000001
+Q-learning (eps floor 0.1),4,403,-0.06000000000000001
+Q-learning (eps floor 0.1),4,235,-0.06000000000000001
+Q-learning (eps floor 0.1),4,492,-0.04000000000000001
+Q-learning (eps floor 0.1),4,117,-0.04000000000000001
+Q-learning (eps floor 0.1),4,463,-0.04000000000000001
+Q-learning (eps floor 0.1),4,317,-0.04000000000000001
+Q-learning (eps floor 0.1),4,92,-0.06000000000000001
+Q-learning (eps floor 0.1),4,368,-0.04000000000000001
+Q-learning (eps floor 0.1),4,425,-0.04000000000000001
+Q-learning (eps floor 0.1),4,436,-0.08000000000000002
+Q-learning (eps floor 0.1),4,282,-0.04000000000000001
+Q-learning (eps floor 0.1),4,415,-0.04000000000000001
+Q-learning (eps floor 0.1),4,237,-5.08
+Q-learning (eps floor 0.1),4,389,-0.04000000000000001
+Q-learning (eps floor 0.1),4,157,-1.08
+Q-learning (eps floor 0.1),4,331,-0.08000000000000002
+Q-learning (eps floor 0.1),4,364,-0.06000000000000001
+Q-learning (eps floor 0.1),4,147,-0.06000000000000001
+Q-learning (eps floor 0.1),4,564,-0.04000000000000001
+Q-learning (eps floor 0.1),4,385,-5.06
+Q-learning (eps floor 0.1),4,49,-1.08
+Q-learning (eps floor 0.1),4,250,-0.04000000000000001
+Q-learning (eps floor 0.1),4,240,-0.08000000000000002
+Q-learning (eps floor 0.1),4,452,-0.04000000000000001
+Q-learning (eps floor 0.1),4,356,-0.06000000000000001
+Q-learning (eps floor 0.1),4,416,-0.04000000000000001
+Q-learning (eps floor 0.1),4,216,-0.04000000000000001
+Q-learning (eps floor 0.1),4,232,-0.04000000000000001
+Q-learning (eps floor 0.1),4,348,-0.04000000000000001
+Q-learning (eps floor 0.1),4,100,-0.10000000000000002
+Q-learning (eps floor 0.1),4,247,-0.08000000000000002
+Q-learning (eps floor 0.1),4,556,-0.04000000000000001
+Q-learning (eps floor 0.1),4,458,-0.08000000000000002
+Q-learning (eps floor 0.1),4,327,-0.04000000000000001
+Q-learning (eps floor 0.1),4,257,-0.04000000000000001
+Q-learning (eps floor 0.1),4,43,-0.04000000000000001
+Q-learning (eps floor 0.1),4,373,-0.04000000000000001
+Q-learning (eps floor 0.1),4,409,-0.06000000000000001
+Q-learning (eps floor 0.1),4,30,-0.04000000000000001
+Q-learning (eps floor 0.1),4,87,-0.04000000000000001
+Q-learning (eps floor 0.1),4,19,-0.08000000000000002
+Q-learning (eps floor 0.1),4,83,-0.04000000000000001
+Q-learning (eps floor 0.1),4,396,-1.08
+Q-learning (eps floor 0.1),4,115,-0.08000000000000002
+Q-learning (eps floor 0.1),4,53,-5.08
+Q-learning (eps floor 0.1),4,171,-0.08000000000000002
+Q-learning (eps floor 0.1),4,167,-0.04000000000000001
+Q-learning (eps floor 0.1),4,59,-0.04000000000000001
+Q-learning (eps floor 0.1),4,377,-0.08000000000000002
+Q-learning (eps floor 0.1),4,388,-0.04000000000000001
+Q-learning (eps floor 0.1),4,256,-0.04000000000000001
+Q-learning (eps floor 0.1),4,507,-0.04000000000000001
+Q-learning (eps floor 0.1),4,266,-0.04000000000000001
+Q-learning (eps floor 0.1),4,2,-0.04000000000000001
+Q-learning (eps floor 0.1),4,312,-0.06000000000000001
+Q-learning (eps floor 0.1),4,251,-0.04000000000000001
+Q-learning (eps floor 0.1),4,90,-0.08000000000000002
+Q-learning (eps floor 0.1),4,406,-0.06000000000000001
+Q-learning (eps floor 0.1),4,166,-0.04000000000000001
+Q-learning (eps floor 0.1),4,50,-0.04000000000000001
+Q-learning (eps floor 0.1),4,116,-0.04000000000000001
+Q-learning (eps floor 0.1),4,120,-0.04000000000000001
+Q-learning (eps floor 0.1),4,447,-0.06000000000000001
+Q-learning (eps floor 0.1),4,418,-0.08000000000000002
+Q-learning (eps floor 0.1),4,407,-0.08000000000000002
+Q-learning (eps floor 0.1),4,129,-0.04000000000000001
+Q-learning (eps floor 0.1),4,81,-1.08
+Q-learning (eps floor 0.1),4,380,-0.04000000000000001
+Q-learning (eps floor 0.1),4,139,-0.04000000000000001
+Q-learning (eps floor 0.1),4,289,-0.04000000000000001
+Q-learning (eps floor 0.1),4,155,-0.06000000000000001
+Q-learning (eps floor 0.1),4,402,-0.08000000000000002
+Q-learning (eps floor 0.1),4,361,-0.08000000000000002
+Q-learning (eps floor 0.1),4,530,-0.06000000000000001
+Q-learning (eps floor 0.1),4,111,-0.06000000000000001
+Q-learning (eps floor 0.1),4,339,-0.04000000000000001
+Q-learning (eps floor 0.1),4,197,-0.08000000000000002
+Q-learning (eps floor 0.1),4,1,-0.04000000000000001
+Q-learning (eps floor 0.1),4,277,-5.08
+Q-learning (eps floor 0.1),4,336,-0.06000000000000001
+Q-learning (eps floor 0.1),4,55,-0.04000000000000001
+Q-learning (eps floor 0.1),4,86,-5.06
+Q-learning (eps floor 0.1),4,205,-5.06
+Q-learning (eps floor 0.1),4,123,-0.08000000000000002
+Q-learning (eps floor 0.1),4,481,-0.06000000000000001
+Q-learning (eps floor 0.1),4,141,-5.08
+Q-learning (eps floor 0.1),4,439,-0.06000000000000001
+Q-learning (eps floor 0.1),4,221,-0.08000000000000002
+Q-learning (eps floor 0.1),4,495,-1.08
+Q-learning (eps floor 0.1),4,48,-0.08000000000000002
+Q-learning (eps floor 0.1),4,529,-0.08000000000000002
+Q-learning (eps floor 0.1),4,354,-0.04000000000000001
+Q-learning (eps floor 0.1),4,408,-0.04000000000000001
+Q-learning (eps floor 0.1),4,62,-0.04000000000000001
+Q-learning (eps floor 0.1),4,359,-0.04000000000000001
+Q-learning (eps floor 0.1),4,399,-0.10000000000000002
+Q-learning (eps floor 0.1),4,248,-0.04000000000000001
+Q-learning (eps floor 0.1),4,555,-0.04000000000000001
+Q-learning (eps floor 0.1),4,309,-0.06000000000000001
+Q-learning (eps floor 0.1),4,96,-0.04000000000000001
+Q-learning (eps floor 0.1),4,9,-0.06000000000000001
+Q-learning (eps floor 0.1),4,489,-0.08000000000000002
+Q-learning (eps floor 0.1),4,563,-0.04000000000000001
+Q-learning (eps floor 0.1),4,382,-0.06000000000000001
+Q-learning (eps floor 0.1),4,143,-0.08000000000000002
+Q-learning (eps floor 0.1),4,265,-0.04000000000000001
+Q-learning (eps floor 0.1),4,22,-0.04000000000000001
+Q-learning (eps floor 0.1),4,181,-0.04000000000000001
+Q-learning (eps floor 0.1),4,325,-0.08000000000000002
+Q-learning (eps floor 0.1),4,532,-0.08000000000000002
+Q-learning (eps floor 0.1),4,324,-0.08000000000000002
+Q-learning (eps floor 0.1),4,401,-0.08000000000000002
+Q-learning (eps floor 0.1),4,4,-0.04000000000000001
+Q-learning (eps floor 0.1),4,450,-0.04000000000000001
+Q-learning (eps floor 0.1),4,379,-0.06000000000000001
+Q-learning (eps floor 0.1),4,191,-0.08000000000000002
+Q-learning (eps floor 0.1),4,262,-0.04000000000000001
+Q-learning (eps floor 0.1),4,54,-0.04000000000000001
+Q-learning (eps floor 0.1),4,204,-0.06000000000000001
+Q-learning (eps floor 0.1),4,437,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,169,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,516,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,536,-5.06
+"Q-learning (GLIE, eps -> 0.01)",4,225,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,252,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,188,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,132,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,448,-1.1
+"Q-learning (GLIE, eps -> 0.01)",4,60,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,423,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,140,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,95,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,514,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,150,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,523,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,75,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,206,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,392,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,316,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,431,-1.06
+"Q-learning (GLIE, eps -> 0.01)",4,294,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,190,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,39,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,223,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,196,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,47,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,433,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,360,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,189,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,526,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,201,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,236,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,375,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,296,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,422,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,473,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,560,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,353,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,70,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,501,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,400,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,357,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,414,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,209,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,88,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,314,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,557,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,488,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,506,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,403,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,235,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,492,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,117,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,463,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,317,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,92,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,368,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,425,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,436,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,282,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,415,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,237,-5.08
+"Q-learning (GLIE, eps -> 0.01)",4,389,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,157,-1.08
+"Q-learning (GLIE, eps -> 0.01)",4,331,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,364,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,147,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,564,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,385,-5.06
+"Q-learning (GLIE, eps -> 0.01)",4,49,-1.1
+"Q-learning (GLIE, eps -> 0.01)",4,250,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,240,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,452,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,356,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,416,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,216,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,232,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,348,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,100,-0.10000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,247,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,556,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,458,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,327,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,257,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,43,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,373,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,409,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,30,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,87,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,19,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,83,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,396,-1.08
+"Q-learning (GLIE, eps -> 0.01)",4,115,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,53,-5.08
+"Q-learning (GLIE, eps -> 0.01)",4,171,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,167,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,59,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,377,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,388,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,256,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,507,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,266,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,2,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,312,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,251,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,90,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,406,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,166,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,50,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,116,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,120,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,447,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,418,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,407,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,129,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,81,-1.08
+"Q-learning (GLIE, eps -> 0.01)",4,380,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,139,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,289,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,155,-1.08
+"Q-learning (GLIE, eps -> 0.01)",4,402,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,361,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,530,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,111,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,339,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,197,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,1,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,277,-5.08
+"Q-learning (GLIE, eps -> 0.01)",4,336,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,55,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,86,-5.06
+"Q-learning (GLIE, eps -> 0.01)",4,205,-5.06
+"Q-learning (GLIE, eps -> 0.01)",4,123,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,481,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,141,-5.08
+"Q-learning (GLIE, eps -> 0.01)",4,439,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,221,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,495,-1.1
+"Q-learning (GLIE, eps -> 0.01)",4,48,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,529,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,354,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,408,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,62,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,359,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,399,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,248,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,555,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,309,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,96,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,9,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,489,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,563,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,382,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,143,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,265,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,22,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,181,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,325,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,532,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,324,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,401,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,4,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,450,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,379,-0.06000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,191,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,262,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,54,-0.04000000000000001
+"Q-learning (GLIE, eps -> 0.01)",4,204,-0.08000000000000002
+"Q-learning (GLIE, eps -> 0.01)",4,437,-0.04000000000000001
+Maskable PPO,0,237,-0.020000000000000004
+Maskable PPO,0,226,-0.020000000000000004
+Maskable PPO,0,67,-0.020000000000000004
+Maskable PPO,0,174,-0.020000000000000004
+Maskable PPO,0,102,-0.020000000000000004
+Maskable PPO,0,183,-0.020000000000000004
+Maskable PPO,0,82,-0.020000000000000004
+Maskable PPO,0,369,-0.020000000000000004
+Maskable PPO,0,50,-0.020000000000000004
+Maskable PPO,0,138,-0.020000000000000004
+Maskable PPO,0,187,-0.020000000000000004
+Maskable PPO,0,462,-0.06000000000000001
+Maskable PPO,0,179,-0.020000000000000004
+Maskable PPO,0,35,-0.020000000000000004
+Maskable PPO,0,378,-0.06000000000000001
+Maskable PPO,0,502,-0.020000000000000004
+Maskable PPO,0,152,-0.020000000000000004
+Maskable PPO,0,171,-0.020000000000000004
+Maskable PPO,0,14,-0.06000000000000001
+Maskable PPO,0,23,-0.020000000000000004
+Maskable PPO,0,243,-0.04000000000000001
+Maskable PPO,0,445,-0.020000000000000004
+Maskable PPO,0,139,-0.020000000000000004
+Maskable PPO,0,247,-0.08000000000000002
+Maskable PPO,0,271,-0.020000000000000004
+Maskable PPO,0,345,-0.020000000000000004
+Maskable PPO,0,249,-0.020000000000000004
+Maskable PPO,0,233,-0.020000000000000004
+Maskable PPO,0,501,-0.06000000000000001
+Maskable PPO,0,80,-0.020000000000000004
+Maskable PPO,0,170,-0.020000000000000004
+Maskable PPO,0,398,-0.020000000000000004
+Maskable PPO,0,275,-0.020000000000000004
+Maskable PPO,0,544,-0.04000000000000001
+Maskable PPO,0,342,-0.020000000000000004
+Maskable PPO,0,309,-0.04000000000000001
+Maskable PPO,0,267,-0.04000000000000001
+Maskable PPO,0,100,-5.06
+Maskable PPO,0,495,-0.06000000000000001
+Maskable PPO,0,96,-0.020000000000000004
+Maskable PPO,0,95,-0.020000000000000004
+Maskable PPO,0,473,-0.020000000000000004
+Maskable PPO,0,288,-0.020000000000000004
+Maskable PPO,0,265,-0.020000000000000004
+Maskable PPO,0,87,-0.020000000000000004
+Maskable PPO,0,534,-0.020000000000000004
+Maskable PPO,0,218,-0.020000000000000004
+Maskable PPO,0,467,-0.020000000000000004
+Maskable PPO,0,215,-0.06000000000000001
+Maskable PPO,0,402,-0.06000000000000001
+Maskable PPO,0,421,-1.02
+Maskable PPO,0,515,-0.020000000000000004
+Maskable PPO,0,131,-0.020000000000000004
+Maskable PPO,0,413,-0.06000000000000001
+Maskable PPO,0,16,-0.020000000000000004
+Maskable PPO,0,175,-0.020000000000000004
+Maskable PPO,0,105,-0.06000000000000001
+Maskable PPO,0,508,-0.06000000000000001
+Maskable PPO,0,428,-0.020000000000000004
+Maskable PPO,0,510,-0.020000000000000004
+Maskable PPO,0,525,-0.020000000000000004
+Maskable PPO,0,192,-0.020000000000000004
+Maskable PPO,0,333,-0.020000000000000004
+Maskable PPO,0,110,-0.020000000000000004
+Maskable PPO,0,113,-0.020000000000000004
+Maskable PPO,0,30,-0.020000000000000004
+Maskable PPO,0,1,-0.020000000000000004
+Maskable PPO,0,194,-0.020000000000000004
+Maskable PPO,0,129,-0.020000000000000004
+Maskable PPO,0,565,-0.020000000000000004
+Maskable PPO,0,172,-0.020000000000000004
+Maskable PPO,0,557,-0.020000000000000004
+Maskable PPO,0,257,-0.020000000000000004
+Maskable PPO,0,323,-0.020000000000000004
+Maskable PPO,0,258,-0.020000000000000004
+Maskable PPO,0,360,-0.020000000000000004
+Maskable PPO,0,268,-0.06000000000000001
+Maskable PPO,0,177,-0.020000000000000004
+Maskable PPO,0,125,-0.04000000000000001
+Maskable PPO,0,112,-0.06000000000000001
+Maskable PPO,0,11,-0.020000000000000004
+Maskable PPO,0,486,-0.06000000000000001
+Maskable PPO,0,231,-0.020000000000000004
+Maskable PPO,0,304,-0.020000000000000004
+Maskable PPO,0,165,-0.04000000000000001
+Maskable PPO,0,180,-0.020000000000000004
+Maskable PPO,0,51,-0.04000000000000001
+Maskable PPO,0,529,-0.020000000000000004
+Maskable PPO,0,344,-0.020000000000000004
+Maskable PPO,0,135,-0.08000000000000002
+Maskable PPO,0,279,-0.04000000000000001
+Maskable PPO,0,511,-0.04000000000000001
+Maskable PPO,0,20,-0.06000000000000001
+Maskable PPO,0,294,-0.04000000000000001
+Maskable PPO,0,228,-1.08
+Maskable PPO,0,434,-0.04000000000000001
+Maskable PPO,0,238,-0.06000000000000001
+Maskable PPO,0,311,-0.04000000000000001
+Maskable PPO,0,276,-0.020000000000000004
+Maskable PPO,0,393,-0.020000000000000004
+Maskable PPO,0,34,-0.020000000000000004
+Maskable PPO,0,458,-0.04000000000000001
+Maskable PPO,0,283,-0.020000000000000004
+Maskable PPO,0,370,-0.020000000000000004
+Maskable PPO,0,224,-0.06000000000000001
+Maskable PPO,0,57,-0.020000000000000004
+Maskable PPO,0,543,-0.04000000000000001
+Maskable PPO,0,409,-0.04000000000000001
+Maskable PPO,0,427,-0.020000000000000004
+Maskable PPO,0,154,-0.08000000000000002
+Maskable PPO,0,392,-0.020000000000000004
+Maskable PPO,0,40,-5.06
+Maskable PPO,0,364,-0.04000000000000001
+Maskable PPO,0,552,-0.04000000000000001
+Maskable PPO,0,211,-0.020000000000000004
+Maskable PPO,0,22,-0.020000000000000004
+Maskable PPO,0,567,-0.020000000000000004
+Maskable PPO,0,134,-0.020000000000000004
+Maskable PPO,0,430,-0.020000000000000004
+Maskable PPO,0,146,-5.1
+Maskable PPO,0,108,-0.020000000000000004
+Maskable PPO,0,322,-0.08000000000000002
+Maskable PPO,0,217,-0.020000000000000004
+Maskable PPO,0,352,-0.020000000000000004
+Maskable PPO,0,188,-0.020000000000000004
+Maskable PPO,0,341,-0.020000000000000004
+Maskable PPO,0,3,-0.06000000000000001
+Maskable PPO,0,547,-0.020000000000000004
+Maskable PPO,0,490,-0.04000000000000001
+Maskable PPO,0,143,-0.06000000000000001
+Maskable PPO,0,414,-5.06
+Maskable PPO,0,66,-0.020000000000000004
+Maskable PPO,0,76,-0.04000000000000001
+Maskable PPO,0,465,-1.02
+Maskable PPO,0,156,-0.020000000000000004
+Maskable PPO,0,466,-0.1
+Maskable PPO,0,390,-0.020000000000000004
+Maskable PPO,0,193,-0.06000000000000001
+Maskable PPO,0,280,-0.020000000000000004
+Maskable PPO,0,536,-0.08000000000000002
+Maskable PPO,0,441,-0.020000000000000004
+Maskable PPO,0,21,-0.020000000000000004
+Maskable PPO,0,431,-0.1
+Maskable PPO,0,444,-0.020000000000000004
+Maskable PPO,0,499,-0.020000000000000004
+Maskable PPO,0,301,-0.06000000000000001
+Maskable PPO,0,319,-0.020000000000000004
+Maskable PPO,0,282,-0.020000000000000004
+Maskable PPO,0,307,-0.020000000000000004
+Maskable PPO,0,240,-0.06000000000000001
+Maskable PPO,0,317,-0.020000000000000004
+Maskable PPO,0,302,-0.020000000000000004
+Maskable PPO,0,73,-5.06
+Maskable PPO,0,115,-0.020000000000000004
+Maskable PPO,0,287,-0.020000000000000004
+Maskable PPO,0,191,-0.04000000000000001
+Maskable PPO,0,496,-1.06
+Maskable PPO,0,104,-0.020000000000000004
+Maskable PPO,0,176,-0.020000000000000004
+Maskable PPO,0,7,-0.08000000000000002
+Maskable PPO,0,487,-0.020000000000000004
+Maskable PPO,0,351,-0.020000000000000004
+Maskable PPO,0,377,-0.04000000000000001
+Maskable PPO,0,78,-0.020000000000000004
+Maskable PPO,0,315,-0.020000000000000004
+Maskable PPO,0,29,-0.020000000000000004
+Maskable PPO,0,425,-0.020000000000000004
+Maskable PPO,0,184,-0.020000000000000004
+Maskable PPO,0,504,-0.020000000000000004
+Maskable PPO,1,251,-0.020000000000000004
+Maskable PPO,1,97,-0.020000000000000004
+Maskable PPO,1,172,-0.020000000000000004
+Maskable PPO,1,388,-0.04000000000000001
+Maskable PPO,1,317,-0.020000000000000004
+Maskable PPO,1,501,-0.020000000000000004
+Maskable PPO,1,282,-0.020000000000000004
+Maskable PPO,1,64,-0.020000000000000004
+Maskable PPO,1,146,-0.020000000000000004
+Maskable PPO,1,106,-0.06000000000000001
+Maskable PPO,1,360,-0.020000000000000004
+Maskable PPO,1,374,-0.020000000000000004
+Maskable PPO,1,42,-0.020000000000000004
+Maskable PPO,1,79,-0.020000000000000004
+Maskable PPO,1,536,-0.06000000000000001
+Maskable PPO,1,333,-0.020000000000000004
+Maskable PPO,1,510,-0.04000000000000001
+Maskable PPO,1,272,-0.020000000000000004
+Maskable PPO,1,418,-0.04000000000000001
+Maskable PPO,1,37,-0.020000000000000004
+Maskable PPO,1,26,-0.020000000000000004
+Maskable PPO,1,497,-0.06000000000000001
+Maskable PPO,1,375,-0.04000000000000001
+Maskable PPO,1,245,-0.020000000000000004
+Maskable PPO,1,126,-0.06000000000000001
+Maskable PPO,1,125,-0.020000000000000004
+Maskable PPO,1,313,-0.020000000000000004
+Maskable PPO,1,124,-0.06000000000000001
+Maskable PPO,1,248,-0.020000000000000004
+Maskable PPO,1,194,-0.020000000000000004
+Maskable PPO,1,197,-0.08000000000000002
+Maskable PPO,1,38,-5.02
+Maskable PPO,1,162,-0.020000000000000004
+Maskable PPO,1,519,-0.04000000000000001
+Maskable PPO,1,49,-1.06
+Maskable PPO,1,516,-0.020000000000000004
+Maskable PPO,1,493,-0.020000000000000004
+Maskable PPO,1,68,-1.02
+Maskable PPO,1,34,-0.020000000000000004
+Maskable PPO,1,160,-0.020000000000000004
+Maskable PPO,1,372,-0.020000000000000004
+Maskable PPO,1,426,-0.04000000000000001
+Maskable PPO,1,224,-0.06000000000000001
+Maskable PPO,1,462,-0.020000000000000004
+Maskable PPO,1,94,-0.020000000000000004
+Maskable PPO,1,457,-0.020000000000000004
+Maskable PPO,1,30,-0.020000000000000004
+Maskable PPO,1,219,-0.020000000000000004
+Maskable PPO,1,390,-0.020000000000000004
+Maskable PPO,1,201,-0.020000000000000004
+Maskable PPO,1,350,-0.020000000000000004
+Maskable PPO,1,293,-0.06000000000000001
+Maskable PPO,1,75,-0.020000000000000004
+Maskable PPO,1,474,-0.020000000000000004
+Maskable PPO,1,459,-0.020000000000000004
+Maskable PPO,1,354,-0.020000000000000004
+Maskable PPO,1,92,-0.04000000000000001
+Maskable PPO,1,365,-0.020000000000000004
+Maskable PPO,1,553,-0.020000000000000004
+Maskable PPO,1,218,-0.020000000000000004
+Maskable PPO,1,458,-0.020000000000000004
+Maskable PPO,1,327,-0.020000000000000004
+Maskable PPO,1,432,-0.020000000000000004
+Maskable PPO,1,357,-0.020000000000000004
+Maskable PPO,1,112,-1.02
+Maskable PPO,1,407,-0.020000000000000004
+Maskable PPO,1,85,-0.020000000000000004
+Maskable PPO,1,98,-0.04000000000000001
+Maskable PPO,1,211,-0.020000000000000004
+Maskable PPO,1,155,-0.06000000000000001
+Maskable PPO,1,168,-0.020000000000000004
+Maskable PPO,1,195,-0.04000000000000001
+Maskable PPO,1,542,-1.06
+Maskable PPO,1,273,-0.020000000000000004
+Maskable PPO,1,305,-0.020000000000000004
+Maskable PPO,1,28,-0.020000000000000004
+Maskable PPO,1,478,-0.020000000000000004
+Maskable PPO,1,396,-1.02
+Maskable PPO,1,314,-0.020000000000000004
+Maskable PPO,1,513,-0.04000000000000001
+Maskable PPO,1,240,-0.04000000000000001
+Maskable PPO,1,144,-0.020000000000000004
+Maskable PPO,1,291,-1.02
+Maskable PPO,1,549,-0.020000000000000004
+Maskable PPO,1,258,-0.020000000000000004
+Maskable PPO,1,489,-0.08000000000000002
+Maskable PPO,1,331,-0.04000000000000001
+Maskable PPO,1,395,-0.020000000000000004
+Maskable PPO,1,50,-0.020000000000000004
+Maskable PPO,1,398,-0.020000000000000004
+Maskable PPO,1,320,-0.04000000000000001
+Maskable PPO,1,55,-0.020000000000000004
+Maskable PPO,1,429,-0.020000000000000004
+Maskable PPO,1,345,-0.020000000000000004
+Maskable PPO,1,480,-0.020000000000000004
+Maskable PPO,1,100,-0.06000000000000001
+Maskable PPO,1,213,-0.06000000000000001
+Maskable PPO,1,301,-0.020000000000000004
+Maskable PPO,1,215,-0.020000000000000004
+Maskable PPO,1,158,-0.020000000000000004
+Maskable PPO,1,546,-0.020000000000000004
+Maskable PPO,1,384,-0.04000000000000001
+Maskable PPO,1,358,-0.020000000000000004
+Maskable PPO,1,524,-0.020000000000000004
+Maskable PPO,1,3,-0.020000000000000004
+Maskable PPO,1,527,-0.04000000000000001
+Maskable PPO,1,129,-0.020000000000000004
+Maskable PPO,1,60,-0.020000000000000004
+Maskable PPO,1,509,-0.020000000000000004
+Maskable PPO,1,498,-0.020000000000000004
+Maskable PPO,1,114,-0.04000000000000001
+Maskable PPO,1,541,-1.06
+Maskable PPO,1,298,-0.020000000000000004
+Maskable PPO,1,348,-0.020000000000000004
+Maskable PPO,1,433,-0.020000000000000004
+Maskable PPO,1,351,-0.020000000000000004
+Maskable PPO,1,295,-0.020000000000000004
+Maskable PPO,1,332,-0.020000000000000004
+Maskable PPO,1,312,-0.04000000000000001
+Maskable PPO,1,33,-0.020000000000000004
+Maskable PPO,1,91,-0.020000000000000004
+Maskable PPO,1,515,-0.06000000000000001
+Maskable PPO,1,338,-0.020000000000000004
+Maskable PPO,1,483,-0.06000000000000001
+Maskable PPO,1,62,-0.020000000000000004
+Maskable PPO,1,469,-0.06000000000000001
+Maskable PPO,1,442,-0.020000000000000004
+Maskable PPO,1,179,-0.020000000000000004
+Maskable PPO,1,202,-0.020000000000000004
+Maskable PPO,1,214,-0.020000000000000004
+Maskable PPO,1,95,-0.020000000000000004
+Maskable PPO,1,417,-0.020000000000000004
+Maskable PPO,1,216,-0.06000000000000001
+Maskable PPO,1,302,-0.020000000000000004
+Maskable PPO,1,41,-5.06
+Maskable PPO,1,558,-0.06000000000000001
+Maskable PPO,1,371,-0.04000000000000001
+Maskable PPO,1,552,-0.020000000000000004
+Maskable PPO,1,356,-0.06000000000000001
+Maskable PPO,1,256,-0.020000000000000004
+Maskable PPO,1,455,-0.020000000000000004
+Maskable PPO,1,118,-0.020000000000000004
+Maskable PPO,1,492,-0.020000000000000004
+Maskable PPO,1,132,-0.06000000000000001
+Maskable PPO,1,341,-0.06000000000000001
+Maskable PPO,1,421,-0.04000000000000001
+Maskable PPO,1,349,-0.020000000000000004
+Maskable PPO,1,523,-0.06000000000000001
+Maskable PPO,1,12,-0.020000000000000004
+Maskable PPO,1,556,-0.020000000000000004
+Maskable PPO,1,561,-0.020000000000000004
+Maskable PPO,1,325,-0.020000000000000004
+Maskable PPO,1,266,-0.020000000000000004
+Maskable PPO,1,58,-0.020000000000000004
+Maskable PPO,1,328,-0.020000000000000004
+Maskable PPO,1,164,-0.020000000000000004
+Maskable PPO,1,46,-0.020000000000000004
+Maskable PPO,1,306,-0.020000000000000004
+Maskable PPO,1,2,-0.020000000000000004
+Maskable PPO,1,554,-0.020000000000000004
+Maskable PPO,1,307,-0.020000000000000004
+Maskable PPO,1,292,-0.04000000000000001
+Maskable PPO,1,72,-0.020000000000000004
+Maskable PPO,1,174,-0.020000000000000004
+Maskable PPO,1,246,-0.020000000000000004
+Maskable PPO,1,205,-5.04
+Maskable PPO,1,102,-0.020000000000000004
+Maskable PPO,1,499,-0.020000000000000004
+Maskable PPO,1,255,-5.04
+Maskable PPO,2,141,-0.020000000000000004
+Maskable PPO,2,91,-5.04
+Maskable PPO,2,407,-0.04000000000000001
+Maskable PPO,2,523,-0.08000000000000002
+Maskable PPO,2,398,-0.020000000000000004
+Maskable PPO,2,406,-1.02
+Maskable PPO,2,16,-0.020000000000000004
+Maskable PPO,2,512,-0.06000000000000001
+Maskable PPO,2,421,-1.02
+Maskable PPO,2,516,-0.020000000000000004
+Maskable PPO,2,13,-5.08
+Maskable PPO,2,94,-0.020000000000000004
+Maskable PPO,2,381,-0.020000000000000004
+Maskable PPO,2,115,-0.04000000000000001
+Maskable PPO,2,557,-0.020000000000000004
+Maskable PPO,2,299,-0.020000000000000004
+Maskable PPO,2,232,-0.020000000000000004
+Maskable PPO,2,412,-0.020000000000000004
+Maskable PPO,2,223,-0.020000000000000004
+Maskable PPO,2,444,-0.020000000000000004
+Maskable PPO,2,348,-0.020000000000000004
+Maskable PPO,2,403,-0.1
+Maskable PPO,2,312,-0.04000000000000001
+Maskable PPO,2,307,-0.020000000000000004
+Maskable PPO,2,547,-0.020000000000000004
+Maskable PPO,2,562,-0.020000000000000004
+Maskable PPO,2,501,-0.06000000000000001
+Maskable PPO,2,332,-0.020000000000000004
+Maskable PPO,2,83,-0.020000000000000004
+Maskable PPO,2,296,-0.020000000000000004
+Maskable PPO,2,60,-0.020000000000000004
+Maskable PPO,2,95,-0.020000000000000004
+Maskable PPO,2,552,-0.04000000000000001
+Maskable PPO,2,408,-0.020000000000000004
+Maskable PPO,2,465,-1.02
+Maskable PPO,2,236,-0.020000000000000004
+Maskable PPO,2,326,-0.04000000000000001
+Maskable PPO,2,375,-0.08000000000000002
+Maskable PPO,2,441,-0.020000000000000004
+Maskable PPO,2,96,-0.020000000000000004
+Maskable PPO,2,230,-0.020000000000000004
+Maskable PPO,2,482,-0.08000000000000002
+Maskable PPO,2,473,-0.020000000000000004
+Maskable PPO,2,418,-0.06000000000000001
+Maskable PPO,2,466,-0.04000000000000001
+Maskable PPO,2,117,-0.020000000000000004
+Maskable PPO,2,409,-1.08
+Maskable PPO,2,1,-0.020000000000000004
+Maskable PPO,2,7,-0.06000000000000001
+Maskable PPO,2,310,-0.020000000000000004
+Maskable PPO,2,478,-0.020000000000000004
+Maskable PPO,2,491,-1.02
+Maskable PPO,2,401,-0.04000000000000001
+Maskable PPO,2,131,-0.020000000000000004
+Maskable PPO,2,281,-0.020000000000000004
+Maskable PPO,2,220,-0.04000000000000001
+Maskable PPO,2,84,-0.1
+Maskable PPO,2,225,-0.08000000000000002
+Maskable PPO,2,30,-0.020000000000000004
+Maskable PPO,2,284,-0.04000000000000001
+Maskable PPO,2,254,-0.020000000000000004
+Maskable PPO,2,106,-0.020000000000000004
+Maskable PPO,2,494,-0.1
+Maskable PPO,2,321,-0.020000000000000004
+Maskable PPO,2,526,-0.1
+Maskable PPO,2,458,-0.04000000000000001
+Maskable PPO,2,373,-0.020000000000000004
+Maskable PPO,2,9,-0.06000000000000001
+Maskable PPO,2,133,-1.02
+Maskable PPO,2,341,-0.020000000000000004
+Maskable PPO,2,447,-0.1
+Maskable PPO,2,99,-0.08000000000000002
+Maskable PPO,2,249,-0.020000000000000004
+Maskable PPO,2,470,-0.020000000000000004
+Maskable PPO,2,217,-0.020000000000000004
+Maskable PPO,2,44,-0.06000000000000001
+Maskable PPO,2,85,-0.020000000000000004
+Maskable PPO,2,19,-0.06000000000000001
+Maskable PPO,2,20,-0.08000000000000002
+Maskable PPO,2,460,-0.020000000000000004
+Maskable PPO,2,355,-0.04000000000000001
+Maskable PPO,2,49,-1.08
+Maskable PPO,2,536,-0.08000000000000002
+Maskable PPO,2,274,-0.020000000000000004
+Maskable PPO,2,445,-0.020000000000000004
+Maskable PPO,2,448,-0.04000000000000001
+Maskable PPO,2,405,-0.020000000000000004
+Maskable PPO,2,257,-0.020000000000000004
+Maskable PPO,2,503,-0.020000000000000004
+Maskable PPO,2,21,-0.020000000000000004
+Maskable PPO,2,156,-0.020000000000000004
+Maskable PPO,2,534,-0.020000000000000004
+Maskable PPO,2,357,-0.04000000000000001
+Maskable PPO,2,436,-0.08000000000000002
+Maskable PPO,2,319,-0.020000000000000004
+Maskable PPO,2,556,-0.020000000000000004
+Maskable PPO,2,205,-0.020000000000000004
+Maskable PPO,2,62,-0.020000000000000004
+Maskable PPO,2,252,-0.020000000000000004
+Maskable PPO,2,264,-0.020000000000000004
+Maskable PPO,2,88,-1.08
+Maskable PPO,2,543,-0.04000000000000001
+Maskable PPO,2,63,-0.020000000000000004
+Maskable PPO,2,262,-0.020000000000000004
+Maskable PPO,2,163,-0.04000000000000001
+Maskable PPO,2,434,-0.04000000000000001
+Maskable PPO,2,34,-0.020000000000000004
+Maskable PPO,2,285,-0.020000000000000004
+Maskable PPO,2,463,-0.020000000000000004
+Maskable PPO,2,508,-0.04000000000000001
+Maskable PPO,2,149,-0.04000000000000001
+Maskable PPO,2,467,-0.020000000000000004
+Maskable PPO,2,255,-5.08
+Maskable PPO,2,475,-0.06000000000000001
+Maskable PPO,2,347,-1.02
+Maskable PPO,2,548,-0.020000000000000004
+Maskable PPO,2,102,-0.020000000000000004
+Maskable PPO,2,313,-0.020000000000000004
+Maskable PPO,2,515,-0.020000000000000004
+Maskable PPO,2,335,-0.020000000000000004
+Maskable PPO,2,419,-0.020000000000000004
+Maskable PPO,2,187,-0.020000000000000004
+Maskable PPO,2,268,-0.08000000000000002
+Maskable PPO,2,289,-0.020000000000000004
+Maskable PPO,2,73,-5.04
+Maskable PPO,2,346,-0.020000000000000004
+Maskable PPO,2,414,-0.1
+Maskable PPO,2,68,-0.020000000000000004
+Maskable PPO,2,316,-0.020000000000000004
+Maskable PPO,2,559,-0.020000000000000004
+Maskable PPO,2,152,-0.020000000000000004
+Maskable PPO,2,219,-0.020000000000000004
+Maskable PPO,2,476,-0.04000000000000001
+Maskable PPO,2,43,-0.06000000000000001
+Maskable PPO,2,498,-0.020000000000000004
+Maskable PPO,2,221,-0.08000000000000002
+Maskable PPO,2,239,-0.020000000000000004
+Maskable PPO,2,428,-0.020000000000000004
+Maskable PPO,2,190,-0.06000000000000001
+Maskable PPO,2,195,-0.08000000000000002
+Maskable PPO,2,233,-0.020000000000000004
+Maskable PPO,2,58,-0.04000000000000001
+Maskable PPO,2,208,-1.08
+Maskable PPO,2,64,-0.06000000000000001
+Maskable PPO,2,207,-0.020000000000000004
+Maskable PPO,2,420,-0.020000000000000004
+Maskable PPO,2,46,-0.020000000000000004
+Maskable PPO,2,528,-0.04000000000000001
+Maskable PPO,2,496,-0.08000000000000002
+Maskable PPO,2,24,-0.020000000000000004
+Maskable PPO,2,456,-0.020000000000000004
+Maskable PPO,2,344,-0.020000000000000004
+Maskable PPO,2,57,-0.020000000000000004
+Maskable PPO,2,278,-0.04000000000000001
+Maskable PPO,2,386,-0.06000000000000001
+Maskable PPO,2,121,-0.020000000000000004
+Maskable PPO,2,459,-0.020000000000000004
+Maskable PPO,2,122,-0.020000000000000004
+Maskable PPO,2,109,-0.020000000000000004
+Maskable PPO,2,228,-1.08
+Maskable PPO,2,339,-0.020000000000000004
+Maskable PPO,2,105,-0.06000000000000001
+Maskable PPO,2,37,-0.020000000000000004
+Maskable PPO,2,213,-0.020000000000000004
+Maskable PPO,2,413,-1.08
+Maskable PPO,2,287,-0.04000000000000001
+Maskable PPO,2,286,-0.04000000000000001
+Maskable PPO,2,356,-0.1
+Maskable PPO,2,193,-0.06000000000000001
+Maskable PPO,3,172,-0.04000000000000001
+Maskable PPO,3,202,-0.04000000000000001
+Maskable PPO,3,501,-0.04000000000000001
+Maskable PPO,3,93,-0.08000000000000002
+Maskable PPO,3,99,-0.04000000000000001
+Maskable PPO,3,0,-0.04000000000000001
+Maskable PPO,3,243,-0.06000000000000001
+Maskable PPO,3,242,-0.020000000000000004
+Maskable PPO,3,37,-0.020000000000000004
+Maskable PPO,3,25,-0.04000000000000001
+Maskable PPO,3,114,-0.020000000000000004
+Maskable PPO,3,368,-0.04000000000000001
+Maskable PPO,3,562,-0.04000000000000001
+Maskable PPO,3,547,-0.020000000000000004
+Maskable PPO,3,462,-0.06000000000000001
+Maskable PPO,3,381,-0.020000000000000004
+Maskable PPO,3,193,-0.04000000000000001
+Maskable PPO,3,419,-0.020000000000000004
+Maskable PPO,3,274,-0.08000000000000002
+Maskable PPO,3,534,-0.020000000000000004
+Maskable PPO,3,450,-0.020000000000000004
+Maskable PPO,3,399,-0.020000000000000004
+Maskable PPO,3,348,-0.020000000000000004
+Maskable PPO,3,457,-0.06000000000000001
+Maskable PPO,3,161,-0.04000000000000001
+Maskable PPO,3,474,-0.020000000000000004
+Maskable PPO,3,179,-0.020000000000000004
+Maskable PPO,3,444,-0.04000000000000001
+Maskable PPO,3,252,-0.04000000000000001
+Maskable PPO,3,5,-0.04000000000000001
+Maskable PPO,3,132,-0.08000000000000002
+Maskable PPO,3,186,-0.04000000000000001
+Maskable PPO,3,440,-1.04
+Maskable PPO,3,461,-0.04000000000000001
+Maskable PPO,3,82,-0.04000000000000001
+Maskable PPO,3,459,-0.020000000000000004
+Maskable PPO,3,291,-1.04
+Maskable PPO,3,89,-0.06000000000000001
+Maskable PPO,3,508,-0.06000000000000001
+Maskable PPO,3,320,-0.020000000000000004
+Maskable PPO,3,116,-0.020000000000000004
+Maskable PPO,3,174,-0.020000000000000004
+Maskable PPO,3,323,-0.04000000000000001
+Maskable PPO,3,466,-0.08000000000000002
+Maskable PPO,3,67,-0.020000000000000004
+Maskable PPO,3,241,-0.020000000000000004
+Maskable PPO,3,236,-0.04000000000000001
+Maskable PPO,3,74,-0.08000000000000002
+Maskable PPO,3,113,-0.020000000000000004
+Maskable PPO,3,356,-0.08000000000000002
+Maskable PPO,3,421,-0.08000000000000002
+Maskable PPO,3,139,-0.020000000000000004
+Maskable PPO,3,442,-0.06000000000000001
+Maskable PPO,3,465,-0.1
+Maskable PPO,3,558,-0.08000000000000002
+Maskable PPO,3,81,-1.04
+Maskable PPO,3,136,-0.020000000000000004
+Maskable PPO,3,485,-0.06000000000000001
+Maskable PPO,3,122,-0.04000000000000001
+Maskable PPO,3,404,-0.020000000000000004
+Maskable PPO,3,278,-0.06000000000000001
+Maskable PPO,3,449,-0.04000000000000001
+Maskable PPO,3,115,-0.020000000000000004
+Maskable PPO,3,391,-0.020000000000000004
+Maskable PPO,3,480,-0.06000000000000001
+Maskable PPO,3,95,-0.04000000000000001
+Maskable PPO,3,437,-0.06000000000000001
+Maskable PPO,3,345,-0.020000000000000004
+Maskable PPO,3,306,-0.06000000000000001
+Maskable PPO,3,41,-5.02
+Maskable PPO,3,48,-0.06000000000000001
+Maskable PPO,3,163,-0.020000000000000004
+Maskable PPO,3,138,-0.04000000000000001
+Maskable PPO,3,454,-0.06000000000000001
+Maskable PPO,3,69,-0.020000000000000004
+Maskable PPO,3,489,-0.08000000000000002
+Maskable PPO,3,57,-0.04000000000000001
+Maskable PPO,3,205,-0.1
+Maskable PPO,3,201,-0.04000000000000001
+Maskable PPO,3,56,-0.04000000000000001
+Maskable PPO,3,559,-0.020000000000000004
+Maskable PPO,3,302,-0.04000000000000001
+Maskable PPO,3,307,-0.020000000000000004
+Maskable PPO,3,428,-0.020000000000000004
+Maskable PPO,3,385,-5.1
+Maskable PPO,3,297,-5.02
+Maskable PPO,3,513,-0.06000000000000001
+Maskable PPO,3,514,-0.08000000000000002
+Maskable PPO,3,375,-0.08000000000000002
+Maskable PPO,3,9,-0.04000000000000001
+Maskable PPO,3,17,-0.04000000000000001
+Maskable PPO,3,415,-0.020000000000000004
+Maskable PPO,3,31,-0.04000000000000001
+Maskable PPO,3,147,-0.08000000000000002
+Maskable PPO,3,168,-0.04000000000000001
+Maskable PPO,3,365,-0.04000000000000001
+Maskable PPO,3,30,-0.04000000000000001
+Maskable PPO,3,55,-0.020000000000000004
+Maskable PPO,3,470,-0.020000000000000004
+Maskable PPO,3,517,-0.04000000000000001
+Maskable PPO,3,2,-0.04000000000000001
+Maskable PPO,3,500,-0.06000000000000001
+Maskable PPO,3,101,-0.020000000000000004
+Maskable PPO,3,331,-0.06000000000000001
+Maskable PPO,3,413,-0.1
+Maskable PPO,3,15,-0.04000000000000001
+Maskable PPO,3,456,-0.020000000000000004
+Maskable PPO,3,140,-0.020000000000000004
+Maskable PPO,3,159,-0.020000000000000004
+Maskable PPO,3,191,-0.06000000000000001
+Maskable PPO,3,502,-0.020000000000000004
+Maskable PPO,3,325,-0.06000000000000001
+Maskable PPO,3,110,-0.020000000000000004
+Maskable PPO,3,507,-0.020000000000000004
+Maskable PPO,3,178,-0.06000000000000001
+Maskable PPO,3,254,-0.04000000000000001
+Maskable PPO,3,515,-0.020000000000000004
+Maskable PPO,3,405,-0.020000000000000004
+Maskable PPO,3,315,-0.020000000000000004
+Maskable PPO,3,430,-0.04000000000000001
+Maskable PPO,3,543,-0.1
+Maskable PPO,3,78,-0.04000000000000001
+Maskable PPO,3,536,-5.1
+Maskable PPO,3,422,-0.020000000000000004
+Maskable PPO,3,203,-0.04000000000000001
+Maskable PPO,3,90,-0.06000000000000001
+Maskable PPO,3,154,-0.06000000000000001
+Maskable PPO,3,358,-0.020000000000000004
+Maskable PPO,3,516,-0.04000000000000001
+Maskable PPO,3,47,-0.04000000000000001
+Maskable PPO,3,487,-0.04000000000000001
+Maskable PPO,3,285,-0.020000000000000004
+Maskable PPO,3,195,-0.06000000000000001
+Maskable PPO,3,305,-0.020000000000000004
+Maskable PPO,3,564,-0.04000000000000001
+Maskable PPO,3,10,-0.08000000000000002
+Maskable PPO,3,157,-1.08
+Maskable PPO,3,76,-0.06000000000000001
+Maskable PPO,3,311,-0.06000000000000001
+Maskable PPO,3,350,-0.020000000000000004
+Maskable PPO,3,417,-0.04000000000000001
+Maskable PPO,3,390,-0.020000000000000004
+Maskable PPO,3,371,-0.06000000000000001
+Maskable PPO,3,14,-0.04000000000000001
+Maskable PPO,3,265,-0.04000000000000001
+Maskable PPO,3,541,-1.08
+Maskable PPO,3,317,-0.04000000000000001
+Maskable PPO,3,359,-0.020000000000000004
+Maskable PPO,3,453,-0.06000000000000001
+Maskable PPO,3,332,-0.020000000000000004
+Maskable PPO,3,269,-0.020000000000000004
+Maskable PPO,3,149,-0.06000000000000001
+Maskable PPO,3,148,-1.04
+Maskable PPO,3,344,-0.020000000000000004
+Maskable PPO,3,79,-0.08000000000000002
+Maskable PPO,3,270,-0.06000000000000001
+Maskable PPO,3,330,-0.04000000000000001
+Maskable PPO,3,303,-0.020000000000000004
+Maskable PPO,3,272,-0.04000000000000001
+Maskable PPO,3,424,-0.020000000000000004
+Maskable PPO,3,8,-0.04000000000000001
+Maskable PPO,3,255,-5.06
+Maskable PPO,3,289,-0.020000000000000004
+Maskable PPO,3,482,-0.06000000000000001
+Maskable PPO,3,59,-0.020000000000000004
+Maskable PPO,3,263,-0.08000000000000002
+Maskable PPO,3,144,-0.020000000000000004
+Maskable PPO,3,54,-0.04000000000000001
+Maskable PPO,3,261,-0.08000000000000002
+Maskable PPO,4,169,-0.1
+Maskable PPO,4,516,-0.04000000000000001
+Maskable PPO,4,536,-5.1
+Maskable PPO,4,225,-0.1
+Maskable PPO,4,252,-0.04000000000000001
+Maskable PPO,4,188,-0.020000000000000004
+Maskable PPO,4,132,-0.04000000000000001
+Maskable PPO,4,448,-0.1
+Maskable PPO,4,60,-0.020000000000000004
+Maskable PPO,4,423,-0.1
+Maskable PPO,4,140,-0.020000000000000004
+Maskable PPO,4,95,-0.04000000000000001
+Maskable PPO,4,514,-0.04000000000000001
+Maskable PPO,4,150,-0.04000000000000001
+Maskable PPO,4,523,-0.1
+Maskable PPO,4,75,-0.04000000000000001
+Maskable PPO,4,206,-0.020000000000000004
+Maskable PPO,4,392,-0.04000000000000001
+Maskable PPO,4,316,-0.020000000000000004
+Maskable PPO,4,431,-0.020000000000000004
+Maskable PPO,4,294,-0.04000000000000001
+Maskable PPO,4,190,-0.06000000000000001
+Maskable PPO,4,39,-0.06000000000000001
+Maskable PPO,4,223,-0.04000000000000001
+Maskable PPO,4,196,-0.06000000000000001
+Maskable PPO,4,47,-0.06000000000000001
+Maskable PPO,4,433,-0.04000000000000001
+Maskable PPO,4,360,-0.04000000000000001
+Maskable PPO,4,189,-0.04000000000000001
+Maskable PPO,4,526,-0.1
+Maskable PPO,4,201,-0.04000000000000001
+Maskable PPO,4,236,-0.04000000000000001
+Maskable PPO,4,375,-0.1
+Maskable PPO,4,296,-0.020000000000000004
+Maskable PPO,4,422,-0.020000000000000004
+Maskable PPO,4,473,-0.04000000000000001
+Maskable PPO,4,560,-0.1
+Maskable PPO,4,353,-0.04000000000000001
+Maskable PPO,4,70,-0.04000000000000001
+Maskable PPO,4,501,-0.06000000000000001
+Maskable PPO,4,400,-0.04000000000000001
+Maskable PPO,4,357,-0.04000000000000001
+Maskable PPO,4,414,-0.04000000000000001
+Maskable PPO,4,209,-0.1
+Maskable PPO,4,88,-0.1
+Maskable PPO,4,314,-0.020000000000000004
+Maskable PPO,4,557,-0.020000000000000004
+Maskable PPO,4,488,-0.020000000000000004
+Maskable PPO,4,506,-0.020000000000000004
+Maskable PPO,4,403,-0.1
+Maskable PPO,4,235,-0.1
+Maskable PPO,4,492,-0.04000000000000001
+Maskable PPO,4,117,-0.04000000000000001
+Maskable PPO,4,463,-0.020000000000000004
+Maskable PPO,4,317,-0.04000000000000001
+Maskable PPO,4,92,-0.1
+Maskable PPO,4,368,-0.04000000000000001
+Maskable PPO,4,425,-0.020000000000000004
+Maskable PPO,4,436,-0.04000000000000001
+Maskable PPO,4,282,-0.04000000000000001
+Maskable PPO,4,415,-0.020000000000000004
+Maskable PPO,4,237,-0.04000000000000001
+Maskable PPO,4,389,-0.04000000000000001
+Maskable PPO,4,157,-1.04
+Maskable PPO,4,331,-0.06000000000000001
+Maskable PPO,4,364,-0.04000000000000001
+Maskable PPO,4,147,-0.1
+Maskable PPO,4,564,-0.04000000000000001
+Maskable PPO,4,385,-5.1
+Maskable PPO,4,49,-0.1
+Maskable PPO,4,250,-0.04000000000000001
+Maskable PPO,4,240,-0.06000000000000001
+Maskable PPO,4,452,-0.020000000000000004
+Maskable PPO,4,356,-0.1
+Maskable PPO,4,416,-0.020000000000000004
+Maskable PPO,4,216,-0.020000000000000004
+Maskable PPO,4,232,-0.020000000000000004
+Maskable PPO,4,348,-0.020000000000000004
+Maskable PPO,4,100,-0.04000000000000001
+Maskable PPO,4,247,-0.1
+Maskable PPO,4,556,-0.020000000000000004
+Maskable PPO,4,458,-0.04000000000000001
+Maskable PPO,4,327,-0.020000000000000004
+Maskable PPO,4,257,-0.04000000000000001
+Maskable PPO,4,43,-0.04000000000000001
+Maskable PPO,4,373,-0.04000000000000001
+Maskable PPO,4,409,-0.1
+Maskable PPO,4,30,-0.04000000000000001
+Maskable PPO,4,87,-0.04000000000000001
+Maskable PPO,4,19,-0.06000000000000001
+Maskable PPO,4,83,-0.04000000000000001
+Maskable PPO,4,396,-1.06
+Maskable PPO,4,115,-0.04000000000000001
+Maskable PPO,4,53,-0.04000000000000001
+Maskable PPO,4,171,-0.04000000000000001
+Maskable PPO,4,167,-0.04000000000000001
+Maskable PPO,4,59,-0.020000000000000004
+Maskable PPO,4,377,-0.04000000000000001
+Maskable PPO,4,388,-0.020000000000000004
+Maskable PPO,4,256,-0.04000000000000001
+Maskable PPO,4,507,-0.020000000000000004
+Maskable PPO,4,266,-0.020000000000000004
+Maskable PPO,4,2,-0.04000000000000001
+Maskable PPO,4,312,-0.06000000000000001
+Maskable PPO,4,251,-0.020000000000000004
+Maskable PPO,4,90,-0.04000000000000001
+Maskable PPO,4,406,-0.1
+Maskable PPO,4,166,-0.020000000000000004
+Maskable PPO,4,50,-0.020000000000000004
+Maskable PPO,4,116,-0.020000000000000004
+Maskable PPO,4,120,-0.020000000000000004
+Maskable PPO,4,447,-0.1
+Maskable PPO,4,418,-0.06000000000000001
+Maskable PPO,4,407,-0.04000000000000001
+Maskable PPO,4,129,-0.04000000000000001
+Maskable PPO,4,81,-1.06
+Maskable PPO,4,380,-0.020000000000000004
+Maskable PPO,4,139,-0.020000000000000004
+Maskable PPO,4,289,-0.020000000000000004
+Maskable PPO,4,155,-0.1
+Maskable PPO,4,402,-0.04000000000000001
+Maskable PPO,4,361,-0.04000000000000001
+Maskable PPO,4,530,-0.1
+Maskable PPO,4,111,-0.020000000000000004
+Maskable PPO,4,339,-0.04000000000000001
+Maskable PPO,4,197,-0.04000000000000001
+Maskable PPO,4,1,-0.04000000000000001
+Maskable PPO,4,277,-0.04000000000000001
+Maskable PPO,4,336,-0.04000000000000001
+Maskable PPO,4,55,-0.020000000000000004
+Maskable PPO,4,86,-5.1
+Maskable PPO,4,205,-0.1
+Maskable PPO,4,123,-0.06000000000000001
+Maskable PPO,4,481,-0.1
+Maskable PPO,4,141,-0.04000000000000001
+Maskable PPO,4,439,-0.06000000000000001
+Maskable PPO,4,221,-0.06000000000000001
+Maskable PPO,4,495,-0.1
+Maskable PPO,4,48,-0.04000000000000001
+Maskable PPO,4,529,-0.04000000000000001
+Maskable PPO,4,354,-0.020000000000000004
+Maskable PPO,4,408,-0.04000000000000001
+Maskable PPO,4,62,-0.04000000000000001
+Maskable PPO,4,359,-0.020000000000000004
+Maskable PPO,4,399,-0.04000000000000001
+Maskable PPO,4,248,-0.020000000000000004
+Maskable PPO,4,555,-0.020000000000000004
+Maskable PPO,4,309,-0.04000000000000001
+Maskable PPO,4,96,-0.020000000000000004
+Maskable PPO,4,9,-0.06000000000000001
+Maskable PPO,4,489,-0.04000000000000001
+Maskable PPO,4,563,-0.04000000000000001
+Maskable PPO,4,382,-0.020000000000000004
+Maskable PPO,4,143,-0.06000000000000001
+Maskable PPO,4,265,-0.04000000000000001
+Maskable PPO,4,22,-0.06000000000000001
+Maskable PPO,4,181,-0.04000000000000001
+Maskable PPO,4,325,-0.04000000000000001
+Maskable PPO,4,532,-0.06000000000000001
+Maskable PPO,4,324,-0.04000000000000001
+Maskable PPO,4,401,-0.04000000000000001
+Maskable PPO,4,4,-0.06000000000000001
+Maskable PPO,4,450,-0.020000000000000004
+Maskable PPO,4,379,-5.02
+Maskable PPO,4,191,-0.04000000000000001
+Maskable PPO,4,262,-0.04000000000000001
+Maskable PPO,4,54,-0.04000000000000001
+Maskable PPO,4,204,-0.1
+Maskable PPO,4,437,-0.04000000000000001
+Exact optimal policy,0,237,-0.04000000000000001
+Exact optimal policy,0,226,-0.04000000000000001
+Exact optimal policy,0,67,-0.04000000000000001
+Exact optimal policy,0,174,-0.04000000000000001
+Exact optimal policy,0,102,-0.04000000000000001
+Exact optimal policy,0,183,-0.04000000000000001
+Exact optimal policy,0,82,-0.04000000000000001
+Exact optimal policy,0,369,-0.04000000000000001
+Exact optimal policy,0,50,-0.04000000000000001
+Exact optimal policy,0,138,-0.08000000000000002
+Exact optimal policy,0,187,-0.04000000000000001
+Exact optimal policy,0,462,-0.04000000000000001
+Exact optimal policy,0,179,-0.04000000000000001
+Exact optimal policy,0,35,-0.04000000000000001
+Exact optimal policy,0,378,-0.06000000000000001
+Exact optimal policy,0,502,-0.08000000000000002
+Exact optimal policy,0,152,-0.06000000000000001
+Exact optimal policy,0,171,-0.04000000000000001
+Exact optimal policy,0,14,-0.06000000000000001
+Exact optimal policy,0,23,-0.04000000000000001
+Exact optimal policy,0,243,-0.04000000000000001
+Exact optimal policy,0,445,-0.04000000000000001
+Exact optimal policy,0,139,-0.04000000000000001
+Exact optimal policy,0,247,-0.06000000000000001
+Exact optimal policy,0,271,-0.04000000000000001
+Exact optimal policy,0,345,-0.04000000000000001
+Exact optimal policy,0,249,-0.04000000000000001
+Exact optimal policy,0,233,-0.04000000000000001
+Exact optimal policy,0,501,-0.06000000000000001
+Exact optimal policy,0,80,-0.04000000000000001
+Exact optimal policy,0,170,-0.06000000000000001
+Exact optimal policy,0,398,-0.04000000000000001
+Exact optimal policy,0,275,-0.04000000000000001
+Exact optimal policy,0,544,-0.06000000000000001
+Exact optimal policy,0,342,-0.04000000000000001
+Exact optimal policy,0,309,-0.04000000000000001
+Exact optimal policy,0,267,-0.04000000000000001
+Exact optimal policy,0,100,-0.04000000000000001
+Exact optimal policy,0,495,-0.04000000000000001
+Exact optimal policy,0,96,-0.04000000000000001
+Exact optimal policy,0,95,-0.04000000000000001
+Exact optimal policy,0,473,-0.04000000000000001
+Exact optimal policy,0,288,-0.04000000000000001
+Exact optimal policy,0,265,-0.04000000000000001
+Exact optimal policy,0,87,-0.04000000000000001
+Exact optimal policy,0,534,-0.04000000000000001
+Exact optimal policy,0,218,-0.04000000000000001
+Exact optimal policy,0,467,-0.04000000000000001
+Exact optimal policy,0,215,-0.06000000000000001
+Exact optimal policy,0,402,-0.04000000000000001
+Exact optimal policy,0,421,-0.06000000000000001
+Exact optimal policy,0,515,-0.04000000000000001
+Exact optimal policy,0,131,-0.04000000000000001
+Exact optimal policy,0,413,-0.04000000000000001
+Exact optimal policy,0,16,-0.04000000000000001
+Exact optimal policy,0,175,-0.04000000000000001
+Exact optimal policy,0,105,-0.06000000000000001
+Exact optimal policy,0,508,-0.08000000000000002
+Exact optimal policy,0,428,-0.04000000000000001
+Exact optimal policy,0,510,-0.04000000000000001
+Exact optimal policy,0,525,-0.04000000000000001
+Exact optimal policy,0,192,-0.04000000000000001
+Exact optimal policy,0,333,-0.04000000000000001
+Exact optimal policy,0,110,-0.04000000000000001
+Exact optimal policy,0,113,-0.04000000000000001
+Exact optimal policy,0,30,-0.04000000000000001
+Exact optimal policy,0,1,-0.04000000000000001
+Exact optimal policy,0,194,-5.06
+Exact optimal policy,0,129,-0.04000000000000001
+Exact optimal policy,0,565,-0.04000000000000001
+Exact optimal policy,0,172,-0.08000000000000002
+Exact optimal policy,0,557,-0.04000000000000001
+Exact optimal policy,0,257,-0.08000000000000002
+Exact optimal policy,0,323,-0.04000000000000001
+Exact optimal policy,0,258,-0.04000000000000001
+Exact optimal policy,0,360,-0.04000000000000001
+Exact optimal policy,0,268,-0.06000000000000001
+Exact optimal policy,0,177,-0.04000000000000001
+Exact optimal policy,0,125,-0.04000000000000001
+Exact optimal policy,0,112,-0.04000000000000001
+Exact optimal policy,0,11,-0.04000000000000001
+Exact optimal policy,0,486,-0.04000000000000001
+Exact optimal policy,0,231,-0.04000000000000001
+Exact optimal policy,0,304,-0.04000000000000001
+Exact optimal policy,0,165,-0.04000000000000001
+Exact optimal policy,0,180,-0.04000000000000001
+Exact optimal policy,0,51,-0.04000000000000001
+Exact optimal policy,0,529,-0.08000000000000002
+Exact optimal policy,0,344,-0.04000000000000001
+Exact optimal policy,0,135,-0.10000000000000002
+Exact optimal policy,0,279,-0.04000000000000001
+Exact optimal policy,0,511,-0.04000000000000001
+Exact optimal policy,0,20,-0.06000000000000001
+Exact optimal policy,0,294,-0.06000000000000001
+Exact optimal policy,0,228,-1.1
+Exact optimal policy,0,434,-0.04000000000000001
+Exact optimal policy,0,238,-0.04000000000000001
+Exact optimal policy,0,311,-0.04000000000000001
+Exact optimal policy,0,276,-0.04000000000000001
+Exact optimal policy,0,393,-0.04000000000000001
+Exact optimal policy,0,34,-0.04000000000000001
+Exact optimal policy,0,458,-0.04000000000000001
+Exact optimal policy,0,283,-0.04000000000000001
+Exact optimal policy,0,370,-0.04000000000000001
+Exact optimal policy,0,224,-0.06000000000000001
+Exact optimal policy,0,57,-0.04000000000000001
+Exact optimal policy,0,543,-0.04000000000000001
+Exact optimal policy,0,409,-0.08000000000000002
+Exact optimal policy,0,427,-0.04000000000000001
+Exact optimal policy,0,154,-0.08000000000000002
+Exact optimal policy,0,392,-0.04000000000000001
+Exact optimal policy,0,40,-5.04
+Exact optimal policy,0,364,-0.04000000000000001
+Exact optimal policy,0,552,-0.08000000000000002
+Exact optimal policy,0,211,-0.04000000000000001
+Exact optimal policy,0,22,-0.08000000000000002
+Exact optimal policy,0,567,-0.04000000000000001
+Exact optimal policy,0,134,-0.04000000000000001
+Exact optimal policy,0,430,-0.06000000000000001
+Exact optimal policy,0,146,-5.06
+Exact optimal policy,0,108,-0.04000000000000001
+Exact optimal policy,0,322,-0.08000000000000002
+Exact optimal policy,0,217,-0.04000000000000001
+Exact optimal policy,0,352,-0.04000000000000001
+Exact optimal policy,0,188,-0.04000000000000001
+Exact optimal policy,0,341,-0.06000000000000001
+Exact optimal policy,0,3,-0.06000000000000001
+Exact optimal policy,0,547,-0.04000000000000001
+Exact optimal policy,0,490,-0.08000000000000002
+Exact optimal policy,0,143,-0.06000000000000001
+Exact optimal policy,0,414,-0.04000000000000001
+Exact optimal policy,0,66,-0.04000000000000001
+Exact optimal policy,0,76,-0.06000000000000001
+Exact optimal policy,0,465,-0.04000000000000001
+Exact optimal policy,0,156,-0.04000000000000001
+Exact optimal policy,0,466,-0.06000000000000001
+Exact optimal policy,0,390,-0.04000000000000001
+Exact optimal policy,0,193,-0.06000000000000001
+Exact optimal policy,0,280,-0.04000000000000001
+Exact optimal policy,0,536,-0.10000000000000002
+Exact optimal policy,0,441,-0.04000000000000001
+Exact optimal policy,0,21,-0.04000000000000001
+Exact optimal policy,0,431,-0.04000000000000001
+Exact optimal policy,0,444,-0.08000000000000002
+Exact optimal policy,0,499,-0.04000000000000001
+Exact optimal policy,0,301,-0.04000000000000001
+Exact optimal policy,0,319,-0.04000000000000001
+Exact optimal policy,0,282,-0.04000000000000001
+Exact optimal policy,0,307,-0.04000000000000001
+Exact optimal policy,0,240,-0.06000000000000001
+Exact optimal policy,0,317,-0.04000000000000001
+Exact optimal policy,0,302,-0.04000000000000001
+Exact optimal policy,0,73,-5.06
+Exact optimal policy,0,115,-0.08000000000000002
+Exact optimal policy,0,287,-0.04000000000000001
+Exact optimal policy,0,191,-0.04000000000000001
+Exact optimal policy,0,496,-1.06
+Exact optimal policy,0,104,-0.04000000000000001
+Exact optimal policy,0,176,-0.06000000000000001
+Exact optimal policy,0,7,-0.04000000000000001
+Exact optimal policy,0,487,-0.04000000000000001
+Exact optimal policy,0,351,-0.04000000000000001
+Exact optimal policy,0,377,-0.04000000000000001
+Exact optimal policy,0,78,-0.04000000000000001
+Exact optimal policy,0,315,-0.04000000000000001
+Exact optimal policy,0,29,-5.08
+Exact optimal policy,0,425,-0.04000000000000001
+Exact optimal policy,0,184,-0.04000000000000001
+Exact optimal policy,0,504,-0.04000000000000001
+Exact optimal policy,1,251,-0.020000000000000004
+Exact optimal policy,1,97,-0.020000000000000004
+Exact optimal policy,1,172,-0.04000000000000001
+Exact optimal policy,1,388,-0.020000000000000004
+Exact optimal policy,1,317,-0.04000000000000001
+Exact optimal policy,1,501,-0.06000000000000001
+Exact optimal policy,1,282,-0.04000000000000001
+Exact optimal policy,1,64,-0.06000000000000001
+Exact optimal policy,1,146,-5.06
+Exact optimal policy,1,106,-0.020000000000000004
+Exact optimal policy,1,360,-0.020000000000000004
+Exact optimal policy,1,374,-0.06000000000000001
+Exact optimal policy,1,42,-0.04000000000000001
+Exact optimal policy,1,79,-0.06000000000000001
+Exact optimal policy,1,536,-0.06000000000000001
+Exact optimal policy,1,333,-0.020000000000000004
+Exact optimal policy,1,510,-0.020000000000000004
+Exact optimal policy,1,272,-0.04000000000000001
+Exact optimal policy,1,418,-0.06000000000000001
+Exact optimal policy,1,37,-0.020000000000000004
+Exact optimal policy,1,26,-0.04000000000000001
+Exact optimal policy,1,497,-0.06000000000000001
+Exact optimal policy,1,375,-0.06000000000000001
+Exact optimal policy,1,245,-0.020000000000000004
+Exact optimal policy,1,126,-0.06000000000000001
+Exact optimal policy,1,125,-0.06000000000000001
+Exact optimal policy,1,313,-0.020000000000000004
+Exact optimal policy,1,124,-0.06000000000000001
+Exact optimal policy,1,248,-0.020000000000000004
+Exact optimal policy,1,194,-0.04000000000000001
+Exact optimal policy,1,197,-0.08000000000000002
+Exact optimal policy,1,38,-5.06
+Exact optimal policy,1,162,-0.04000000000000001
+Exact optimal policy,1,519,-0.06000000000000001
+Exact optimal policy,1,49,-1.06
+Exact optimal policy,1,516,-0.04000000000000001
+Exact optimal policy,1,493,-0.020000000000000004
+Exact optimal policy,1,68,-0.020000000000000004
+Exact optimal policy,1,34,-0.04000000000000001
+Exact optimal policy,1,160,-0.06000000000000001
+Exact optimal policy,1,372,-0.04000000000000001
+Exact optimal policy,1,426,-0.020000000000000004
+Exact optimal policy,1,224,-0.06000000000000001
+Exact optimal policy,1,462,-0.06000000000000001
+Exact optimal policy,1,94,-0.04000000000000001
+Exact optimal policy,1,457,-0.06000000000000001
+Exact optimal policy,1,30,-0.04000000000000001
+Exact optimal policy,1,219,-0.04000000000000001
+Exact optimal policy,1,390,-0.020000000000000004
+Exact optimal policy,1,201,-0.04000000000000001
+Exact optimal policy,1,350,-0.020000000000000004
+Exact optimal policy,1,293,-0.020000000000000004
+Exact optimal policy,1,75,-0.04000000000000001
+Exact optimal policy,1,474,-0.020000000000000004
+Exact optimal policy,1,459,-0.020000000000000004
+Exact optimal policy,1,354,-0.020000000000000004
+Exact optimal policy,1,92,-0.06000000000000001
+Exact optimal policy,1,365,-0.04000000000000001
+Exact optimal policy,1,553,-0.020000000000000004
+Exact optimal policy,1,218,-0.04000000000000001
+Exact optimal policy,1,458,-0.06000000000000001
+Exact optimal policy,1,327,-0.020000000000000004
+Exact optimal policy,1,432,-0.04000000000000001
+Exact optimal policy,1,357,-0.06000000000000001
+Exact optimal policy,1,112,-1.06
+Exact optimal policy,1,407,-0.06000000000000001
+Exact optimal policy,1,85,-0.04000000000000001
+Exact optimal policy,1,98,-0.020000000000000004
+Exact optimal policy,1,211,-0.020000000000000004
+Exact optimal policy,1,155,-0.020000000000000004
+Exact optimal policy,1,168,-0.04000000000000001
+Exact optimal policy,1,195,-0.06000000000000001
+Exact optimal policy,1,542,-1.06
+Exact optimal policy,1,273,-0.020000000000000004
+Exact optimal policy,1,305,-0.020000000000000004
+Exact optimal policy,1,28,-0.04000000000000001
+Exact optimal policy,1,478,-0.020000000000000004
+Exact optimal policy,1,396,-1.06
+Exact optimal policy,1,314,-0.020000000000000004
+Exact optimal policy,1,513,-0.06000000000000001
+Exact optimal policy,1,240,-0.06000000000000001
+Exact optimal policy,1,144,-0.020000000000000004
+Exact optimal policy,1,291,-0.06000000000000001
+Exact optimal policy,1,549,-0.020000000000000004
+Exact optimal policy,1,258,-0.04000000000000001
+Exact optimal policy,1,489,-0.08000000000000002
+Exact optimal policy,1,331,-0.06000000000000001
+Exact optimal policy,1,395,-0.06000000000000001
+Exact optimal policy,1,50,-0.020000000000000004
+Exact optimal policy,1,398,-0.020000000000000004
+Exact optimal policy,1,320,-0.020000000000000004
+Exact optimal policy,1,55,-0.020000000000000004
+Exact optimal policy,1,429,-0.06000000000000001
+Exact optimal policy,1,345,-0.020000000000000004
+Exact optimal policy,1,480,-0.06000000000000001
+Exact optimal policy,1,100,-0.06000000000000001
+Exact optimal policy,1,213,-0.06000000000000001
+Exact optimal policy,1,301,-0.06000000000000001
+Exact optimal policy,1,215,-0.06000000000000001
+Exact optimal policy,1,158,-0.020000000000000004
+Exact optimal policy,1,546,-0.020000000000000004
+Exact optimal policy,1,384,-0.06000000000000001
+Exact optimal policy,1,358,-0.020000000000000004
+Exact optimal policy,1,524,-0.020000000000000004
+Exact optimal policy,1,3,-0.06000000000000001
+Exact optimal policy,1,527,-0.020000000000000004
+Exact optimal policy,1,129,-0.04000000000000001
+Exact optimal policy,1,60,-0.020000000000000004
+Exact optimal policy,1,509,-0.04000000000000001
+Exact optimal policy,1,498,-0.04000000000000001
+Exact optimal policy,1,114,-0.020000000000000004
+Exact optimal policy,1,541,-1.06
+Exact optimal policy,1,298,-0.06000000000000001
+Exact optimal policy,1,348,-0.020000000000000004
+Exact optimal policy,1,433,-0.04000000000000001
+Exact optimal policy,1,351,-0.04000000000000001
+Exact optimal policy,1,295,-0.06000000000000001
+Exact optimal policy,1,332,-0.020000000000000004
+Exact optimal policy,1,312,-0.06000000000000001
+Exact optimal policy,1,33,-0.04000000000000001
+Exact optimal policy,1,91,-5.06
+Exact optimal policy,1,515,-0.020000000000000004
+Exact optimal policy,1,338,-0.020000000000000004
+Exact optimal policy,1,483,-0.06000000000000001
+Exact optimal policy,1,62,-0.04000000000000001
+Exact optimal policy,1,469,-0.06000000000000001
+Exact optimal policy,1,442,-0.06000000000000001
+Exact optimal policy,1,179,-0.020000000000000004
+Exact optimal policy,1,202,-0.04000000000000001
+Exact optimal policy,1,214,-0.04000000000000001
+Exact optimal policy,1,95,-0.04000000000000001
+Exact optimal policy,1,417,-0.04000000000000001
+Exact optimal policy,1,216,-0.020000000000000004
+Exact optimal policy,1,302,-0.04000000000000001
+Exact optimal policy,1,41,-5.02
+Exact optimal policy,1,558,-0.06000000000000001
+Exact optimal policy,1,371,-0.06000000000000001
+Exact optimal policy,1,552,-0.06000000000000001
+Exact optimal policy,1,356,-0.06000000000000001
+Exact optimal policy,1,256,-0.04000000000000001
+Exact optimal policy,1,455,-0.06000000000000001
+Exact optimal policy,1,118,-0.04000000000000001
+Exact optimal policy,1,492,-0.04000000000000001
+Exact optimal policy,1,132,-0.06000000000000001
+Exact optimal policy,1,341,-0.020000000000000004
+Exact optimal policy,1,421,-0.06000000000000001
+Exact optimal policy,1,349,-0.020000000000000004
+Exact optimal policy,1,523,-0.06000000000000001
+Exact optimal policy,1,12,-0.04000000000000001
+Exact optimal policy,1,556,-0.020000000000000004
+Exact optimal policy,1,561,-0.020000000000000004
+Exact optimal policy,1,325,-0.06000000000000001
+Exact optimal policy,1,266,-0.020000000000000004
+Exact optimal policy,1,58,-0.06000000000000001
+Exact optimal policy,1,328,-0.04000000000000001
+Exact optimal policy,1,164,-0.04000000000000001
+Exact optimal policy,1,46,-0.020000000000000004
+Exact optimal policy,1,306,-0.06000000000000001
+Exact optimal policy,1,2,-0.04000000000000001
+Exact optimal policy,1,554,-0.06000000000000001
+Exact optimal policy,1,307,-0.020000000000000004
+Exact optimal policy,1,292,-0.06000000000000001
+Exact optimal policy,1,72,-0.04000000000000001
+Exact optimal policy,1,174,-0.020000000000000004
+Exact optimal policy,1,246,-0.06000000000000001
+Exact optimal policy,1,205,-5.06
+Exact optimal policy,1,102,-0.020000000000000004
+Exact optimal policy,1,499,-0.04000000000000001
+Exact optimal policy,1,255,-5.06
+Exact optimal policy,2,141,-0.04000000000000001
+Exact optimal policy,2,91,-5.08
+Exact optimal policy,2,407,-1.08
+Exact optimal policy,2,523,-0.06000000000000001
+Exact optimal policy,2,398,-0.04000000000000001
+Exact optimal policy,2,406,-0.06000000000000001
+Exact optimal policy,2,16,-0.04000000000000001
+Exact optimal policy,2,512,-0.04000000000000001
+Exact optimal policy,2,421,-0.06000000000000001
+Exact optimal policy,2,516,-0.04000000000000001
+Exact optimal policy,2,13,-0.04000000000000001
+Exact optimal policy,2,94,-0.04000000000000001
+Exact optimal policy,2,381,-0.04000000000000001
+Exact optimal policy,2,115,-1.08
+Exact optimal policy,2,557,-0.04000000000000001
+Exact optimal policy,2,299,-0.04000000000000001
+Exact optimal policy,2,232,-0.04000000000000001
+Exact optimal policy,2,412,-0.04000000000000001
+Exact optimal policy,2,223,-0.04000000000000001
+Exact optimal policy,2,444,-0.06000000000000001
+Exact optimal policy,2,348,-0.04000000000000001
+Exact optimal policy,2,403,-0.06000000000000001
+Exact optimal policy,2,312,-0.04000000000000001
+Exact optimal policy,2,307,-0.04000000000000001
+Exact optimal policy,2,547,-0.04000000000000001
+Exact optimal policy,2,562,-0.04000000000000001
+Exact optimal policy,2,501,-0.04000000000000001
+Exact optimal policy,2,332,-0.04000000000000001
+Exact optimal policy,2,83,-0.04000000000000001
+Exact optimal policy,2,296,-0.04000000000000001
+Exact optimal policy,2,60,-0.04000000000000001
+Exact optimal policy,2,95,-0.04000000000000001
+Exact optimal policy,2,552,-0.04000000000000001
+Exact optimal policy,2,408,-0.04000000000000001
+Exact optimal policy,2,465,-0.06000000000000001
+Exact optimal policy,2,236,-0.04000000000000001
+Exact optimal policy,2,326,-0.04000000000000001
+Exact optimal policy,2,375,-0.04000000000000001
+Exact optimal policy,2,441,-0.04000000000000001
+Exact optimal policy,2,96,-0.04000000000000001
+Exact optimal policy,2,230,-0.04000000000000001
+Exact optimal policy,2,482,-0.04000000000000001
+Exact optimal policy,2,473,-0.04000000000000001
+Exact optimal policy,2,418,-0.04000000000000001
+Exact optimal policy,2,466,-0.06000000000000001
+Exact optimal policy,2,117,-0.04000000000000001
+Exact optimal policy,2,409,-1.08
+Exact optimal policy,2,1,-0.04000000000000001
+Exact optimal policy,2,7,-0.04000000000000001
+Exact optimal policy,2,310,-0.04000000000000001
+Exact optimal policy,2,478,-0.04000000000000001
+Exact optimal policy,2,491,-0.06000000000000001
+Exact optimal policy,2,401,-0.04000000000000001
+Exact optimal policy,2,131,-0.04000000000000001
+Exact optimal policy,2,281,-0.04000000000000001
+Exact optimal policy,2,220,-0.04000000000000001
+Exact optimal policy,2,84,-0.06000000000000001
+Exact optimal policy,2,225,-0.04000000000000001
+Exact optimal policy,2,30,-0.04000000000000001
+Exact optimal policy,2,284,-0.04000000000000001
+Exact optimal policy,2,254,-0.04000000000000001
+Exact optimal policy,2,106,-1.06
+Exact optimal policy,2,494,-0.04000000000000001
+Exact optimal policy,2,321,-0.04000000000000001
+Exact optimal policy,2,526,-0.06000000000000001
+Exact optimal policy,2,458,-0.04000000000000001
+Exact optimal policy,2,373,-0.04000000000000001
+Exact optimal policy,2,9,-0.04000000000000001
+Exact optimal policy,2,133,-0.06000000000000001
+Exact optimal policy,2,341,-0.04000000000000001
+Exact optimal policy,2,447,-0.06000000000000001
+Exact optimal policy,2,99,-0.04000000000000001
+Exact optimal policy,2,249,-0.04000000000000001
+Exact optimal policy,2,470,-0.04000000000000001
+Exact optimal policy,2,217,-0.04000000000000001
+Exact optimal policy,2,44,-0.04000000000000001
+Exact optimal policy,2,85,-0.04000000000000001
+Exact optimal policy,2,19,-0.04000000000000001
+Exact optimal policy,2,20,-0.04000000000000001
+Exact optimal policy,2,460,-0.04000000000000001
+Exact optimal policy,2,355,-0.04000000000000001
+Exact optimal policy,2,49,-1.06
+Exact optimal policy,2,536,-0.06000000000000001
+Exact optimal policy,2,274,-0.08000000000000002
+Exact optimal policy,2,445,-0.08000000000000002
+Exact optimal policy,2,448,-0.08000000000000002
+Exact optimal policy,2,405,-0.04000000000000001
+Exact optimal policy,2,257,-0.04000000000000001
+Exact optimal policy,2,503,-0.04000000000000001
+Exact optimal policy,2,21,-0.04000000000000001
+Exact optimal policy,2,156,-0.04000000000000001
+Exact optimal policy,2,534,-0.04000000000000001
+Exact optimal policy,2,357,-1.08
+Exact optimal policy,2,436,-0.08000000000000002
+Exact optimal policy,2,319,-0.04000000000000001
+Exact optimal policy,2,556,-0.04000000000000001
+Exact optimal policy,2,205,-5.06
+Exact optimal policy,2,62,-0.04000000000000001
+Exact optimal policy,2,252,-0.04000000000000001
+Exact optimal policy,2,264,-0.04000000000000001
+Exact optimal policy,2,88,-1.06
+Exact optimal policy,2,543,-0.08000000000000002
+Exact optimal policy,2,63,-0.04000000000000001
+Exact optimal policy,2,262,-0.04000000000000001
+Exact optimal policy,2,163,-0.08000000000000002
+Exact optimal policy,2,434,-0.04000000000000001
+Exact optimal policy,2,34,-0.04000000000000001
+Exact optimal policy,2,285,-1.08
+Exact optimal policy,2,463,-0.04000000000000001
+Exact optimal policy,2,508,-0.04000000000000001
+Exact optimal policy,2,149,-1.08
+Exact optimal policy,2,467,-0.04000000000000001
+Exact optimal policy,2,255,-5.04
+Exact optimal policy,2,475,-0.04000000000000001
+Exact optimal policy,2,347,-0.06000000000000001
+Exact optimal policy,2,548,-0.04000000000000001
+Exact optimal policy,2,102,-0.04000000000000001
+Exact optimal policy,2,313,-0.04000000000000001
+Exact optimal policy,2,515,-0.04000000000000001
+Exact optimal policy,2,335,-0.04000000000000001
+Exact optimal policy,2,419,-0.04000000000000001
+Exact optimal policy,2,187,-0.04000000000000001
+Exact optimal policy,2,268,-0.08000000000000002
+Exact optimal policy,2,289,-0.04000000000000001
+Exact optimal policy,2,73,-5.04
+Exact optimal policy,2,346,-0.08000000000000002
+Exact optimal policy,2,414,-5.04
+Exact optimal policy,2,68,-0.04000000000000001
+Exact optimal policy,2,316,-0.04000000000000001
+Exact optimal policy,2,559,-0.08000000000000002
+Exact optimal policy,2,152,-0.04000000000000001
+Exact optimal policy,2,219,-0.04000000000000001
+Exact optimal policy,2,476,-0.06000000000000001
+Exact optimal policy,2,43,-0.04000000000000001
+Exact optimal policy,2,498,-0.04000000000000001
+Exact optimal policy,2,221,-0.04000000000000001
+Exact optimal policy,2,239,-0.04000000000000001
+Exact optimal policy,2,428,-0.04000000000000001
+Exact optimal policy,2,190,-0.04000000000000001
+Exact optimal policy,2,195,-0.04000000000000001
+Exact optimal policy,2,233,-0.04000000000000001
+Exact optimal policy,2,58,-0.04000000000000001
+Exact optimal policy,2,208,-1.08
+Exact optimal policy,2,64,-0.04000000000000001
+Exact optimal policy,2,207,-0.04000000000000001
+Exact optimal policy,2,420,-0.04000000000000001
+Exact optimal policy,2,46,-0.04000000000000001
+Exact optimal policy,2,528,-0.04000000000000001
+Exact optimal policy,2,496,-0.04000000000000001
+Exact optimal policy,2,24,-0.04000000000000001
+Exact optimal policy,2,456,-0.04000000000000001
+Exact optimal policy,2,344,-0.04000000000000001
+Exact optimal policy,2,57,-0.04000000000000001
+Exact optimal policy,2,278,-1.08
+Exact optimal policy,2,386,-0.04000000000000001
+Exact optimal policy,2,121,-0.04000000000000001
+Exact optimal policy,2,459,-0.04000000000000001
+Exact optimal policy,2,122,-0.04000000000000001
+Exact optimal policy,2,109,-1.06
+Exact optimal policy,2,228,-1.06
+Exact optimal policy,2,339,-0.04000000000000001
+Exact optimal policy,2,105,-5.04
+Exact optimal policy,2,37,-0.04000000000000001
+Exact optimal policy,2,213,-0.08000000000000002
+Exact optimal policy,2,413,-1.08
+Exact optimal policy,2,287,-0.04000000000000001
+Exact optimal policy,2,286,-0.04000000000000001
+Exact optimal policy,2,356,-0.06000000000000001
+Exact optimal policy,2,193,-0.04000000000000001
+Exact optimal policy,3,172,-0.06000000000000001
+Exact optimal policy,3,202,-0.04000000000000001
+Exact optimal policy,3,501,-0.06000000000000001
+Exact optimal policy,3,93,-0.06000000000000001
+Exact optimal policy,3,99,-0.06000000000000001
+Exact optimal policy,3,0,-0.06000000000000001
+Exact optimal policy,3,243,-0.06000000000000001
+Exact optimal policy,3,242,-0.020000000000000004
+Exact optimal policy,3,37,-0.020000000000000004
+Exact optimal policy,3,25,-0.06000000000000001
+Exact optimal policy,3,114,-0.020000000000000004
+Exact optimal policy,3,368,-0.04000000000000001
+Exact optimal policy,3,562,-0.04000000000000001
+Exact optimal policy,3,547,-0.020000000000000004
+Exact optimal policy,3,462,-0.06000000000000001
+Exact optimal policy,3,381,-0.020000000000000004
+Exact optimal policy,3,193,-0.06000000000000001
+Exact optimal policy,3,419,-0.020000000000000004
+Exact optimal policy,3,274,-0.04000000000000001
+Exact optimal policy,3,534,-0.020000000000000004
+Exact optimal policy,3,450,-0.020000000000000004
+Exact optimal policy,3,399,-0.020000000000000004
+Exact optimal policy,3,348,-0.020000000000000004
+Exact optimal policy,3,457,-0.06000000000000001
+Exact optimal policy,3,161,-0.06000000000000001
+Exact optimal policy,3,474,-0.020000000000000004
+Exact optimal policy,3,179,-0.020000000000000004
+Exact optimal policy,3,444,-0.06000000000000001
+Exact optimal policy,3,252,-0.04000000000000001
+Exact optimal policy,3,5,-0.08000000000000002
+Exact optimal policy,3,132,-0.04000000000000001
+Exact optimal policy,3,186,-0.04000000000000001
+Exact optimal policy,3,440,-1.08
+Exact optimal policy,3,461,-0.04000000000000001
+Exact optimal policy,3,82,-0.04000000000000001
+Exact optimal policy,3,459,-0.020000000000000004
+Exact optimal policy,3,291,-1.08
+Exact optimal policy,3,89,-0.06000000000000001
+Exact optimal policy,3,508,-0.06000000000000001
+Exact optimal policy,3,320,-0.020000000000000004
+Exact optimal policy,3,116,-0.020000000000000004
+Exact optimal policy,3,174,-0.020000000000000004
+Exact optimal policy,3,323,-0.04000000000000001
+Exact optimal policy,3,466,-0.06000000000000001
+Exact optimal policy,3,67,-0.020000000000000004
+Exact optimal policy,3,241,-0.020000000000000004
+Exact optimal policy,3,236,-0.04000000000000001
+Exact optimal policy,3,74,-0.06000000000000001
+Exact optimal policy,3,113,-0.020000000000000004
+Exact optimal policy,3,356,-0.06000000000000001
+Exact optimal policy,3,421,-0.06000000000000001
+Exact optimal policy,3,139,-0.020000000000000004
+Exact optimal policy,3,442,-0.06000000000000001
+Exact optimal policy,3,465,-1.04
+Exact optimal policy,3,558,-0.06000000000000001
+Exact optimal policy,3,81,-1.08
+Exact optimal policy,3,136,-0.020000000000000004
+Exact optimal policy,3,485,-0.06000000000000001
+Exact optimal policy,3,122,-0.04000000000000001
+Exact optimal policy,3,404,-0.020000000000000004
+Exact optimal policy,3,278,-0.06000000000000001
+Exact optimal policy,3,449,-0.04000000000000001
+Exact optimal policy,3,115,-0.020000000000000004
+Exact optimal policy,3,391,-0.020000000000000004
+Exact optimal policy,3,480,-0.06000000000000001
+Exact optimal policy,3,95,-0.04000000000000001
+Exact optimal policy,3,437,-0.06000000000000001
+Exact optimal policy,3,345,-0.020000000000000004
+Exact optimal policy,3,306,-0.06000000000000001
+Exact optimal policy,3,41,-5.02
+Exact optimal policy,3,48,-0.06000000000000001
+Exact optimal policy,3,163,-0.020000000000000004
+Exact optimal policy,3,138,-0.06000000000000001
+Exact optimal policy,3,454,-0.06000000000000001
+Exact optimal policy,3,69,-0.020000000000000004
+Exact optimal policy,3,489,-0.04000000000000001
+Exact optimal policy,3,57,-0.04000000000000001
+Exact optimal policy,3,205,-5.06
+Exact optimal policy,3,201,-0.04000000000000001
+Exact optimal policy,3,56,-0.04000000000000001
+Exact optimal policy,3,559,-0.020000000000000004
+Exact optimal policy,3,302,-0.04000000000000001
+Exact optimal policy,3,307,-0.020000000000000004
+Exact optimal policy,3,428,-0.020000000000000004
+Exact optimal policy,3,385,-5.1
+Exact optimal policy,3,297,-5.02
+Exact optimal policy,3,513,-0.06000000000000001
+Exact optimal policy,3,514,-0.04000000000000001
+Exact optimal policy,3,375,-0.06000000000000001
+Exact optimal policy,3,9,-0.06000000000000001
+Exact optimal policy,3,17,-0.04000000000000001
+Exact optimal policy,3,415,-0.020000000000000004
+Exact optimal policy,3,31,-0.04000000000000001
+Exact optimal policy,3,147,-0.06000000000000001
+Exact optimal policy,3,168,-0.04000000000000001
+Exact optimal policy,3,365,-0.04000000000000001
+Exact optimal policy,3,30,-0.04000000000000001
+Exact optimal policy,3,55,-0.020000000000000004
+Exact optimal policy,3,470,-0.020000000000000004
+Exact optimal policy,3,517,-0.04000000000000001
+Exact optimal policy,3,2,-0.04000000000000001
+Exact optimal policy,3,500,-0.06000000000000001
+Exact optimal policy,3,101,-0.020000000000000004
+Exact optimal policy,3,331,-0.06000000000000001
+Exact optimal policy,3,413,-0.08000000000000002
+Exact optimal policy,3,15,-0.04000000000000001
+Exact optimal policy,3,456,-0.020000000000000004
+Exact optimal policy,3,140,-0.020000000000000004
+Exact optimal policy,3,159,-0.020000000000000004
+Exact optimal policy,3,191,-0.06000000000000001
+Exact optimal policy,3,502,-0.020000000000000004
+Exact optimal policy,3,325,-0.06000000000000001
+Exact optimal policy,3,110,-0.020000000000000004
+Exact optimal policy,3,507,-0.020000000000000004
+Exact optimal policy,3,178,-0.06000000000000001
+Exact optimal policy,3,254,-0.04000000000000001
+Exact optimal policy,3,515,-0.020000000000000004
+Exact optimal policy,3,405,-0.020000000000000004
+Exact optimal policy,3,315,-0.020000000000000004
+Exact optimal policy,3,430,-0.04000000000000001
+Exact optimal policy,3,543,-0.08000000000000002
+Exact optimal policy,3,78,-0.04000000000000001
+Exact optimal policy,3,536,-5.1
+Exact optimal policy,3,422,-0.020000000000000004
+Exact optimal policy,3,203,-0.04000000000000001
+Exact optimal policy,3,90,-0.06000000000000001
+Exact optimal policy,3,154,-0.06000000000000001
+Exact optimal policy,3,358,-0.020000000000000004
+Exact optimal policy,3,516,-0.04000000000000001
+Exact optimal policy,3,47,-0.08000000000000002
+Exact optimal policy,3,487,-0.04000000000000001
+Exact optimal policy,3,285,-0.020000000000000004
+Exact optimal policy,3,195,-0.06000000000000001
+Exact optimal policy,3,305,-0.020000000000000004
+Exact optimal policy,3,564,-0.04000000000000001
+Exact optimal policy,3,10,-0.04000000000000001
+Exact optimal policy,3,157,-1.04
+Exact optimal policy,3,76,-0.06000000000000001
+Exact optimal policy,3,311,-0.06000000000000001
+Exact optimal policy,3,350,-0.020000000000000004
+Exact optimal policy,3,417,-0.04000000000000001
+Exact optimal policy,3,390,-0.020000000000000004
+Exact optimal policy,3,371,-0.06000000000000001
+Exact optimal policy,3,14,-0.06000000000000001
+Exact optimal policy,3,265,-0.04000000000000001
+Exact optimal policy,3,541,-1.04
+Exact optimal policy,3,317,-0.04000000000000001
+Exact optimal policy,3,359,-0.020000000000000004
+Exact optimal policy,3,453,-0.06000000000000001
+Exact optimal policy,3,332,-0.020000000000000004
+Exact optimal policy,3,269,-0.020000000000000004
+Exact optimal policy,3,149,-0.06000000000000001
+Exact optimal policy,3,148,-0.10000000000000002
+Exact optimal policy,3,344,-0.020000000000000004
+Exact optimal policy,3,79,-0.06000000000000001
+Exact optimal policy,3,270,-0.06000000000000001
+Exact optimal policy,3,330,-0.06000000000000001
+Exact optimal policy,3,303,-0.020000000000000004
+Exact optimal policy,3,272,-0.04000000000000001
+Exact optimal policy,3,424,-0.020000000000000004
+Exact optimal policy,3,8,-0.06000000000000001
+Exact optimal policy,3,255,-5.06
+Exact optimal policy,3,289,-0.020000000000000004
+Exact optimal policy,3,482,-0.06000000000000001
+Exact optimal policy,3,59,-0.020000000000000004
+Exact optimal policy,3,263,-0.04000000000000001
+Exact optimal policy,3,144,-0.020000000000000004
+Exact optimal policy,3,54,-0.04000000000000001
+Exact optimal policy,3,261,-0.04000000000000001
+Exact optimal policy,4,169,-0.08000000000000002
+Exact optimal policy,4,516,-0.04000000000000001
+Exact optimal policy,4,536,-5.06
+Exact optimal policy,4,225,-0.04000000000000001
+Exact optimal policy,4,252,-0.04000000000000001
+Exact optimal policy,4,188,-0.04000000000000001
+Exact optimal policy,4,132,-0.08000000000000002
+Exact optimal policy,4,448,-1.1
+Exact optimal policy,4,60,-0.04000000000000001
+Exact optimal policy,4,423,-0.08000000000000002
+Exact optimal policy,4,140,-0.04000000000000001
+Exact optimal policy,4,95,-0.04000000000000001
+Exact optimal policy,4,514,-0.08000000000000002
+Exact optimal policy,4,150,-0.06000000000000001
+Exact optimal policy,4,523,-0.08000000000000002
+Exact optimal policy,4,75,-0.04000000000000001
+Exact optimal policy,4,206,-0.04000000000000001
+Exact optimal policy,4,392,-0.04000000000000001
+Exact optimal policy,4,316,-0.04000000000000001
+Exact optimal policy,4,431,-0.06000000000000001
+Exact optimal policy,4,294,-0.04000000000000001
+Exact optimal policy,4,190,-0.06000000000000001
+Exact optimal policy,4,39,-0.08000000000000002
+Exact optimal policy,4,223,-0.04000000000000001
+Exact optimal policy,4,196,-0.06000000000000001
+Exact optimal policy,4,47,-0.08000000000000002
+Exact optimal policy,4,433,-0.04000000000000001
+Exact optimal policy,4,360,-0.04000000000000001
+Exact optimal policy,4,189,-0.06000000000000001
+Exact optimal policy,4,526,-0.08000000000000002
+Exact optimal policy,4,201,-0.04000000000000001
+Exact optimal policy,4,236,-0.04000000000000001
+Exact optimal policy,4,375,-0.04000000000000001
+Exact optimal policy,4,296,-0.04000000000000001
+Exact optimal policy,4,422,-0.04000000000000001
+Exact optimal policy,4,473,-0.06000000000000001
+Exact optimal policy,4,560,-0.06000000000000001
+Exact optimal policy,4,353,-0.04000000000000001
+Exact optimal policy,4,70,-0.04000000000000001
+Exact optimal policy,4,501,-0.06000000000000001
+Exact optimal policy,4,400,-0.04000000000000001
+Exact optimal policy,4,357,-0.06000000000000001
+Exact optimal policy,4,414,-5.08
+Exact optimal policy,4,209,-0.06000000000000001
+Exact optimal policy,4,88,-0.06000000000000001
+Exact optimal policy,4,314,-0.04000000000000001
+Exact optimal policy,4,557,-0.04000000000000001
+Exact optimal policy,4,488,-0.04000000000000001
+Exact optimal policy,4,506,-0.04000000000000001
+Exact optimal policy,4,403,-0.08000000000000002
+Exact optimal policy,4,235,-0.06000000000000001
+Exact optimal policy,4,492,-0.04000000000000001
+Exact optimal policy,4,117,-0.04000000000000001
+Exact optimal policy,4,463,-0.04000000000000001
+Exact optimal policy,4,317,-0.04000000000000001
+Exact optimal policy,4,92,-0.08000000000000002
+Exact optimal policy,4,368,-0.04000000000000001
+Exact optimal policy,4,425,-0.04000000000000001
+Exact optimal policy,4,436,-0.06000000000000001
+Exact optimal policy,4,282,-0.04000000000000001
+Exact optimal policy,4,415,-0.04000000000000001
+Exact optimal policy,4,237,-5.08
+Exact optimal policy,4,389,-0.04000000000000001
+Exact optimal policy,4,157,-1.08
+Exact optimal policy,4,331,-0.04000000000000001
+Exact optimal policy,4,364,-0.04000000000000001
+Exact optimal policy,4,147,-0.08000000000000002
+Exact optimal policy,4,564,-0.04000000000000001
+Exact optimal policy,4,385,-5.06
+Exact optimal policy,4,49,-1.1
+Exact optimal policy,4,250,-0.04000000000000001
+Exact optimal policy,4,240,-0.04000000000000001
+Exact optimal policy,4,452,-0.04000000000000001
+Exact optimal policy,4,356,-0.08000000000000002
+Exact optimal policy,4,416,-0.04000000000000001
+Exact optimal policy,4,216,-0.04000000000000001
+Exact optimal policy,4,232,-0.04000000000000001
+Exact optimal policy,4,348,-0.04000000000000001
+Exact optimal policy,4,100,-5.06
+Exact optimal policy,4,247,-0.04000000000000001
+Exact optimal policy,4,556,-0.04000000000000001
+Exact optimal policy,4,458,-0.08000000000000002
+Exact optimal policy,4,327,-0.04000000000000001
+Exact optimal policy,4,257,-0.04000000000000001
+Exact optimal policy,4,43,-0.08000000000000002
+Exact optimal policy,4,373,-0.04000000000000001
+Exact optimal policy,4,409,-0.06000000000000001
+Exact optimal policy,4,30,-0.04000000000000001
+Exact optimal policy,4,87,-0.04000000000000001
+Exact optimal policy,4,19,-0.04000000000000001
+Exact optimal policy,4,83,-0.04000000000000001
+Exact optimal policy,4,396,-1.08
+Exact optimal policy,4,115,-0.06000000000000001
+Exact optimal policy,4,53,-5.08
+Exact optimal policy,4,171,-0.08000000000000002
+Exact optimal policy,4,167,-0.04000000000000001
+Exact optimal policy,4,59,-0.04000000000000001
+Exact optimal policy,4,377,-0.08000000000000002
+Exact optimal policy,4,388,-0.04000000000000001
+Exact optimal policy,4,256,-0.04000000000000001
+Exact optimal policy,4,507,-0.04000000000000001
+Exact optimal policy,4,266,-0.04000000000000001
+Exact optimal policy,4,2,-0.04000000000000001
+Exact optimal policy,4,312,-0.04000000000000001
+Exact optimal policy,4,251,-0.04000000000000001
+Exact optimal policy,4,90,-0.08000000000000002
+Exact optimal policy,4,406,-0.06000000000000001
+Exact optimal policy,4,166,-0.04000000000000001
+Exact optimal policy,4,50,-0.04000000000000001
+Exact optimal policy,4,116,-0.04000000000000001
+Exact optimal policy,4,120,-0.04000000000000001
+Exact optimal policy,4,447,-0.08000000000000002
+Exact optimal policy,4,418,-0.04000000000000001
+Exact optimal policy,4,407,-0.06000000000000001
+Exact optimal policy,4,129,-0.04000000000000001
+Exact optimal policy,4,81,-1.08
+Exact optimal policy,4,380,-0.04000000000000001
+Exact optimal policy,4,139,-0.04000000000000001
+Exact optimal policy,4,289,-0.04000000000000001
+Exact optimal policy,4,155,-1.08
+Exact optimal policy,4,402,-0.06000000000000001
+Exact optimal policy,4,361,-0.08000000000000002
+Exact optimal policy,4,530,-0.08000000000000002
+Exact optimal policy,4,111,-0.08000000000000002
+Exact optimal policy,4,339,-0.04000000000000001
+Exact optimal policy,4,197,-0.10000000000000002
+Exact optimal policy,4,1,-0.04000000000000001
+Exact optimal policy,4,277,-5.08
+Exact optimal policy,4,336,-0.04000000000000001
+Exact optimal policy,4,55,-0.04000000000000001
+Exact optimal policy,4,86,-5.06
+Exact optimal policy,4,205,-5.06
+Exact optimal policy,4,123,-0.04000000000000001
+Exact optimal policy,4,481,-0.08000000000000002
+Exact optimal policy,4,141,-5.08
+Exact optimal policy,4,439,-0.04000000000000001
+Exact optimal policy,4,221,-0.04000000000000001
+Exact optimal policy,4,495,-1.1
+Exact optimal policy,4,48,-0.04000000000000001
+Exact optimal policy,4,529,-0.04000000000000001
+Exact optimal policy,4,354,-0.04000000000000001
+Exact optimal policy,4,408,-0.04000000000000001
+Exact optimal policy,4,62,-0.04000000000000001
+Exact optimal policy,4,359,-0.04000000000000001
+Exact optimal policy,4,399,-0.08000000000000002
+Exact optimal policy,4,248,-0.04000000000000001
+Exact optimal policy,4,555,-0.04000000000000001
+Exact optimal policy,4,309,-0.04000000000000001
+Exact optimal policy,4,96,-0.04000000000000001
+Exact optimal policy,4,9,-0.06000000000000001
+Exact optimal policy,4,489,-0.10000000000000002
+Exact optimal policy,4,563,-0.04000000000000001
+Exact optimal policy,4,382,-0.10000000000000002
+Exact optimal policy,4,143,-0.04000000000000001
+Exact optimal policy,4,265,-0.04000000000000001
+Exact optimal policy,4,22,-0.04000000000000001
+Exact optimal policy,4,181,-0.04000000000000001
+Exact optimal policy,4,325,-0.04000000000000001
+Exact optimal policy,4,532,-0.04000000000000001
+Exact optimal policy,4,324,-0.04000000000000001
+Exact optimal policy,4,401,-0.04000000000000001
+Exact optimal policy,4,4,-0.04000000000000001
+Exact optimal policy,4,450,-0.04000000000000001
+Exact optimal policy,4,379,-0.06000000000000001
+Exact optimal policy,4,191,-0.06000000000000001
+Exact optimal policy,4,262,-0.04000000000000001
+Exact optimal policy,4,54,-0.04000000000000001
+Exact optimal policy,4,204,-0.08000000000000002
+Exact optimal policy,4,437,-0.04000000000000001

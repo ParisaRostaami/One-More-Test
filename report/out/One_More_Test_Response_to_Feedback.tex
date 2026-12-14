@@ -1,0 +1,218 @@
+% ------------------------------------------------------------------
+%  One More Test? -- Response to the proposal feedback
+%  GENERATED FILE: edit report/templates/response.tex and run
+%      python report/build_documents.py --only response
+% ------------------------------------------------------------------
+\begin{filecontents*}[overwrite]{refs.bib}
+@inproceedings{janisch2019, author={Janisch, Jaromír and Pevný, Tomáš and Lisý, Viliam}, title={Classification with Costly Features Using Deep Reinforcement Learning}, booktitle={Proceedings of the AAAI Conference on Artificial Intelligence}, volume={33}, number={01}, pages={3959--3966}, year={2019}}
+@article{janisch2020, author={Janisch, Jaromír and Pevný, Tomáš and Lisý, Viliam}, title={Classification with Costly Features as a Sequential Decision-Making Problem}, journal={Machine Learning}, volume={109}, year={2020}, doi={10.1007/s10994-020-05874-8}}
+@inproceedings{yu2023, author={Yu, Zheng and Li, Yikuan and Kim, Joseph and Huang, Kaixuan and Luo, Yuan and Wang, Mengdi}, title={Deep Reinforcement Learning for Cost-Effective Medical Diagnosis}, booktitle={International Conference on Learning Representations (ICLR)}, year={2023}}
+@inproceedings{shim2018, author={Shim, Hajin and Hwang, Sung Ju and Yang, Eunho}, title={Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding}, booktitle={Advances in Neural Information Processing Systems 31}, year={2018}}
+@inproceedings{dulacarnold2011, author={Dulac-Arnold, Gabriel and Denoyer, Ludovic and Preux, Philippe and Gallinari, Patrick}, title={Datum-Wise Classification: A Sequential Approach to Sparsity}, booktitle={Machine Learning and Knowledge Discovery in Databases (ECML PKDD)}, year={2011}}
+@inproceedings{kachuee2019, author={Kachuee, Mohammad and Goldstein, Orpaz and Kärkkäinen, Kimmo and Darabi, Sajad and Sarrafzadeh, Majid}, title={Opportunistic Learning: Budgeted Cost-Sensitive Learning from Data Streams}, booktitle={International Conference on Learning Representations (ICLR)}, year={2019}}
+@article{turney1995, author={Turney, Peter D.}, title={Cost-Sensitive Classification: Empirical Evaluation of a Hybrid Genetic Decision Tree Induction Algorithm}, journal={Journal of Artificial Intelligence Research}, volume={2}, pages={369--409}, year={1995}, doi={10.1613/jair.120}}
+@article{detrano1989, author={Detrano, Robert and Jánosi, András and Steinbrunn, Walter and Pfisterer, Matthias and others}, title={International Application of a New Probability Algorithm for the Diagnosis of Coronary Artery Disease}, journal={American Journal of Cardiology}, volume={64}, number={5}, pages={304--310}, year={1989}}
+@inproceedings{street1993, author={Street, W. Nick and Wolberg, William H. and Mangasarian, Olvi L.}, title={Nuclear Feature Extraction for Breast Tumor Diagnosis}, booktitle={Proceedings of SPIE 1905, Biomedical Image Processing and Biomedical Visualization}, year={1993}}
+@misc{wdbc, author={Wolberg, William and Mangasarian, Olvi and Street, Nick and Street, W.}, title={Breast Cancer Wisconsin (Diagnostic) [Dataset]}, howpublished={UCI Machine Learning Repository}, year={1993}, doi={10.24432/C5DW2B}}
+@misc{heart, author={Janosi, Andras and Steinbrunn, William and Pfisterer, Matthias and Detrano, Robert}, title={Heart Disease [Dataset]}, howpublished={UCI Machine Learning Repository}, year={1989}, doi={10.24432/C52P4X}}
+@article{gottesman2019, author={Gottesman, Omer and Johansson, Fredrik and Komorowski, Matthieu and Faisal, Aldo and Sontag, David and Doshi-Velez, Finale and Celi, Leo Anthony}, title={Guidelines for Reinforcement Learning in Healthcare}, journal={Nature Medicine}, volume={25}, number={1}, pages={16--18}, year={2019}}
+@article{komorowski2018, author={Komorowski, Matthieu and Celi, Leo A. and Badawi, Omar and Gordon, Anthony C. and Faisal, A. Aldo}, title={The Artificial Intelligence Clinician Learns Optimal Treatment Strategies for Sepsis in Intensive Care}, journal={Nature Medicine}, volume={24}, number={11}, pages={1716--1720}, year={2018}}
+@misc{schulman2017, author={Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Klimov, Oleg}, title={Proximal Policy Optimization Algorithms}, howpublished={arXiv:1707.06347}, year={2017}}
+@inproceedings{huang2022, author={Huang, Shengyi and Ontañón, Santiago}, title={A Closer Look at Invalid Action Masking in Policy Gradient Algorithms}, booktitle={Proceedings of the 35th International FLAIRS Conference}, year={2022}}
+@article{raffin2021, author={Raffin, Antonin and Hill, Ashley and Gleave, Adam and Kanervisto, Anssi and Ernestus, Maximilian and Dormann, Noah}, title={Stable-Baselines3: Reliable Reinforcement Learning Implementations}, journal={Journal of Machine Learning Research}, volume={22}, number={268}, pages={1--8}, year={2021}}
+@misc{towers2024, author={Towers, Mark and others}, title={Gymnasium: A Standard Interface for Reinforcement Learning Environments}, howpublished={arXiv:2407.17032}, year={2024}}
+@book{sutton2018, author={Sutton, Richard S. and Barto, Andrew G.}, title={Reinforcement Learning: An Introduction}, edition={2nd}, publisher={MIT Press}, year={2018}}
+@article{watkins1992, author={Watkins, Christopher J. C. H. and Dayan, Peter}, title={Q-Learning}, journal={Machine Learning}, volume={8}, number={3--4}, pages={279--292}, year={1992}}
+@inproceedings{vanhasselt2016, author={van Hasselt, Hado and Guez, Arthur and Silver, David}, title={Deep Reinforcement Learning with Double Q-Learning}, booktitle={Proceedings of the AAAI Conference on Artificial Intelligence}, volume={30}, year={2016}}
+@article{bengio2004, author={Bengio, Yoshua and Grandvalet, Yves}, title={No Unbiased Estimator of the Variance of K-Fold Cross-Validation}, journal={Journal of Machine Learning Research}, volume={5}, pages={1089--1105}, year={2004}}
+@article{cawley2010, author={Cawley, Gavin C. and Talbot, Nicola L. C.}, title={On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation}, journal={Journal of Machine Learning Research}, volume={11}, pages={2079--2107}, year={2010}}
+@article{varma2006, author={Varma, Sudhir and Simon, Richard}, title={Bias in Error Estimation When Using Cross-Validation for Model Selection}, journal={BMC Bioinformatics}, volume={7}, pages={91}, year={2006}}
+@book{efron1993, author={Efron, Bradley and Tibshirani, Robert J.}, title={An Introduction to the Bootstrap}, publisher={Chapman and Hall}, year={1993}}
+\end{filecontents*}
+\documentclass[11pt,letterpaper]{article}
+
+% ---------- Fonts: Times ----------
+\usepackage[T1]{fontenc}
+\IfFileExists{newtxtext.sty}{\usepackage{newtxtext,newtxmath}}{\usepackage{mathptmx}}
+\IfFileExists{newtxtt.sty}{\usepackage[scaled=.92]{newtxtt}}{\usepackage{courier}}
+\usepackage{microtype}
+
+% ---------- Layout ----------
+\usepackage[margin=0.95in,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{accent}{RGB}{25,55,95}
+\definecolor{boxfill}{RGB}{241,245,250}
+\definecolor{rulegray}{RGB}{190,198,210}
+\definecolor{muted}{RGB}{90,98,110}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{accent}}{\thesection}{0.6em}{}[\vspace{-0.5em}\textcolor{rulegray}{\rule{\linewidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{1.4em}{0.6em}
+\titleformat{\subsection}{\large\bfseries\color{accent}}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.35em}
+\titleformat{\subsubsection}[runin]{\normalsize\bfseries}{}{0pt}{}[.]
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\color{muted}\textit{One More Test?} \;|\; Response to Feedback}
+\fancyhead[R]{\small\color{muted}Parisa Rostami}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,longtable}
+\renewcommand{\arraystretch}{1.15}
+\usepackage{enumitem}
+\setlist{topsep=0.3em,itemsep=0.15em,leftmargin=1.4em}
+\usepackage{graphicx}
+\graphicspath{{../../figures/}{../figures/}{figures/}{./}}
+\usepackage[font=small,labelfont={bf,color=accent}]{caption}
+\usepackage{float}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[round,sort]{natbib}
+\bibliographystyle{plainnat}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+% let figures and tables share pages instead of leaving large gaps
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\newtcolorbox{summarybox}{enhanced,colback=boxfill,colframe=accent,boxrule=0pt,leftrule=3pt,arc=2pt,left=10pt,right=10pt,top=7pt,bottom=7pt}
+\newtcolorbox{notebox}[1]{enhanced,colback=white,colframe=rulegray,boxrule=0.6pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,title={#1},coltitle=accent,colbacktitle=boxfill,fonttitle=\bfseries\small,attach title to upper,after title={.\quad}}
+
+\title{One More Test? Reinforcement Learning for Cost-Aware Sequential Diagnosis}
+\author{Parisa Rostami}
+
+
+\begin{document}
+
+% ================= Title block =================
+\begin{center}
+  {\LARGE\bfseries\color{accent} One More Test? \textemdash\ Response to the Proposal Feedback}\\[8pt]
+  {\small\bfseries Parisa Rostami \;\textperiodcentered\; Wichita State University}\\[1pt]
+  {\small\color{muted} Course: Reinforcement Learning \;\textperiodcentered\; Instructor: Sourabh Bose \;\textperiodcentered\; November 23, 2026}
+\end{center}
+\vspace{2pt}
+
+Thank you for the feedback on my proposal. I agreed with every point and changed the project accordingly. The table
+below takes the points in the order of the feedback and says what I changed and where to find it. ``FR'' is the revised
+final report, ``PR'' the progress report, ``SR'' the supplementary results.
+
+\section{Point-by-point response}
+
+{\small
+\begin{longtable}{p{4.3cm}p{8.4cm}p{1.9cm}}
+\toprule
+\textbf{Feedback} & \textbf{What I changed} & \textbf{Where} \\
+\midrule
+\endhead
+\textbf{Focus.} Can adaptive acquisition match a full panel at lower cost, and do asymmetric penalties change evidence
+gathering rather than only the threshold? &
+Adopted as the two questions of the project: Q1 and Q2. Everything in the core serves one of them; the exact solver is
+kept only as a reference. & FR 1; PR 1 \\
+\addlinespace
+\textbf{Novelty.} Controlled acquisition and error-cost analysis, not a new diagnosis algorithm. &
+Reframed throughout. The report claims no new algorithm; the contribution is the controlled comparison, the
+threshold-only control and the exact reference. & FR abstract, 2.4 \\
+\addlinespace
+\textbf{Feasibility.} Time a complete training/fold pipeline; keep a small reproducible core; defer stretch goals;
+confirm resources. &
+Timed one complete fold from scratch on a CPU (no GPU): 5 s for all baselines, 33 s per PPO
+agent, 6.7 min for the whole fold, 1.7 h for the 15-fold core sweep on one core. The core runs
+with one command (\texttt{run\_all.py --core}). All five stretch goals are deferred. & PR 3; FR 5.6 \\
+\addlinespace
+\textbf{Prioritise one or two questions.} &
+Two questions. The robustness question (new hospital, prevalence, missing test), the heart-disease data, the
+ablations and the demo moved to a separate, explicitly exploratory supplement. & PR 1; SR \\
+\addlinespace
+\textbf{Distinguish the empirical-training MDP optimum from held-out performance.} &
+The reference analysis reports the exact optimum on the training MDP and on held-out patients separately, and compares
+learned policies with it on both (per-patient, paired). The training optimum costs 2.5 times more on held-out
+patients. & FR 6.3 \\
+\addlinespace
+\textbf{Freeze preprocessing, feature selection and cost choices inside training/validation folds.} &
+Audited every data-dependent choice (listed in FR 5.5). Two leaks found and fixed: (1) B3's stopping threshold was
+chosen on held-out runs; it is now chosen per fold and per $\lambda$ on the validation split, and B4's depth likewise;
+(2) the reduced problem's five tests were chosen once with all patients; they are now chosen, with the bin edges, on each
+split's training patients. Cost scheme and $\lambda$, $\rho$ grids were fixed before any experiment. A unit test checks
+that scrambling held-out labels changes no validation-chosen knob. & FR 5.5; PR 4 \\
+\addlinespace
+\textbf{Repeated folds/seeds are not independent patients.} &
+All statistics now use the patient as the unit: each patient's outcome is averaged over the three seeds, intervals come
+from a patient bootstrap stratified by diagnosis, and paired comparisons use per-patient differences with a sign-flip
+permutation test. Earlier run-level Wilcoxon tests were dropped. & FR 5.5 \\
+\addlinespace
+\textbf{Removing a previously available test at deployment needs an explicit fallback or training coverage.} &
+The experiment is now exploratory. The fallback is stated explicitly: the withdrawn test is a masked action and the
+policy takes its best remaining legal action. The agent was never trained without that test, so this measures
+extrapolation; training with random test dropout is listed as future work. Baseline knobs in this experiment are now also
+chosen on validation. & SR 3.3; FR 9 \\
+\addlinespace
+\textbf{Core experiments:} one dataset, reduced DP/Q-learning reference, full-panel and confidence-stopping baselines,
+small cost sweep. &
+Exactly this: breast cancer; reduced exact DP and two Q-learning schedules; B1 full panel and B3 confidence stopping
+(plus B2, B4, B5); $\lambda\in\{0.01,\ldots,3\}$ and $\rho\in\{1,5\}$. & FR 5, 6.1, 6.3 \\
+\addlinespace
+\textbf{Add the asymmetric-cost experiment before multi-hospital robustness or a web demo.} &
+The asymmetric-cost experiment ($\rho\in\{1,5,20\}$ with a threshold-only control, for PPO and the exact optimum) is part of
+the core and answers Q2. Multi-hospital transfer and the demo are exploratory. & FR 6.2; SR \\
+\addlinespace
+\textbf{Evaluation:} cost at matched sensitivity, specificity and paired patient-level uncertainty; test counts and
+policy paths; patient-level split units. &
+Added cost at matched sensitivity with a specificity floor of 0.95 (with bootstrap re-selection); paired per-patient
+differences in cost, sensitivity, specificity and expected cost; tests-per-patient distributions and the most common test
+sequences. Splits are by patient; every patient is held out exactly once per seed. & FR 6.1 \\
+\addlinespace
+\textbf{Show the held-out frontier and failed cases rather than declaring success from training reward.} &
+The frontier figure is computed on held-out patients, with intervals for the validation-tuned operating points. Every
+patient misdiagnosed in at least two of three seeds is listed with its test path and compared with the full panel and B3.
+No result is based on training reward. & FR 6.1, App.~B \\
+\addlinespace
+\textbf{Timing:} core by the second week of November, complete in the third. &
+The core is complete and re-run under the revised protocol; the documents in this package are complete. The remaining
+step is your review. & PR 2, 7 \\
+\addlinespace
+\textbf{Careful negative results with thoughtful analysis are acceptable.} &
+Several results are negative and are reported as such (Section~\ref{sec:changed}). & FR 7; PR 6 \\
+\bottomrule
+\end{longtable}
+}
+
+\section{How the conclusions changed}\label{sec:changed}
+Revising the protocol changed three conclusions of my first analysis, and I think the revised ones are the more
+reliable.
+\begin{itemize}
+  \item \textbf{PPO versus confidence stopping.} With B3's threshold chosen in hindsight, B3 looked clearly better than
+        PPO. With the threshold chosen on validation, PPO is cheaper in 9 of 10
+        settings and the two are statistically indistinguishable in expected cost in 7, with B3 ahead in
+        the other 3. Neither is clearly better.
+  \item \textbf{Asymmetric costs.} With fixed probability bins (only 12 patients in the hardest bin), higher $\rho$ seemed
+        to raise testing for every kind of patient. With ambiguity quintiles at the patient level, the extra tests clearly
+        go to ambiguous patients (at $\rho=5$: +0.83 versus +0.24 tests for the most and least
+        ambiguous fifths). The held-out benefit over the threshold-only control is still not significant.
+  \item \textbf{Reduced problem.} With tests chosen inside each split, the selected tests vary across splits and the numbers
+        changed, but the conclusion did not: the training optimum overfits (held-out cost 2.5 times its training
+        cost) and PPO generalises better than it in all five splits.
+\end{itemize}
+The answer to Q1 is ``partly'': adaptive acquisition costs about a sixth of the full panel but gives up about three
+points of sensitivity, and the full panel's sensitivity is not reliably reached. Q2 is answered for behaviour (yes) but
+not for outcome (no measurable benefit). The proposal's numeric success criteria S1 and S2 are not met.
+
+\section{What is in the package}
+\begin{itemize}
+  \item \textbf{Progress report} (PDF, Word): status, feasibility, protocol, results so far, next steps.
+  \item \textbf{Revised final report} (PDF, Word, LaTeX): the full study of Q1 and Q2 with the exact reference.
+  \item \textbf{This response} (PDF, Word).
+  \item \textbf{Supplementary results} (PDF, Word): heart disease with real costs, cost-scheme check, robustness,
+        ablations, PPO calibration and the web demo, all exploratory.
+  \item \textbf{Code and results package}: source, unit tests, result files, figures, cached trained agents and the
+        document builder.
+  \item \textbf{Interactive demo}: a browser page in which the trained agent diagnoses held-out patients (exploratory).
+\end{itemize}
+
+\end{document}

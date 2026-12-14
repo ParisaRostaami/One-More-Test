@@ -1,0 +1,91 @@
+site,lam,seed,test,ordered,available
+hungary,0.1,0,blood test,0.06802721088435375,1.0
+hungary,0.1,0,resting ECG,0.03741496598639456,0.9965986394557823
+hungary,0.1,0,exercise ECG,0.12244897959183673,1.0
+hungary,0.1,0,thallium scan,0.23469387755102042,0.9965986394557823
+hungary,0.1,0,fluoroscopy,0.0,0.01020408163265306
+switzerland,0.1,0,blood test,0.024390243902439025,0.3902439024390244
+switzerland,0.1,0,resting ECG,0.06504065040650407,0.991869918699187
+switzerland,0.1,0,exercise ECG,0.10569105691056911,0.991869918699187
+switzerland,0.1,0,thallium scan,0.24390243902439024,1.0
+switzerland,0.1,0,fluoroscopy,0.0,0.04065040650406504
+va,0.1,0,blood test,0.145,0.975
+va,0.1,0,resting ECG,0.11,1.0
+va,0.1,0,exercise ECG,0.13,0.735
+va,0.1,0,thallium scan,0.065,0.74
+va,0.1,0,fluoroscopy,0.0,0.01
+hungary,0.1,1,blood test,0.017006802721088437,1.0
+hungary,0.1,1,resting ECG,0.013605442176870748,0.9965986394557823
+hungary,0.1,1,exercise ECG,0.12244897959183673,1.0
+hungary,0.1,1,thallium scan,0.05442176870748299,0.9965986394557823
+hungary,0.1,1,fluoroscopy,0.0,0.01020408163265306
+switzerland,0.1,1,blood test,0.008130081300813009,0.3902439024390244
+switzerland,0.1,1,resting ECG,0.04878048780487805,0.991869918699187
+switzerland,0.1,1,exercise ECG,0.10569105691056911,0.991869918699187
+switzerland,0.1,1,thallium scan,0.024390243902439025,1.0
+switzerland,0.1,1,fluoroscopy,0.0,0.04065040650406504
+va,0.1,1,blood test,0.145,0.975
+va,0.1,1,resting ECG,0.09,1.0
+va,0.1,1,exercise ECG,0.135,0.735
+va,0.1,1,thallium scan,0.025,0.74
+va,0.1,1,fluoroscopy,0.0,0.01
+hungary,0.1,2,blood test,0.003401360544217687,1.0
+hungary,0.1,2,resting ECG,0.006802721088435374,0.9965986394557823
+hungary,0.1,2,exercise ECG,0.05442176870748299,1.0
+hungary,0.1,2,thallium scan,0.047619047619047616,0.9965986394557823
+hungary,0.1,2,fluoroscopy,0.0,0.01020408163265306
+switzerland,0.1,2,blood test,0.0,0.3902439024390244
+switzerland,0.1,2,resting ECG,0.016260162601626018,0.991869918699187
+switzerland,0.1,2,exercise ECG,0.04065040650406504,0.991869918699187
+switzerland,0.1,2,thallium scan,0.024390243902439025,1.0
+switzerland,0.1,2,fluoroscopy,0.0,0.04065040650406504
+va,0.1,2,blood test,0.055,0.975
+va,0.1,2,resting ECG,0.015,1.0
+va,0.1,2,exercise ECG,0.065,0.735
+va,0.1,2,thallium scan,0.015,0.74
+va,0.1,2,fluoroscopy,0.0,0.01
+hungary,1.0,0,blood test,0.0,1.0
+hungary,1.0,0,resting ECG,0.0,0.9965986394557823
+hungary,1.0,0,exercise ECG,0.0,1.0
+hungary,1.0,0,thallium scan,0.0,0.9965986394557823
+hungary,1.0,0,fluoroscopy,0.0,0.01020408163265306
+switzerland,1.0,0,blood test,0.0,0.3902439024390244
+switzerland,1.0,0,resting ECG,0.0,0.991869918699187
+switzerland,1.0,0,exercise ECG,0.0,0.991869918699187
+switzerland,1.0,0,thallium scan,0.0,1.0
+switzerland,1.0,0,fluoroscopy,0.0,0.04065040650406504
+va,1.0,0,blood test,0.0,0.975
+va,1.0,0,resting ECG,0.0,1.0
+va,1.0,0,exercise ECG,0.0,0.735
+va,1.0,0,thallium scan,0.0,0.74
+va,1.0,0,fluoroscopy,0.0,0.01
+hungary,1.0,1,blood test,0.0,1.0
+hungary,1.0,1,resting ECG,0.013605442176870748,0.9965986394557823
+hungary,1.0,1,exercise ECG,0.0,1.0
+hungary,1.0,1,thallium scan,0.0,0.9965986394557823
+hungary,1.0,1,fluoroscopy,0.0,0.01020408163265306
+switzerland,1.0,1,blood test,0.008130081300813009,0.3902439024390244
+switzerland,1.0,1,resting ECG,0.016260162601626018,0.991869918699187
+switzerland,1.0,1,exercise ECG,0.0,0.991869918699187
+switzerland,1.0,1,thallium scan,0.0,1.0
+switzerland,1.0,1,fluoroscopy,0.0,0.04065040650406504
+va,1.0,1,blood test,0.01,0.975
+va,1.0,1,resting ECG,0.0,1.0
+va,1.0,1,exercise ECG,0.0,0.735
+va,1.0,1,thallium scan,0.0,0.74
+va,1.0,1,fluoroscopy,0.0,0.01
+hungary,1.0,2,blood test,0.0,1.0
+hungary,1.0,2,resting ECG,0.0,0.9965986394557823
+hungary,1.0,2,exercise ECG,0.0,1.0
+hungary,1.0,2,thallium scan,0.0,0.9965986394557823
+hungary,1.0,2,fluoroscopy,0.0,0.01020408163265306
+switzerland,1.0,2,blood test,0.0,0.3902439024390244
+switzerland,1.0,2,resting ECG,0.0,0.991869918699187
+switzerland,1.0,2,exercise ECG,0.0,0.991869918699187
+switzerland,1.0,2,thallium scan,0.0,1.0
+switzerland,1.0,2,fluoroscopy,0.0,0.04065040650406504
+va,1.0,2,blood test,0.0,0.975
+va,1.0,2,resting ECG,0.0,1.0
+va,1.0,2,exercise ECG,0.0,0.735
+va,1.0,2,thallium scan,0.0,0.74
+va,1.0,2,fluoroscopy,0.0,0.01

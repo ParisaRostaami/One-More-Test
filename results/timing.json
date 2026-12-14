@@ -1,0 +1,10 @@
+{
+  "machine": "x86_64, 2 logical CPUs, no GPU",
+  "python": "3.13.18",
+  "torch": "2.14.0+cu130",
+  "baselines_seconds": 4.6167767219999405,
+  "ppo_agents": 12,
+  "ppo_seconds_per_agent": 33.15294224758335,
+  "fold_total_seconds": 402.4520836930001,
+  "core_e1_estimate_hours_one_core": 1.6768836820541668
+}

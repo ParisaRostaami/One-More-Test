@@ -1,0 +1,294 @@
+% ------------------------------------------------------------------
+%  One More Test? -- Progress Report (after the proposal feedback)
+%  GENERATED FILE: edit report/templates/progress.tex and run
+%      python report/build_documents.py --only progress
+% ------------------------------------------------------------------
+<<PREAMBLE>>
+\begin{document}
+
+% ================= Title block =================
+\begin{center}
+  {\LARGE\bfseries\color{accent} One More Test? \textemdash\ Progress Report}\\[4pt]
+  {\large Reinforcement Learning for Cost-Aware Sequential Diagnosis}\\[8pt]
+  {\small\bfseries Parisa Rostami \;\textperiodcentered\; Wichita State University}\\[1pt]
+  {\small\color{muted} Course: Reinforcement Learning \;\textperiodcentered\; Instructor: Sourabh Bose \;\textperiodcentered\; <<NUM:report_date>>}
+\end{center}
+\vspace{2pt}
+
+\begin{summarybox}
+\textbf{\color{accent}Status.} The reproducible core of the project is complete. After the proposal feedback I narrowed
+the project to two questions, froze every data-dependent choice inside the training folds, moved all statistics to the
+patient level, and re-ran the core. All results below come from that revised protocol.
+
+\textbf{\color{accent}Q1: can adaptive test acquisition match a full panel at lower cost?} Partly. On breast cancer
+($\lambda=0.1$, $\rho=1$) PPO orders <<NUM:h_ppo_tests>> of 10 tests on average, <<NUM:h_ppo_pct>> of the full-panel cost, with
+sensitivity <<NUM:h_ppo_sens>> and specificity <<NUM:h_ppo_spec>> against <<NUM:h_full_sens>> and <<NUM:h_full_spec>> for the
+full panel: a loss of <<NUM:h_vsfull_dsens>> sensitivity points ($p=<<NUM:h_vsfull_dsens_p>>$). A confidence-stopping rule
+with its threshold chosen on validation does about as well: PPO is cheaper in <<NUM:h_ppo_cheaper>> of
+<<NUM:h_n_settings>> settings but never has a significantly lower expected cost.
+
+\textbf{\color{accent}Q2: do asymmetric error costs change evidence gathering, or only the threshold?} They change evidence
+gathering: when a missed cancer costs 5 false alarms, PPO orders <<NUM:q2_ppo5_all>> extra tests per patient, mostly
+for the most ambiguous fifth of patients (+<<NUM:q2_ppo5_q1>> versus +<<NUM:q2_ppo5_q5>> for the clearest fifth). But on
+held-out patients this extra evidence did not lower expected cost compared with only moving the threshold.
+
+\textbf{\color{accent}Reference.} The exact optimum of the empirical training MDP costs <<NUM:ref_opt_train>> per patient on
+the training patients and <<NUM:ref_opt_test>> on held-out patients. PPO is <<NUM:ref_ppo_lo>>--<<NUM:ref_ppo_hi>>\% worse on
+the training MDP but better on held-out patients in all five splits.
+
+\textbf{\color{accent}Documents sent with this report.} Revised final report, response to the feedback, supplementary
+(exploratory) results, the code and results package, and the interactive demo.
+\end{summarybox}
+
+% ==================================================================
+\section{Scope after the proposal feedback}
+% ==================================================================
+The feedback asked me to prioritise one or two questions, keep a small reproducible core, and present the work as a
+controlled study of test acquisition and error costs rather than as a new diagnosis algorithm. The project now has two
+questions:
+\begin{description}[leftmargin=2.2em,style=nextline]
+  \item[Q1] Can adaptive test acquisition match a full test panel at a lower test cost?
+  \item[Q2] Do asymmetric error penalties change \emph{how evidence is gathered}, or only the final decision threshold?
+\end{description}
+Exact dynamic programming on a reduced version of the problem stays in the core, but only as a reference: it shows how
+far learning is from the optimum of the training MDP and how that optimum differs from performance on new patients.
+Table~\ref{tab:scope} shows what is core, what is now exploratory, and what is deferred.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Scope of the project after the feedback.}\label{tab:scope}
+\begin{tabular}{p{2.3cm}p{12.4cm}}
+\toprule
+\textbf{Part} & \textbf{Content} \\
+\midrule
+Core & One dataset (Breast Cancer Wisconsin, 569 patients, 10 tests). Maskable PPO; full-panel (B1), static-panel (B2),
+confidence-stopping (B3), cost-sensitive tree (B4) and random-order (B5) baselines; a small cost sweep
+($\lambda\in\{0.01,0.03,0.1,0.3,1,3\}$, $\rho\in\{1,5\}$); the asymmetric-cost experiment ($\rho\in\{1,5,20\}$ with a
+threshold-only control); the reduced exact DP and Q-learning reference. \\
+Exploratory (supplement) & Heart disease with real Turney costs, the cost-scheme check, cross-hospital transfer,
+prevalence shift, a withdrawn test, ablations, PPO calibration and the web demo. Reported, but not used for any
+conclusion. \\
+Deferred & Refer-to-specialist action, a single cost-conditioned policy, distillation into a tree, hard budgets,
+training with random test dropout. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Status against the plan}
+% ==================================================================
+A first run of all five experiments was finished before the feedback arrived. After the feedback I changed the
+protocol (Section~\ref{sec:protocol}) and re-ran everything in the core. Table~\ref{tab:status} lists the work items.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Work items and their status on <<NUM:report_date>>.}\label{tab:status}
+\begin{tabular}{p{6.4cm}p{2.2cm}p{6.0cm}}
+\toprule
+\textbf{Work item} & \textbf{Status} & \textbf{Evidence} \\
+\midrule
+Environment, data loaders, metric function, unit tests & Done & <<NUM:n_tests>> unit tests pass \\
+Baselines B1--B5; B3 and B4 knobs chosen on validation & Done (revised) & Final report, Section 5.3 \\
+PPO cost sweep on breast cancer (6 $\lambda$ $\times$ 2 $\rho$ $\times$ 15 runs) & Done & <<NUM:n_core_agents>> trained agents \\
+Reduced exact DP and Q-learning reference, tests chosen inside each split & Done (revised) & Final report, Section 6.3 \\
+Asymmetric-cost experiment with threshold-only control & Done (revised analysis) & Final report, Section 6.2 \\
+Patient-level statistics, cost at matched sensitivity, failed cases & Done (new) & Section~\ref{sec:results} \\
+Timing of a complete fold, resource statement & Done (new) & Section~\ref{sec:feasibility} \\
+Heart disease, robustness, ablations, web demo & Done, exploratory & Supplementary results \\
+Stretch goals & Deferred & Final report, Section 9 \\
+Advisor review of this package and final revisions & Open & Section~\ref{sec:next} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Feasibility: resources and timing}\label{sec:feasibility}
+% ==================================================================
+Everything runs on a CPU; no GPU is used. I timed one complete fold of the core experiment from scratch, with the result
+cache switched off: all baselines at both $\rho$ values (including the validation selection of B3 and B4) and twelve
+PPO agents (six $\lambda$ values $\times$ two $\rho$ values), each trained for 100{,}000 steps and evaluated on the held-out
+patients. Table~\ref{tab:timing} gives the measured times.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Measured run times (one CPU core per process; <<NUM:t_machine>>).}\label{tab:timing}
+\begin{tabular}{p{8.6cm}r}
+\toprule
+\textbf{Step} & \textbf{Time} \\
+\midrule
+All baselines on one fold, $\rho\in\{1,5\}$ & <<NUM:t_baselines>> s \\
+One PPO agent (100k steps, training + held-out evaluation) & <<NUM:t_agent>> s \\
+\textbf{One complete fold} (baselines + 12 agents) & \textbf{<<NUM:t_fold_min>> min} \\
+Core cost sweep, 15 folds (3 seeds $\times$ 5 folds), one core / two cores & <<NUM:t_core_h1>> h / <<NUM:t_core_h2>> h \\
+Mean PPO training time over all <<NUM:n_core_agents>> core agents & <<NUM:t_agent_mean_all>> s \\
+Reduced DP + Q-learning reference (5 splits, 3M episodes each) & about 15 min on two cores \\
+Patient-level analysis and all figures & about 2 min \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The whole core is one command, \texttt{python run\_all.py --core}. Every trained agent is cached under a hash of its
+configuration (<<NUM:n_cache>> agents are shipped), so the tables and figures can be rebuilt in a few minutes without
+retraining, and an interrupted run resumes where it stopped. Seeds are fixed (cross-validation seeds 0, 1, 2; tabular
+splits 0--4).
+
+% ==================================================================
+\section{Protocol: what is fixed where}\label{sec:protocol}
+% ==================================================================
+Every choice that depends on data is now made inside the training part of a fold, and the held-out patients are used
+only once, for evaluation (Table~\ref{tab:frozen}). Checking the earlier protocol against this rule found two leaks,
+both fixed: B3's stopping threshold had been chosen on the held-out runs, a known source of optimistic bias
+\citep{varma2006,cawley2010}, and the five tests of the reduced problem had
+been chosen once with all patients. A unit test now checks that scrambling the held-out labels does not change any
+validation-chosen threshold or tree depth.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Where each data-dependent choice is made. ``Fit'' = 80\% of the training fold, ``validation'' = the other 20\%.}\label{tab:frozen}
+\begin{tabular}{p{6.6cm}p{8.0cm}}
+\toprule
+\textbf{Choice} & \textbf{Made on} \\
+\midrule
+Feature standardisation & training fold \\
+Test order for B2, B3 and the prefix classifiers & training fold (B3/B4 knob selection: fit part only) \\
+B3 threshold $\tau$, B4 tree depth & validation split, per $\lambda$; then applied unchanged \\
+PPO checkpoint (early stopping) & validation split \\
+Reduced problem: which 5 tests, bin edges & the 400 training patients of each split \\
+Cost scheme (uniform), $\lambda$ and $\rho$ grids & fixed before any experiment \\
+PPO hyperparameters & a separate partition (seed 99) of the same patients; defaults kept \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Patients, not runs, are the unit.} The three seeds re-use the same 569 patients, so the 15 runs of a method are
+not independent. Each patient's outcome is averaged over the three seeds in which it was held out, and uncertainty comes
+from a bootstrap over patients, stratified by diagnosis \citep{efron1993}; run-level intervals would be too narrow,
+because cross-validation runs share training and test patients \citep{bengio2004}. Paired comparisons use per-patient differences and a sign-flip
+permutation test. Sensitivity differences are computed on the 212 patients with cancer, specificity differences on the
+357 without.
+
+\paragraph{Held-out frontier.} The full $\lambda$ and knob sweeps are shown as a held-out frontier, which is descriptive.
+Head-to-head claims use only operating points whose knobs were fixed on validation.
+
+% ==================================================================
+\section{Results so far}\label{sec:results}
+% ==================================================================
+
+\subsection{Q1: cost versus a full panel}
+Figure~\ref{fig:frontier} shows the held-out frontier and Table~\ref{tab:core_ops_1} the main operating points. Both
+adaptive methods reach a sensitivity around 0.93 at 16--22\% of the full-panel cost. Neither reaches the full panel:
+at $\lambda=0.1$, PPO loses <<NUM:h_vsfull_dsens>> points of sensitivity ($p=<<NUM:h_vsfull_dsens_p>>$) and
+<<NUM:h_vsfull_dspec>> points of specificity ($p=<<NUM:h_vsfull_dspec_p>>$), and B3 loses <<NUM:h_b3full_dsens>> points of
+sensitivity. Against B3 (Table~\ref{tab:core_paired}), PPO is significantly cheaper in <<NUM:h_ppo_cheaper>> of
+<<NUM:h_n_settings>> settings, mainly because it seldom orders the whole panel (<<NUM:ten_ppo>> of episodes against
+<<NUM:ten_b3>> for B3), but its expected cost is never significantly lower: the interval favours B3 in
+<<NUM:h_ppo_worse>> settings and contains zero in the other <<NUM:h_ppo_tie>>.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.93\linewidth]{core_frontier.png}
+  \caption{Held-out frontier on breast cancer. PPO (one agent per $\lambda$) and the validation-tuned B3 and B4 carry 95\%
+  patient-bootstrap intervals; thin lines are descriptive knob sweeps of B2, B3 and B5 on the held-out patients.}
+  \label{fig:frontier}
+\end{figure}
+
+<<TABLE:core_ops_1>>
+
+<<TABLE:core_paired>>
+
+\paragraph{Cost at matched sensitivity.} Table~\ref{tab:core_matched} reads the frontier at fixed sensitivity targets,
+requiring specificity $\ge$0.95 so that ``call everyone sick'' cannot qualify. At a target of 0.93, PPO and B3 cost
+<<NUM:m93_ppo>> and <<NUM:m93_b3>> (difference <<NUM:m93_diff>>). The full panel's sensitivity, <<NUM:m_full_target>>, is
+reached by a single PPO operating point (<<NUM:m_ppo_knob>>, cost <<NUM:m_ppo_cost>>, specificity <<NUM:m_ppo_spec>>), and only
+in <<NUM:m_ppo_feas>> of the bootstrap replicates. I report this but do not count it as a match.
+
+<<TABLE:core_matched>>
+
+\paragraph{Failed cases.} <<NUM:fc1_n>> patients are misdiagnosed by PPO ($\lambda=0.1$, $\rho=1$) in at least two of
+three seeds: <<NUM:fc1_fn>> missed cancers and <<NUM:fc1_fp>> false alarms (Figure~\ref{fig:failed}). The missed cancers
+typically stop early (<<NUM:fc1_fn_tests>> tests on average; <<NUM:fc1_fn_short>> of <<NUM:fc1_fn>> stop after at most two),
+and <<NUM:fc1_fn_pgt>> of them would have been called malignant by the full-panel model, so more testing would have helped
+them. Only <<NUM:fc1_fn_full>> are also missed by the full panel, but <<NUM:fc1_fn_b3>> are also missed by B3: the two
+adaptive methods fail on largely the same patients. False alarms are the opposite case: long, conflicting paths
+(<<NUM:fc1_fp_tests>> tests on average).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{core_failed_cases.png}
+  \caption{Left: every patient PPO misdiagnoses in $\ge$2 of 3 seeds, by the out-of-fold probability of a full-panel
+  model and the number of tests PPO ordered. Right: tests per patient for PPO and B3 ($\lambda=0.1$, $\rho=1$).}
+  \label{fig:failed}
+\end{figure}
+
+\subsection{Q2: asymmetric error costs}
+Raising $\rho$ changes where tests go (Figure~\ref{fig:caution}, Table~\ref{tab:q2quint}). At $\rho=5$, PPO orders
+<<NUM:q2_ppo5_all>> extra tests per patient: +<<NUM:q2_ppo5_q1>> in the most ambiguous fifth and +<<NUM:q2_ppo5_q5>> in the
+clearest fifth (difference <<NUM:q2_ppo5_gap>>). At $\rho=20$ the gap grows to <<NUM:q2_ppo20_gap>>. The exact optimum
+of the reduced problem shows the same direction but a weaker gradient (<<NUM:q2_ex5_gap>> at $\rho=5$).
+
+The threshold-only control (Table~\ref{tab:q2ctrl}) asks whether this extra evidence pays off. For PPO at $\rho=5$ the
+difference in expected cost is <<NUM:ctl_ppo5_dcost>> ($p=<<NUM:ctl_ppo5_p>>$), and at $\rho=20$ it is
+<<NUM:ctl_ppo20_dcost>> ($p=<<NUM:ctl_ppo20_p>>$). For the exact optimum at $\rho=20$ the extra testing \emph{raises}
+held-out cost by <<NUM:ctl_ex20_dcost>> ($p=<<NUM:ctl_ex20_p>>$): it is optimal for the training patients, not for new ones.
+So far, asymmetric penalties change evidence gathering, but I cannot show that the change is better than moving the
+threshold.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{core_caution.png}
+  \caption{Left and centre: extra tests per patient at $\rho=5$ and $\rho=20$ relative to $\rho=1$, by ambiguity
+  quintile (95\% patient-bootstrap intervals). Right: expected cost of the policy trained at $\rho$ minus that of the
+  threshold-only control (bars below zero would mean the extra evidence paid off).}
+  \label{fig:caution}
+\end{figure}
+
+<<TABLE:q2_quintiles>>
+
+<<TABLE:q2_control>>
+
+\subsection{Reference: training-MDP optimum versus held-out patients}
+On the reduced problem (5 tests chosen inside each split, 3 bins, about <<NUM:ref_states>> reachable states), backward
+induction gives the exact optimum of the MDP the learners train on. Table~\ref{tab:ref} separates the two kinds of error.
+Q-learning ends <<NUM:ref_q_lo>>--<<NUM:ref_q_hi>>\% above the optimum on the training MDP (within 2\% in
+<<NUM:ref_q_glie_within>> of 5 splits for the GLIE schedule). The optimum itself costs <<NUM:ref_ratio>> times more on held-out
+patients than on the training patients. PPO is <<NUM:ref_ppo_lo>>--<<NUM:ref_ppo_hi>>\% worse than the optimum on the
+training MDP, yet its held-out cost is lower in all five splits: <<NUM:ref_ppo_diff>> per patient ($p=<<NUM:ref_ppo_p>>$),
+significant on its own in <<NUM:ref_ppo_sig_splits>> split.
+
+<<TABLE:ref>>
+
+% ==================================================================
+\section{What did not work}
+% ==================================================================
+\begin{itemize}
+  \item \textbf{PPO does not beat a simple adaptive rule.} With B3's threshold chosen on validation, PPO is cheaper but
+        not better in expected cost. The earlier claim that B3 was clearly better rested on a threshold chosen in
+        hindsight; neither method wins once both are tuned fairly.
+  \item \textbf{No adaptive method matches the full panel.} About three points of sensitivity are lost at 16--18\% of
+        the cost. Whether that trade is acceptable is a clinical question, not a statistical one.
+  \item \textbf{More evidence at high $\rho$ is not yet shown to help.} The behaviour changes in the expected direction,
+        but the held-out benefit over the threshold-only control is not significant, and for the exact optimum it is
+        negative.
+  \item \textbf{The proposal's success criteria S1 and S2 are not met} (S1: full-panel sensitivity within one point at
+        $\le$50\% cost and not dominated by B3; S2: Q-learning within 2\% of the optimum on $\ge$4 of 5 splits).
+\end{itemize}
+
+% ==================================================================
+\section{Next steps}\label{sec:next}
+% ==================================================================
+\begin{enumerate}
+  \item Advisor review of this package (progress report, revised final report, response to feedback, supplementary
+        results, code and demo).
+  \item Revise the documents and, if requested, add analyses within the existing core (no new datasets).
+  \item Final submission and presentation on the course schedule.
+\end{enumerate}
+The stretch goals stay deferred. If time remains after the review, the most useful addition would be a hybrid agent in
+which the policy chooses tests and a calibrated classifier makes the final call, because the failed-case analysis shows
+that most of PPO's missed cancers stop too early rather than test the wrong thing.
+
+\paragraph{Risks.} The main risk is over-reading small differences: the data have 569 patients, so a difference of one or
+two points of sensitivity is about two to four patients with cancer. All claims are therefore stated with patient-level
+intervals, and conclusions are limited to the core dataset.
+
+\bibliography{refs}
+\end{document}

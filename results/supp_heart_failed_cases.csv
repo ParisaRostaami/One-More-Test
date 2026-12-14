@@ -1,0 +1,136 @@
+task,rho,lam,pid,y,error,seeds_wrong,mean_tests,typical_path,full_panel_lr_p,full_panel_also_wrong,b3_also_wrong
+heart:cleveland,1.0,0.1,10,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,12,1,missed disease (FN),2,2.0,exercise ECG > thallium scan > resting ECG > blood test > fluoroscopy,,False,True
+heart:cleveland,1.0,0.1,16,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,17,0,false alarm (FP),3,0.0,(no test),,False,False
+heart:cleveland,1.0,0.1,22,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,28,0,false alarm (FP),2,1.0,(no test),,False,True
+heart:cleveland,1.0,0.1,32,1,missed disease (FN),3,0.6666666666666666,thallium scan,,True,True
+heart:cleveland,1.0,0.1,33,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,44,1,missed disease (FN),3,1.0,exercise ECG,,True,True
+heart:cleveland,1.0,0.1,45,1,missed disease (FN),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,51,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,56,1,missed disease (FN),3,1.0,(no test),,False,True
+heart:cleveland,1.0,0.1,69,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,74,1,missed disease (FN),2,0.6666666666666666,thallium scan,,True,True
+heart:cleveland,1.0,0.1,80,0,false alarm (FP),2,1.3333333333333333,thallium scan > fluoroscopy,,True,True
+heart:cleveland,1.0,0.1,90,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,92,0,false alarm (FP),2,1.6666666666666667,exercise ECG > resting ECG > blood test,,True,True
+heart:cleveland,1.0,0.1,99,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,100,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,104,1,missed disease (FN),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,107,1,missed disease (FN),2,0.3333333333333333,(no test),,False,False
+heart:cleveland,1.0,0.1,113,1,missed disease (FN),2,0.6666666666666666,(no test),,False,True
+heart:cleveland,1.0,0.1,114,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,124,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,130,0,false alarm (FP),2,2.3333333333333335,exercise ECG > thallium scan > resting ECG > blood test,,False,False
+heart:cleveland,1.0,0.1,133,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,137,1,missed disease (FN),3,0.0,(no test),,False,False
+heart:cleveland,1.0,0.1,141,1,missed disease (FN),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,143,1,missed disease (FN),2,0.6666666666666666,fluoroscopy,,False,False
+heart:cleveland,1.0,0.1,145,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,159,0,false alarm (FP),2,0.3333333333333333,(no test),,False,False
+heart:cleveland,1.0,0.1,165,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,171,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,173,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,176,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,183,0,false alarm (FP),2,0.3333333333333333,(no test),,True,True
+heart:cleveland,1.0,0.1,199,1,missed disease (FN),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,1.0,0.1,201,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,204,0,false alarm (FP),3,0.3333333333333333,(no test),,False,True
+heart:cleveland,1.0,0.1,211,1,missed disease (FN),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,218,0,false alarm (FP),2,1.0,(no test),,True,True
+heart:cleveland,1.0,0.1,219,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,224,1,missed disease (FN),2,0.6666666666666666,thallium scan,,False,True
+heart:cleveland,1.0,0.1,226,0,false alarm (FP),2,1.3333333333333333,(no test),,False,True
+heart:cleveland,1.0,0.1,232,1,missed disease (FN),3,0.6666666666666666,exercise ECG,,False,True
+heart:cleveland,1.0,0.1,243,1,missed disease (FN),3,0.0,(no test),,False,True
+heart:cleveland,1.0,0.1,250,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,252,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,254,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,259,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,261,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,267,1,missed disease (FN),2,1.3333333333333333,exercise ECG > resting ECG > blood test,,True,True
+heart:cleveland,1.0,0.1,271,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,273,0,false alarm (FP),3,0.3333333333333333,(no test),,False,False
+heart:cleveland,1.0,0.1,274,1,missed disease (FN),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,1.0,0.1,278,1,missed disease (FN),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,1.0,0.1,279,0,false alarm (FP),2,0.6666666666666666,exercise ECG,,False,False
+heart:cleveland,1.0,0.1,298,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,1.0,0.1,301,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,0,0,false alarm (FP),3,0.3333333333333333,(no test),,False,True
+heart:cleveland,5.0,0.1,5,0,false alarm (FP),2,0.6666666666666666,(no test),,False,True
+heart:cleveland,5.0,0.1,7,0,false alarm (FP),3,0.3333333333333333,(no test),,False,True
+heart:cleveland,5.0,0.1,10,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,14,0,false alarm (FP),2,1.0,thallium scan,,True,True
+heart:cleveland,5.0,0.1,16,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,17,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,20,0,false alarm (FP),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,22,1,missed disease (FN),3,1.6666666666666667,resting ECG > thallium scan,,False,False
+heart:cleveland,5.0,0.1,28,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,33,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,35,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,5.0,0.1,39,0,false alarm (FP),3,0.6666666666666666,(no test),,True,True
+heart:cleveland,5.0,0.1,43,0,false alarm (FP),2,0.6666666666666666,(no test),,False,True
+heart:cleveland,5.0,0.1,51,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,59,0,false alarm (FP),2,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,67,0,false alarm (FP),2,2.0,(no test),,True,True
+heart:cleveland,5.0,0.1,69,1,missed disease (FN),3,1.0,(no test),,False,False
+heart:cleveland,5.0,0.1,80,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,81,0,false alarm (FP),2,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,90,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,92,0,false alarm (FP),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,99,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,5.0,0.1,100,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,102,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,105,0,false alarm (FP),2,2.0,resting ECG > thallium scan > blood test,,True,True
+heart:cleveland,5.0,0.1,112,0,false alarm (FP),2,1.6666666666666667,blood test,,False,False
+heart:cleveland,5.0,0.1,113,1,missed disease (FN),3,0.0,(no test),,False,False
+heart:cleveland,5.0,0.1,114,1,missed disease (FN),3,0.0,(no test),,False,True
+heart:cleveland,5.0,0.1,129,0,false alarm (FP),3,0.0,(no test),,False,True
+heart:cleveland,5.0,0.1,130,0,false alarm (FP),3,1.6666666666666667,thallium scan > blood test,,True,True
+heart:cleveland,5.0,0.1,131,0,false alarm (FP),2,0.6666666666666666,(no test),,True,True
+heart:cleveland,5.0,0.1,133,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,140,0,false alarm (FP),2,0.3333333333333333,(no test),,False,True
+heart:cleveland,5.0,0.1,144,0,false alarm (FP),3,2.0,thallium scan > blood test,,True,True
+heart:cleveland,5.0,0.1,145,1,missed disease (FN),3,1.0,(no test),,True,True
+heart:cleveland,5.0,0.1,150,0,false alarm (FP),2,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,159,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,163,0,false alarm (FP),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,165,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,171,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,173,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,176,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,179,0,false alarm (FP),2,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,182,0,false alarm (FP),2,0.6666666666666666,(no test),,True,True
+heart:cleveland,5.0,0.1,183,0,false alarm (FP),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,196,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,200,0,false alarm (FP),2,0.3333333333333333,(no test),,False,True
+heart:cleveland,5.0,0.1,201,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,202,0,false alarm (FP),2,2.3333333333333335,thallium scan,,True,True
+heart:cleveland,5.0,0.1,204,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,211,1,missed disease (FN),2,0.3333333333333333,(no test),,False,True
+heart:cleveland,5.0,0.1,215,0,false alarm (FP),3,0.3333333333333333,(no test),,True,True
+heart:cleveland,5.0,0.1,218,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,219,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,224,1,missed disease (FN),2,1.6666666666666667,thallium scan,,False,False
+heart:cleveland,5.0,0.1,226,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,232,1,missed disease (FN),3,2.0,thallium scan > exercise ECG,,False,False
+heart:cleveland,5.0,0.1,242,0,false alarm (FP),2,0.0,(no test),,False,True
+heart:cleveland,5.0,0.1,249,0,false alarm (FP),2,0.6666666666666666,(no test),,False,True
+heart:cleveland,5.0,0.1,250,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,252,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,254,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,256,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,257,0,false alarm (FP),3,1.3333333333333333,exercise ECG > thallium scan,,True,True
+heart:cleveland,5.0,0.1,258,0,false alarm (FP),3,0.6666666666666666,(no test),,True,True
+heart:cleveland,5.0,0.1,259,1,missed disease (FN),2,0.6666666666666666,fluoroscopy,,False,False
+heart:cleveland,5.0,0.1,261,1,missed disease (FN),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,271,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,273,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,275,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,278,1,missed disease (FN),2,1.3333333333333333,fluoroscopy,,False,False
+heart:cleveland,5.0,0.1,279,0,false alarm (FP),3,0.0,(no test),,True,True
+heart:cleveland,5.0,0.1,287,0,false alarm (FP),3,0.6666666666666666,(no test),,True,True
+heart:cleveland,5.0,0.1,288,0,false alarm (FP),2,2.0,resting ECG,,True,True
+heart:cleveland,5.0,0.1,301,1,missed disease (FN),3,0.3333333333333333,(no test),,True,True

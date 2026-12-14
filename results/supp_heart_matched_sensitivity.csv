@@ -1,0 +1,29 @@
+task,target,target_value,family,spec_floor,feasible,knob,cost,sensitivity,specificity,mean_tests,cost_lo,cost_hi,feasible_share
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,PPO,0.95,False,,,,,,,,0.0
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,B2 static panel,0.95,False,,,,,,,,0.0
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,B3 confidence stopping,0.95,False,,,,,,,,0.0
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,B4 decision tree,0.95,False,,,,,,,,0.0
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,B5 random order,0.95,False,,,,,,,,0.0
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,B1 full panel (LR),0.95,False,,,,,,,,0.0
+heart:cleveland,full-panel LR sensitivity,0.7961630695443644,B1 full panel (GBT),0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,PPO,0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,B2 static panel,0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,B3 confidence stopping,0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,B4 decision tree,0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,B5 random order,0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,B1 full panel (LR),0.95,False,,,,,,,,0.0
+heart:cleveland,0.95,0.95,B1 full panel (GBT),0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,PPO,0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,B2 static panel,0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,B3 confidence stopping,0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,B4 decision tree,0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,B5 random order,0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,B1 full panel (LR),0.95,False,,,,,,,,0.0
+heart:cleveland,0.93,0.93,B1 full panel (GBT),0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,PPO,0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,B2 static panel,0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,B3 confidence stopping,0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,B4 decision tree,0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,B5 random order,0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,B1 full panel (LR),0.95,False,,,,,,,,0.0
+heart:cleveland,0.90,0.9,B1 full panel (GBT),0.95,False,,,,,,,,0.0

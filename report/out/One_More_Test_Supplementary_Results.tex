@@ -1,0 +1,546 @@
+% ------------------------------------------------------------------
+%  One More Test? -- Supplementary (exploratory) results
+%  GENERATED FILE: edit report/templates/supplement.tex and run
+%      python report/build_documents.py --only supplement
+% ------------------------------------------------------------------
+\begin{filecontents*}[overwrite]{refs.bib}
+@inproceedings{janisch2019, author={Janisch, Jaromír and Pevný, Tomáš and Lisý, Viliam}, title={Classification with Costly Features Using Deep Reinforcement Learning}, booktitle={Proceedings of the AAAI Conference on Artificial Intelligence}, volume={33}, number={01}, pages={3959--3966}, year={2019}}
+@article{janisch2020, author={Janisch, Jaromír and Pevný, Tomáš and Lisý, Viliam}, title={Classification with Costly Features as a Sequential Decision-Making Problem}, journal={Machine Learning}, volume={109}, year={2020}, doi={10.1007/s10994-020-05874-8}}
+@inproceedings{yu2023, author={Yu, Zheng and Li, Yikuan and Kim, Joseph and Huang, Kaixuan and Luo, Yuan and Wang, Mengdi}, title={Deep Reinforcement Learning for Cost-Effective Medical Diagnosis}, booktitle={International Conference on Learning Representations (ICLR)}, year={2023}}
+@inproceedings{shim2018, author={Shim, Hajin and Hwang, Sung Ju and Yang, Eunho}, title={Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding}, booktitle={Advances in Neural Information Processing Systems 31}, year={2018}}
+@inproceedings{dulacarnold2011, author={Dulac-Arnold, Gabriel and Denoyer, Ludovic and Preux, Philippe and Gallinari, Patrick}, title={Datum-Wise Classification: A Sequential Approach to Sparsity}, booktitle={Machine Learning and Knowledge Discovery in Databases (ECML PKDD)}, year={2011}}
+@inproceedings{kachuee2019, author={Kachuee, Mohammad and Goldstein, Orpaz and Kärkkäinen, Kimmo and Darabi, Sajad and Sarrafzadeh, Majid}, title={Opportunistic Learning: Budgeted Cost-Sensitive Learning from Data Streams}, booktitle={International Conference on Learning Representations (ICLR)}, year={2019}}
+@article{turney1995, author={Turney, Peter D.}, title={Cost-Sensitive Classification: Empirical Evaluation of a Hybrid Genetic Decision Tree Induction Algorithm}, journal={Journal of Artificial Intelligence Research}, volume={2}, pages={369--409}, year={1995}, doi={10.1613/jair.120}}
+@article{detrano1989, author={Detrano, Robert and Jánosi, András and Steinbrunn, Walter and Pfisterer, Matthias and others}, title={International Application of a New Probability Algorithm for the Diagnosis of Coronary Artery Disease}, journal={American Journal of Cardiology}, volume={64}, number={5}, pages={304--310}, year={1989}}
+@inproceedings{street1993, author={Street, W. Nick and Wolberg, William H. and Mangasarian, Olvi L.}, title={Nuclear Feature Extraction for Breast Tumor Diagnosis}, booktitle={Proceedings of SPIE 1905, Biomedical Image Processing and Biomedical Visualization}, year={1993}}
+@misc{wdbc, author={Wolberg, William and Mangasarian, Olvi and Street, Nick and Street, W.}, title={Breast Cancer Wisconsin (Diagnostic) [Dataset]}, howpublished={UCI Machine Learning Repository}, year={1993}, doi={10.24432/C5DW2B}}
+@misc{heart, author={Janosi, Andras and Steinbrunn, William and Pfisterer, Matthias and Detrano, Robert}, title={Heart Disease [Dataset]}, howpublished={UCI Machine Learning Repository}, year={1989}, doi={10.24432/C52P4X}}
+@article{gottesman2019, author={Gottesman, Omer and Johansson, Fredrik and Komorowski, Matthieu and Faisal, Aldo and Sontag, David and Doshi-Velez, Finale and Celi, Leo Anthony}, title={Guidelines for Reinforcement Learning in Healthcare}, journal={Nature Medicine}, volume={25}, number={1}, pages={16--18}, year={2019}}
+@article{komorowski2018, author={Komorowski, Matthieu and Celi, Leo A. and Badawi, Omar and Gordon, Anthony C. and Faisal, A. Aldo}, title={The Artificial Intelligence Clinician Learns Optimal Treatment Strategies for Sepsis in Intensive Care}, journal={Nature Medicine}, volume={24}, number={11}, pages={1716--1720}, year={2018}}
+@misc{schulman2017, author={Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Klimov, Oleg}, title={Proximal Policy Optimization Algorithms}, howpublished={arXiv:1707.06347}, year={2017}}
+@inproceedings{huang2022, author={Huang, Shengyi and Ontañón, Santiago}, title={A Closer Look at Invalid Action Masking in Policy Gradient Algorithms}, booktitle={Proceedings of the 35th International FLAIRS Conference}, year={2022}}
+@article{raffin2021, author={Raffin, Antonin and Hill, Ashley and Gleave, Adam and Kanervisto, Anssi and Ernestus, Maximilian and Dormann, Noah}, title={Stable-Baselines3: Reliable Reinforcement Learning Implementations}, journal={Journal of Machine Learning Research}, volume={22}, number={268}, pages={1--8}, year={2021}}
+@misc{towers2024, author={Towers, Mark and others}, title={Gymnasium: A Standard Interface for Reinforcement Learning Environments}, howpublished={arXiv:2407.17032}, year={2024}}
+@book{sutton2018, author={Sutton, Richard S. and Barto, Andrew G.}, title={Reinforcement Learning: An Introduction}, edition={2nd}, publisher={MIT Press}, year={2018}}
+@article{watkins1992, author={Watkins, Christopher J. C. H. and Dayan, Peter}, title={Q-Learning}, journal={Machine Learning}, volume={8}, number={3--4}, pages={279--292}, year={1992}}
+@inproceedings{vanhasselt2016, author={van Hasselt, Hado and Guez, Arthur and Silver, David}, title={Deep Reinforcement Learning with Double Q-Learning}, booktitle={Proceedings of the AAAI Conference on Artificial Intelligence}, volume={30}, year={2016}}
+@article{bengio2004, author={Bengio, Yoshua and Grandvalet, Yves}, title={No Unbiased Estimator of the Variance of K-Fold Cross-Validation}, journal={Journal of Machine Learning Research}, volume={5}, pages={1089--1105}, year={2004}}
+@article{cawley2010, author={Cawley, Gavin C. and Talbot, Nicola L. C.}, title={On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation}, journal={Journal of Machine Learning Research}, volume={11}, pages={2079--2107}, year={2010}}
+@article{varma2006, author={Varma, Sudhir and Simon, Richard}, title={Bias in Error Estimation When Using Cross-Validation for Model Selection}, journal={BMC Bioinformatics}, volume={7}, pages={91}, year={2006}}
+@book{efron1993, author={Efron, Bradley and Tibshirani, Robert J.}, title={An Introduction to the Bootstrap}, publisher={Chapman and Hall}, year={1993}}
+\end{filecontents*}
+\documentclass[11pt,letterpaper]{article}
+
+% ---------- Fonts: Times ----------
+\usepackage[T1]{fontenc}
+\IfFileExists{newtxtext.sty}{\usepackage{newtxtext,newtxmath}}{\usepackage{mathptmx}}
+\IfFileExists{newtxtt.sty}{\usepackage[scaled=.92]{newtxtt}}{\usepackage{courier}}
+\usepackage{microtype}
+
+% ---------- Layout ----------
+\usepackage[margin=0.95in,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{accent}{RGB}{25,55,95}
+\definecolor{boxfill}{RGB}{241,245,250}
+\definecolor{rulegray}{RGB}{190,198,210}
+\definecolor{muted}{RGB}{90,98,110}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{accent}}{\thesection}{0.6em}{}[\vspace{-0.5em}\textcolor{rulegray}{\rule{\linewidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{1.4em}{0.6em}
+\titleformat{\subsection}{\large\bfseries\color{accent}}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.35em}
+\titleformat{\subsubsection}[runin]{\normalsize\bfseries}{}{0pt}{}[.]
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\color{muted}\textit{One More Test?} \;|\; Supplementary Results}
+\fancyhead[R]{\small\color{muted}Parisa Rostami}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,longtable}
+\renewcommand{\arraystretch}{1.15}
+\usepackage{enumitem}
+\setlist{topsep=0.3em,itemsep=0.15em,leftmargin=1.4em}
+\usepackage{graphicx}
+\graphicspath{{../../figures/}{../figures/}{figures/}{./}}
+\usepackage[font=small,labelfont={bf,color=accent}]{caption}
+\usepackage{float}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[round,sort]{natbib}
+\bibliographystyle{plainnat}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+% let figures and tables share pages instead of leaving large gaps
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\newtcolorbox{summarybox}{enhanced,colback=boxfill,colframe=accent,boxrule=0pt,leftrule=3pt,arc=2pt,left=10pt,right=10pt,top=7pt,bottom=7pt}
+\newtcolorbox{notebox}[1]{enhanced,colback=white,colframe=rulegray,boxrule=0.6pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,title={#1},coltitle=accent,colbacktitle=boxfill,fonttitle=\bfseries\small,attach title to upper,after title={.\quad}}
+
+\title{One More Test? Reinforcement Learning for Cost-Aware Sequential Diagnosis}
+\author{Parisa Rostami}
+
+
+\begin{document}
+
+% ================= Title block =================
+\begin{center}
+  {\LARGE\bfseries\color{accent} One More Test? \textemdash\ Supplementary Results}\\[4pt]
+  {\large Exploratory analyses outside the core questions}\\[8pt]
+  {\small\bfseries Parisa Rostami \;\textperiodcentered\; Wichita State University}\\[1pt]
+  {\small\color{muted} Course: Reinforcement Learning \;\textperiodcentered\; Instructor: Sourabh Bose \;\textperiodcentered\; November 23, 2026}
+\end{center}
+\vspace{2pt}
+
+\begin{summarybox}
+\textbf{\color{accent}Read this first.} Everything in this supplement is \emph{exploratory}. These analyses were planned in
+the proposal but moved out of the core after the feedback, so that the project answers two questions well. They are
+reported for completeness and are not used for any conclusion in the final report. Where an analysis was affected by the
+protocol revision, this is stated in its section.
+\end{summarybox}
+
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+
+% ==================================================================
+\section{Overview}
+% ==================================================================
+Table~\ref{tab:overview} lists the exploratory analyses. Where they report statistics over runs rather than patients,
+the numbers are descriptive only, because the 15 runs share patients.
+\begin{table}[htbp]
+\centering\small
+\caption{Exploratory analyses and how they were evaluated.}\label{tab:overview}
+\begin{tabular}{p{3.6cm}p{6.0cm}p{5.0cm}}
+\toprule
+\textbf{Analysis} & \textbf{Question} & \textbf{Protocol} \\
+\midrule
+Heart disease (Section~\ref{sec:heart}) & Q1 with real test prices & As the core: knobs on validation, patient-level statistics \\
+Cross-hospital transfer (\ref{sec:site}) & Does a Cleveland policy work at three other hospitals? & Baseline knobs chosen by Cleveland cross-validation; run means \\
+Prevalence shift (\ref{sec:prev}) & 10\% instead of 37\% cancer & Re-weighted held-out patients; run means \\
+Withdrawn test (\ref{sec:missing}) & One test unavailable at deployment & Explicit fallback; knobs on validation; run means \\
+Cost schemes (\ref{sec:schemes}) & Do the simulated prices matter? & Seed 0 only; B3 on validation \\
+Ablations (\ref{sec:abl}) & Masking and test flags & Patient level, paired \\
+PPO calibration (\ref{sec:calib}) & Hyperparameter check & Separate partition (seed 99) \\
+Web demo (\ref{sec:demo}) & Showcase & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Heart disease with real test prices}\label{sec:heart}
+% ==================================================================
+The UCI Heart Disease data \citep{heart,detrano1989} contain 920 patients from four hospitals with 13
+clinical attributes; the label is angiographic disease. Peter Turney's cost files give the Ontario fee-schedule price of
+each measurement and mark groups of measurements that come from the same procedure \citep{turney1995}. I define one test
+per procedure (Table~\ref{tab:costs}); the four intake items are visible from the start for every method. A procedure
+whose values are all missing for a patient is an unavailable action rather than imputed. Here I use Cleveland only
+(5 folds $\times$ 3 seeds, about 194 training patients per fold), with the same protocol as the core.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Heart-disease procedures and their costs, derived from Turney's \texttt{heart-disease.expense} and \texttt{heart-disease.group} files: the first measurement of a group at full price, the others at the discount price.}
+\label{tab:costs}
+\begin{tabular}{llrr}
+\toprule
+\textbf{Procedure (test)} & \textbf{Measurements revealed} & \textbf{Cost (CAD)} & \textbf{Normalised} \\
+\midrule
+blood test & \texttt{chol}, \texttt{fbs} & \$10.37 & 0.032 \\
+resting ECG & \texttt{restecg} & \$15.50 & 0.048 \\
+exercise ECG & \texttt{exang}, \texttt{oldpeak}, \texttt{slope} & \$89.30 & 0.279 \\
+thallium scan & \texttt{thalach}, \texttt{thal} & \$103.90 & 0.325 \\
+fluoroscopy & \texttt{ca} & \$100.90 & 0.315 \\
+\textit{full panel} &  & \$319.97 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{UCI Heart Disease by hospital: size, prevalence, and the percentage of patients for whom each procedure was recorded (an unrecorded procedure is an unavailable action).}
+\label{tab:sites}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+\textbf{Hospital} & \textbf{Patients} & \textbf{Disease} & \textbf{Healthy} & \textbf{Blood} & \textbf{Rest.~ECG} & \textbf{Ex.~ECG} & \textbf{Thallium} & \textbf{Fluoro.} \\
+\midrule
+Cleveland & 303 & 45.9\% & 164 & 100 & 100 & 100 & 100 & 99 \\
+Hungary & 294 & 36.1\% & 188 & 100 & 100 & 100 & 100 & 1 \\
+Switzerland & 123 & 93.5\% & 8 & 39 & 99 & 99 & 100 & 4 \\
+VA Long Beach & 200 & 74.5\% & 51 & 98 & 100 & 74 & 74 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With real prices the agent is frugal: at $\lambda=0.1$, $\rho=1$ it orders few procedures and diagnoses most patients from
+the free intake items (Table~\ref{tab:heart_ops_1}). As on breast cancer, PPO is cheaper than the validation-tuned B3 but
+not better in expected cost at any $\lambda$ (Table~\ref{tab:heart_paired}). With so few training patients this is also
+where PPO is least stable.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig2_frontier_heart.png}
+  \caption{Heart disease (Cleveland, real Turney costs in Canadian dollars): held-out sensitivity and specificity against
+  mean test cost at $\rho=1$ (left) and $\rho=5$ (right). Means over runs; descriptive knob sweeps.}
+  \label{fig:heart}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Heart disease (Cleveland, real Turney costs), $\rho=1$: operating points of PPO and the validation-tuned baselines.}
+\label{tab:heart_ops_1}
+\begin{tabular}{rlrrllr}
+\toprule
+\textbf{$\lambda$} & \textbf{Method} & \textbf{Tests} & \textbf{Test cost} & \textbf{Sensitivity (95\% CI)} & \textbf{Specificity (95\% CI)} & \textbf{Expected cost (95\% CI)} \\
+\midrule
+0.03 & PPO & 0.63 & \$55 & 0.777 (0.712--0.837) & 0.811 (0.760--0.858) & 0.210 (0.171--0.250) \\
+ & B3 (val.\ $\tau$) & 1.65 & \$118 & 0.784 (0.719--0.844) & 0.852 (0.803--0.894) & 0.190 (0.153--0.228) \\
+0.1 & PPO & 0.30 & \$24 & 0.772 (0.705--0.837) & 0.817 (0.762--0.864) & 0.211 (0.170--0.252) \\
+ & B3 (val.\ $\tau$) & 0.69 & \$51 & 0.758 (0.695--0.823) & 0.825 (0.770--0.874) & 0.222 (0.181--0.264) \\
+0.3 & PPO & 0.10 & \$6 & 0.748 (0.681--0.815) & 0.793 (0.734--0.843) & 0.233 (0.192--0.276) \\
+ & B3 (val.\ $\tau$) & 0.13 & \$10 & 0.739 (0.669--0.806) & 0.807 (0.746--0.860) & 0.234 (0.191--0.280) \\
+-- & Full panel (LR) & 5.0 & \$319 & 0.796 (0.731--0.859) & 0.868 (0.819--0.917) & see note \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize Held-out patients; each patient's outcome is averaged over the 3 seeds and the intervals come from a stratified patient bootstrap. Expected cost = misdiagnosis loss + $\lambda\times$test cost (lower is better). B3's threshold is chosen on the validation split of each training fold. The full panel's expected cost depends on $\lambda$ (it always pays 1); it is listed in the paired table.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Heart disease (Cleveland, real Turney costs), $\rho=5$: operating points of PPO and the validation-tuned baselines.}
+\label{tab:heart_ops_5}
+\begin{tabular}{rlrrllr}
+\toprule
+\textbf{$\lambda$} & \textbf{Method} & \textbf{Tests} & \textbf{Test cost} & \textbf{Sensitivity (95\% CI)} & \textbf{Specificity (95\% CI)} & \textbf{Expected cost (95\% CI)} \\
+\midrule
+0.03 & PPO & 0.57 & \$44 & 0.897 (0.851--0.940) & 0.602 (0.541--0.661) & 0.456 (0.348--0.570) \\
+ & B3 (val.\ $\tau$) & 1.06 & \$77 & 0.923 (0.880--0.962) & 0.541 (0.474--0.600) & 0.432 (0.339--0.537) \\
+0.1 & PPO & 0.42 & \$34 & 0.892 (0.847--0.935) & 0.596 (0.533--0.654) & 0.477 (0.373--0.589) \\
+ & B3 (val.\ $\tau$) & 0.89 & \$64 & 0.933 (0.892--0.969) & 0.530 (0.463--0.587) & 0.428 (0.341--0.531) \\
+0.3 & PPO & 0.20 & \$15 & 0.902 (0.854--0.942) & 0.591 (0.524--0.654) & 0.461 (0.363--0.572) \\
+ & B3 (val.\ $\tau$) & 0.50 & \$37 & 0.935 (0.892--0.971) & 0.506 (0.437--0.569) & 0.450 (0.362--0.557) \\
+-- & Full panel (LR) & 5.0 & \$319 & 0.928 (0.887--0.964) & 0.593 (0.526--0.657) & see note \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize Held-out patients; each patient's outcome is averaged over the 3 seeds and the intervals come from a stratified patient bootstrap. Expected cost = misdiagnosis loss + $\lambda\times$test cost (lower is better). B3's threshold is chosen on the validation split of each training fold. The full panel's expected cost depends on $\lambda$ (it always pays 1); it is listed in the paired table.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Heart disease (Cleveland, real Turney costs): PPO minus B3 with $\tau$ chosen on validation, paired on the same held-out patients (negative cost differences favour PPO).}
+\label{tab:heart_paired}
+\begin{tabular}{rrllllr}
+\toprule
+\textbf{$\rho$} & \textbf{$\lambda$} & \textbf{$\Delta$ test cost} & \textbf{$\Delta$ sensitivity (pts)} & \textbf{$\Delta$ specificity (pts)} & \textbf{$\Delta$ expected cost} & \textbf{$p$} \\
+\midrule
+1 & 0.01 & $-$0.149 ($-$0.181, $-$0.115) & $-$1.7 ($-$5.5, +1.9); $p{=}0.47$ & $-$1.8 ($-$5.1, +1.6); $p{=}0.36$ & +0.016 ($-$0.008, +0.040) & 0.209 \\
+ & 0.03 & $-$0.197 ($-$0.226, $-$0.167) & $-$0.7 ($-$4.3, +2.4); $p{=}0.77$ & $-$4.1 ($-$7.3, $-$1.0); $p{=}0.02$ & +0.019 ($-$0.002, +0.043) & 0.095 \\
+ & 0.1 & $-$0.083 ($-$0.105, $-$0.063) & +1.4 ($-$1.9, +4.6); $p{=}0.49$ & $-$0.8 ($-$3.7, +2.0); $p{=}0.69$ & $-$0.011 ($-$0.030, +0.011) & 0.355 \\
+ & 0.3 & $-$0.013 ($-$0.022, $-$0.004) & +1.0 ($-$1.7, +3.8); $p{=}0.62$ & $-$1.4 ($-$3.5, +0.6); $p{=}0.27$ & $-$0.000 ($-$0.017, +0.016) & 0.957 \\
+ & 1 & +0.001 (+0.000, +0.001) & +1.4 ($-$0.2, +3.4); $p{=}0.22$ & $-$3.0 ($-$5.5, $-$0.6); $p{=}0.02$ & +0.011 ($-$0.004, +0.026) & 0.168 \\
+5 & 0.01 & $-$0.116 ($-$0.139, $-$0.092) & $-$2.2 ($-$5.3, +0.7); $p{=}0.23$ & +7.7 (+4.3, +11.2); $p{<}0.001$ & +0.007 ($-$0.063, +0.084) & 0.862 \\
+ & 0.03 & $-$0.104 ($-$0.127, $-$0.080) & $-$2.6 ($-$6.0, +0.2); $p{=}0.16$ & +6.1 (+2.6, +9.8); $p{=}0.001$ & +0.024 ($-$0.045, +0.107) & 0.551 \\
+ & 0.1 & $-$0.095 ($-$0.118, $-$0.076) & $-$4.1 ($-$7.7, $-$0.7); $p{=}0.04$ & +6.5 (+3.0, +10.2); $p{<}0.001$ & +0.049 ($-$0.030, +0.136) & 0.277 \\
+ & 0.3 & $-$0.067 ($-$0.084, $-$0.050) & $-$3.4 ($-$6.5, $-$0.5); $p{=}0.04$ & +8.5 (+4.5, +13.0); $p{<}0.001$ & +0.011 ($-$0.054, +0.088) & 0.784 \\
+ & 1 & $-$0.024 ($-$0.034, $-$0.014) & $-$5.5 ($-$9.4, $-$2.2); $p{=}0.003$ & +7.1 (+3.2, +10.8); $p{<}0.001$ & +0.064 ($-$0.009, +0.152) & 0.152 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize One value per patient (mean over 3 seeds); 95\% stratified patient-bootstrap intervals; $p$ from a paired sign-flip permutation test (10{,}000 permutations). Sensitivity and specificity differences in percentage points.}
+\end{table}
+
+% ==================================================================
+\section{Robustness to deployment shifts}
+% ==================================================================
+
+\subsection{A new hospital}\label{sec:site}
+Trained on Cleveland only and evaluated without retraining, the agent ($\lambda=0.1$) spends \$21,
+\$18 and \$16 per patient at Hungary, Switzerland and VA, against
+\$220, \$216 and \$169 for the full panel, with balanced
+accuracy 0.80 / 0.73 / 0.62 versus 0.79 /
+0.60 / 0.64 (Table~\ref{tab:e4a}, Figure~\ref{fig:crosssite}). Much of this robustness
+comes from how little it tests: a policy that relies on free intake items cannot be hurt by a procedure that is missing.
+Unavailable procedures are masked actions. In Cleveland almost every procedure is recorded (fluoroscopy is missing for
+about 1\% of patients), so the agent has barely seen missing procedures in training and relies on the same
+masked-action fallback as in Section~\ref{sec:missing}. The static tree selected at $\lambda=1$, by contrast, splits on the thallium result, which is missing for
+most patients at the other hospitals, and collapses to specificity 0.00--0.04
+(Table~\ref{tab:e4a_lam1}). Switzerland has only 8 healthy patients, so its specificity moves in steps of 12.5 points.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{E4a: trained on Cleveland, evaluated without retraining at three other hospitals ($\lambda = 0.1$, $\rho = 1$, 3 seeds). Baseline knobs chosen on Cleveland cross-validation (E1). Switzerland has only 8 healthy patients, so its specificity is coarse.}
+\label{tab:e4a}
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Hospital} & \textbf{Method} & \textbf{Sens.} & \textbf{Spec.} & \textbf{Bal. acc.} & \textbf{Cost} & \textbf{Tests} \\
+\midrule
+Hungary & PPO & 0.796 & 0.805 & 0.800 & \$21 & 0.26 \\
+Hungary & B1 full panel (LR) & 0.840 & 0.745 & 0.792 & \$220 & 4.00 \\
+Hungary & B3 confidence stopping ($\tau$=0.15) & 0.811 & 0.771 & 0.791 & \$105 & 1.69 \\
+Hungary & B4 decision tree (depth=3) & 0.783 & 0.803 & 0.793 & \$140 & 1.41 \\
+Switzerland & PPO & 0.843 & 0.625 & 0.734 & \$18 & 0.24 \\
+Switzerland & B1 full panel (LR) & 0.817 & 0.375 & 0.596 & \$216 & 3.41 \\
+Switzerland & B3 confidence stopping ($\tau$=0.15) & 0.803 & 0.375 & 0.589 & \$121 & 1.68 \\
+Switzerland & B4 decision tree (depth=3) & 0.809 & 0.625 & 0.717 & \$169 & 1.72 \\
+VA Long Beach & PPO & 0.787 & 0.451 & 0.619 & \$16 & 0.33 \\
+VA Long Beach & B1 full panel (LR) & 0.839 & 0.431 & 0.635 & \$169 & 3.46 \\
+VA Long Beach & B3 confidence stopping ($\tau$=0.15) & 0.832 & 0.451 & 0.642 & \$76 & 1.50 \\
+VA Long Beach & B4 decision tree (depth=3) & 0.711 & 0.549 & 0.630 & \$123 & 1.26 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{E4a: trained on Cleveland, evaluated without retraining at three other hospitals ($\lambda = 1$, $\rho = 1$, 3 seeds). Baseline knobs chosen on Cleveland cross-validation (E1). Switzerland has only 8 healthy patients, so its specificity is coarse.}
+\label{tab:e4a_lam1}
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Hospital} & \textbf{Method} & \textbf{Sens.} & \textbf{Spec.} & \textbf{Bal. acc.} & \textbf{Cost} & \textbf{Tests} \\
+\midrule
+Hungary & PPO & 0.733 & 0.833 & 0.783 & \$0 & 0.00 \\
+Hungary & B1 full panel (LR) & 0.840 & 0.745 & 0.792 & \$220 & 4.00 \\
+Hungary & B3 confidence stopping ($\tau$=0.5) & 0.736 & 0.835 & 0.785 & \$0 & 0.00 \\
+Hungary & B4 decision tree (depth=1) & 1.000 & 0.037 & 0.519 & \$104 & 1.00 \\
+Switzerland & PPO & 0.814 & 0.625 & 0.720 & \$0 & 0.01 \\
+Switzerland & B1 full panel (LR) & 0.817 & 0.375 & 0.596 & \$216 & 3.41 \\
+Switzerland & B3 confidence stopping ($\tau$=0.5) & 0.826 & 0.625 & 0.726 & \$0 & 0.00 \\
+Switzerland & B4 decision tree (depth=1) & 0.835 & 0.000 & 0.417 & \$104 & 1.00 \\
+VA Long Beach & PPO & 0.752 & 0.536 & 0.644 & \$0 & 0.00 \\
+VA Long Beach & B1 full panel (LR) & 0.839 & 0.431 & 0.635 & \$169 & 3.46 \\
+VA Long Beach & B3 confidence stopping ($\tau$=0.5) & 0.752 & 0.529 & 0.641 & \$0 & 0.00 \\
+VA Long Beach & B4 decision tree (depth=1) & 0.987 & 0.039 & 0.513 & \$77 & 0.74 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{E4a: percentage of patients for whom PPO ($\lambda=0.1$) ordered each procedure / percentage for whom it was available.}
+\label{tab:usage}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Hospital} & \textbf{Blood} & \textbf{Rest.~ECG} & \textbf{Ex.~ECG} & \textbf{Thallium} & \textbf{Fluoro.} \\
+\midrule
+Hungary & 3 / 100 & 2 / 100 & 10 / 100 & 11 / 100 & 0 / 1 \\
+Switzerland & 1 / 39 & 4 / 99 & 8 / 99 & 10 / 100 & 0 / 4 \\
+VA Long Beach & 12 / 98 & 7 / 100 & 11 / 74 & 4 / 74 & 0 / 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig7_cross_site.png}
+  \caption{Cross-hospital transfer: sensitivity and specificity at the three unseen hospitals, and what PPO orders at each
+  hospital (bars) against what is available there (ticks).}
+  \label{fig:crosssite}
+\end{figure}
+
+\subsection{A lower prevalence}\label{sec:prev}
+When only 10\% of the deployment population has cancer (breast cancer, $\rho=5$, held-out patients re-weighted),
+retraining the agent at that prevalence makes it order fewer tests (1.46 versus
+2.00) and raises the positive predictive value from 0.74 to 0.87, but the
+expected cost barely moves (0.087 versus 0.090; Table~\ref{tab:e4b}).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{E4b: deployment population with 10\% cancer instead of 37\% (breast cancer, $\lambda=0.1$, $\rho=5$, 15 runs, held-out patients re-weighted). Expected cost per patient; lower is better.}
+\label{tab:e4b}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Method} & \textbf{Cost} & \textbf{Sens.} & \textbf{Spec.} & \textbf{PPV} & \textbf{Tests} \\
+\midrule
+PPO trained at natural prevalence (37\%) & 0.090 & 0.936 & 0.958 & 0.744 & 2.00 \\
+PPO retrained at 10\% & 0.087 & 0.885 & 0.983 & 0.870 & 1.46 \\
+B1 LR, natural-prevalence threshold & 0.167 & 0.980 & 0.937 & 0.640 & 10.00 \\
+B1 LR, prior-corrected threshold & 0.130 & 0.956 & 0.992 & 0.932 & 10.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{A test is withdrawn at deployment}\label{sec:missing}
+\paragraph{Fallback.} When a test that was available during training is withdrawn, its action is masked and the policy
+takes the best remaining legal action (the action with the highest probability among those still allowed). If the
+withdrawn test was the policy's preferred next step, this means ordering its second choice or stopping. The agent was
+\emph{never trained} with that test missing, so this experiment measures how well the fallback extrapolates, not training
+coverage; training with random test dropout would be the proper fix. B3 skips the withdrawn test in its fixed order; the
+tree (B4) has to impute it with the training mean. B3's threshold and B4's depth are chosen on validation as in the core.
+
+Removing one breast-cancer test at a time (Table~\ref{tab:e4c}, Figure~\ref{fig:missing}), PPO's expected cost rises by
+0.003 on average and by at most 0.021 (when concave points is missing, the test
+it relies on most). The tree loses 0.008 on average and up to 0.030. B3 is essentially
+unaffected because its fixed order simply moves on to the next test, so an adaptive heuristic re-routes at least as well
+as the learned policy.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{E4c: extra expected cost per patient when one test is unavailable for every held-out patient (breast cancer, $\lambda=0.1$, $\rho=1$, 15 runs). B3: tau from validation; B4: depth from validation.}
+\label{tab:e4c}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Test removed} & \textbf{B3} & \textbf{B4 (imputes)} & \textbf{PPO (re-routes)} \\
+\midrule
+radius & -0.0008 & +0.0137 & +0.0023 \\
+texture & -0.0014 & +0.0098 & +0.0120 \\
+perimeter & -0.0075 & +0.0097 & -0.0025 \\
+area & -0.0010 & +0.0298 & +0.0013 \\
+smoothness & -0.0014 & -0.0004 & -0.0002 \\
+compactness & -0.0007 & +0.0000 & -0.0020 \\
+concavity & -0.0009 & -0.0011 & +0.0003 \\
+concave points & -0.0033 & +0.0179 & +0.0209 \\
+symmetry & -0.0007 & +0.0000 & -0.0019 \\
+fractal dimension & -0.0006 & -0.0000 & +0.0022 \\
+\textit{mean} & -0.0018 & +0.0079 & +0.0033 \\
+\textit{worst} & -0.0006 & +0.0298 & +0.0209 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig8_prevalence_and_missing_test.png}
+  \caption{Left: deployment at 10\% prevalence, with expected cost per patient in the legend. Right: extra expected cost
+  when each test becomes unavailable.}
+  \label{fig:missing}
+\end{figure}
+
+% ==================================================================
+\section{Cost-scheme check}\label{sec:schemes}
+% ==================================================================
+The breast-cancer prices are simulated (Table~\ref{tab:wdbccosts}). Changing them changes which tests the agent buys
+(with the ``random'' scheme, concave points is almost free and the agent's test cost drops sharply), but not the
+comparison with confidence stopping (Table~\ref{tab:schemes}, Figure~\ref{fig:schemes}).
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Simulated test costs for breast cancer (normalised to sum to 1). \emph{Effort}: size features 1, texture-type features 2, shape descriptors 3; \emph{random}: one fixed Dirichlet draw.}
+\label{tab:wdbccosts}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\textbf{Scheme} & \textbf{radius} & \textbf{texture} & \textbf{perim.} & \textbf{area} & \textbf{smooth.} & \textbf{compact.} & \textbf{concav.} & \textbf{conc.~pts} & \textbf{symm.} & \textbf{fractal} \\
+\midrule
+uniform & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 \\
+effort & 0.048 & 0.095 & 0.048 & 0.048 & 0.095 & 0.143 & 0.143 & 0.143 & 0.095 & 0.143 \\
+random & 0.020 & 0.170 & 0.058 & 0.092 & 0.132 & 0.144 & 0.173 & 0.003 & 0.123 & 0.085 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Cost-scheme check (breast cancer, $\rho=1$, seed 0, 5 folds). Expected cost per patient; lower is better. ``PPO better'': folds in which PPO's expected cost is lower.}
+\label{tab:schemes}
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Cost scheme} & \textbf{$\lambda$} & \textbf{Tests} & \textbf{Test cost} & \textbf{Bal.\ acc.} & \textbf{PPO exp.\ cost} & \textbf{B3 (val.\ $\tau$) exp.\ cost} & \textbf{PPO better} \\
+\midrule
+uniform & 0.1 & 1.70 & 0.170 & 0.948 & 0.061 & 0.049 & 2/5 \\
+uniform & 0.3 & 1.24 & 0.124 & 0.934 & 0.094 & 0.080 & 1/5 \\
+effort & 0.1 & 1.67 & 0.128 & 0.952 & 0.057 & 0.041 & 0/5 \\
+effort & 0.3 & 1.29 & 0.079 & 0.946 & 0.071 & 0.059 & 1/5 \\
+random & 0.1 & 1.54 & 0.052 & 0.936 & 0.060 & 0.034 & 0/5 \\
+random & 0.3 & 1.33 & 0.027 & 0.934 & 0.063 & 0.048 & 2/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig3_cost_schemes.png}
+  \caption{Cost-scheme check (breast cancer, $\rho=1$, seed 0): balanced accuracy against test cost under the three
+  simulated cost schemes (descriptive knob sweeps).}
+  \label{fig:schemes}
+\end{figure}
+
+% ==================================================================
+\section{Ablations}\label{sec:abl}
+% ==================================================================
+Without action masking the agent can pick illegal actions and pays a small penalty for them. It learns to avoid them but
+ends up worse: expected cost 0.070 against 0.058 (difference +0.012 (+0.002, +0.022),
+$p=0.029$), mostly through lower sensitivity (0.895 against 0.931) and
+fewer tests (1.20 against 1.60). Removing the test flags from the observation
+changes nothing measurable ($p=0.885$): with continuous standardised values an exact zero almost never
+occurs, so the network can infer which tests were ordered.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Ablations (breast cancer, $\lambda=0.1$, $\rho=1$), per patient over 3 seeds, paired with the full agent; patient-bootstrap intervals and sign-flip $p$-values.}
+\label{tab:e5}
+\begin{tabular}{llllrlr}
+\toprule
+\textbf{Variant} & \textbf{Expected cost (95\% CI)} & \textbf{Sensitivity (95\% CI)} & \textbf{Spec.} & \textbf{Tests} & \textbf{$\Delta$ vs full} & \textbf{$p$} \\
+\midrule
+PPO (full) & 0.058 (0.044--0.072) & 0.931 (0.899--0.958) & 0.974 & 1.60 & -- &  \\
+PPO without action masking & 0.070 (0.055--0.087) & 0.895 (0.860--0.928) & 0.970 & 1.20 & +0.012 (+0.002, +0.022) & 0.029 \\
+PPO without test flags & 0.059 (0.045--0.073) & 0.932 (0.904--0.959) & 0.972 & 1.60 & +0.001 ($-$0.007, +0.007) & 0.885 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\linewidth]{fig9_ablations.png}
+  \caption{Ablations: expected cost of the full agent and the two variants (run-level view).}
+  \label{fig:ablations}
+\end{figure}
+
+% ==================================================================
+\section{PPO calibration}\label{sec:calib}
+% ==================================================================
+Before the main experiments I tried three simple regularisers (observation noise and a smaller network) on a separate
+cross-validation partition of the same patients (seed 99, folds 0--2). None helped, so the library defaults with a
+2$\times$64 network were kept (Table~\ref{tab:calib}). Because this partition re-uses the same patients, it is not an
+independent test; it is reported so that the selection step is visible. On this partition B3 is shown with its best
+threshold chosen in hindsight, as it was at the time.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{PPO calibration on a separate partition (seed 99, folds 0--2, breast cancer, $\lambda=0.1$, $\rho=1$). The default (no noise, 64$\times$64) was kept. B3 is shown with its best threshold chosen in hindsight.}
+\label{tab:calib}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Configuration} & \textbf{Cost} & \textbf{Sens.} & \textbf{Spec.} & \textbf{Test cost} \\
+\midrule
+no noise, 64x64 & 0.048 & 0.938 & 0.986 & 0.154 \\
+noise 0.1, 64x64 & 0.051 & 0.945 & 0.977 & 0.164 \\
+noise 0.3, 64x64 & 0.061 & 0.930 & 0.977 & 0.201 \\
+noise 0.3, 32x32 & 0.064 & 0.914 & 0.977 & 0.174 \\
+B3 (best tau, reference) & 0.057 & 0.938 & 0.986 & 0.250 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Interactive demo}\label{sec:demo}
+% ==================================================================
+The package includes a browser page (\texttt{docs/index.html}), a single self-contained file that opens offline and
+can be served by GitHub Pages. It has three views. In \emph{Beat the agent} a visitor orders tests and diagnoses the
+114 held-out patients of one fold (seed 0, fold 0) against the trained agent ($\lambda=0.1$, $\rho=1$) and keeps
+score. In \emph{Watch the agent think} the agent steps through a patient; at every step the page shows the agent's
+probability for each test and for stopping (it always takes the most probable move), a helper model's estimate of the
+evidence, and a trace of the episode. \emph{Study results} shows interactive versions of the core figures with the
+patient-level intervals. The agent runs in JavaScript from the exported network weights and takes the same actions as
+the Python agent on all 114 patients (unit test). The page shows one fold of the core agent; it is a teaching and
+showcase tool, not evidence for any conclusion.
+
+\bibliography{refs}
+\end{document}

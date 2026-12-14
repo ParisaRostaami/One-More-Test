@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Data you download yourself (keep the folder, not the zip)
+data/raw/heart/*.zip
+
+# Large / regenerable model files
+results/models/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Quick-mode smoke tests and the per-run cache (shipped as results/cache.zip instead)
+results_quick/
+figures_quick/
+results/cache/
+results/logs/
+
+# LaTeX build files of the report (the .tex, .pdf and .docx are kept)
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.toc
+report/_pandoc_input.tex
+report/_eq*
+report/out/*.aux
+report/out/*.bbl
+report/out/*.blg
+report/out/*.fdb_latexmk
+report/out/*.fls
+report/out/*.log
+report/out/*.out
+report/out/*.toc
+report/out/refs.bib
+report/out/figure_loop.png
+report/_pandoc_input.tex
+results/logs_*.log

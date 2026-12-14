@@ -1,0 +1,210 @@
+% ------------------------------------------------------------------
+%  One More Test? -- Supplementary (exploratory) results
+%  GENERATED FILE: edit report/templates/supplement.tex and run
+%      python report/build_documents.py --only supplement
+% ------------------------------------------------------------------
+<<PREAMBLE>>
+\begin{document}
+
+% ================= Title block =================
+\begin{center}
+  {\LARGE\bfseries\color{accent} One More Test? \textemdash\ Supplementary Results}\\[4pt]
+  {\large Exploratory analyses outside the core questions}\\[8pt]
+  {\small\bfseries Parisa Rostami \;\textperiodcentered\; Wichita State University}\\[1pt]
+  {\small\color{muted} Course: Reinforcement Learning \;\textperiodcentered\; Instructor: Sourabh Bose \;\textperiodcentered\; <<NUM:report_date>>}
+\end{center}
+\vspace{2pt}
+
+\begin{summarybox}
+\textbf{\color{accent}Read this first.} Everything in this supplement is \emph{exploratory}. These analyses were planned in
+the proposal but moved out of the core after the feedback, so that the project answers two questions well. They are
+reported for completeness and are not used for any conclusion in the final report. Where an analysis was affected by the
+protocol revision, this is stated in its section.
+\end{summarybox}
+
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+
+% ==================================================================
+\section{Overview}
+% ==================================================================
+Table~\ref{tab:overview} lists the exploratory analyses. Where they report statistics over runs rather than patients,
+the numbers are descriptive only, because the 15 runs share patients.
+\begin{table}[htbp]
+\centering\small
+\caption{Exploratory analyses and how they were evaluated.}\label{tab:overview}
+\begin{tabular}{p{3.6cm}p{6.0cm}p{5.0cm}}
+\toprule
+\textbf{Analysis} & \textbf{Question} & \textbf{Protocol} \\
+\midrule
+Heart disease (Section~\ref{sec:heart}) & Q1 with real test prices & As the core: knobs on validation, patient-level statistics \\
+Cross-hospital transfer (\ref{sec:site}) & Does a Cleveland policy work at three other hospitals? & Baseline knobs chosen by Cleveland cross-validation; run means \\
+Prevalence shift (\ref{sec:prev}) & 10\% instead of 37\% cancer & Re-weighted held-out patients; run means \\
+Withdrawn test (\ref{sec:missing}) & One test unavailable at deployment & Explicit fallback; knobs on validation; run means \\
+Cost schemes (\ref{sec:schemes}) & Do the simulated prices matter? & Seed 0 only; B3 on validation \\
+Ablations (\ref{sec:abl}) & Masking and test flags & Patient level, paired \\
+PPO calibration (\ref{sec:calib}) & Hyperparameter check & Separate partition (seed 99) \\
+Web demo (\ref{sec:demo}) & Showcase & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Heart disease with real test prices}\label{sec:heart}
+% ==================================================================
+The UCI Heart Disease data \citep{heart,detrano1989} contain <<NUM:heart_n>> patients from four hospitals with 13
+clinical attributes; the label is angiographic disease. Peter Turney's cost files give the Ontario fee-schedule price of
+each measurement and mark groups of measurements that come from the same procedure \citep{turney1995}. I define one test
+per procedure (Table~\ref{tab:costs}); the four intake items are visible from the start for every method. A procedure
+whose values are all missing for a patient is an unavailable action rather than imputed. Here I use Cleveland only
+(5 folds $\times$ 3 seeds, about 194 training patients per fold), with the same protocol as the core.
+
+<<TABLE:costs>>
+
+<<TABLE:sites>>
+
+With real prices the agent is frugal: at $\lambda=0.1$, $\rho=1$ it orders few procedures and diagnoses most patients from
+the free intake items (Table~\ref{tab:heart_ops_1}). As on breast cancer, PPO is cheaper than the validation-tuned B3 but
+not better in expected cost at any $\lambda$ (Table~\ref{tab:heart_paired}). With so few training patients this is also
+where PPO is least stable.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig2_frontier_heart.png}
+  \caption{Heart disease (Cleveland, real Turney costs in Canadian dollars): held-out sensitivity and specificity against
+  mean test cost at $\rho=1$ (left) and $\rho=5$ (right). Means over runs; descriptive knob sweeps.}
+  \label{fig:heart}
+\end{figure}
+
+<<TABLE:heart_ops_1>>
+
+<<TABLE:heart_ops_5>>
+
+<<TABLE:heart_paired>>
+
+% ==================================================================
+\section{Robustness to deployment shifts}
+% ==================================================================
+
+\subsection{A new hospital}\label{sec:site}
+Trained on Cleveland only and evaluated without retraining, the agent ($\lambda=0.1$) spends \$<<NUM:x_hungary_ppo_usd>>,
+\$<<NUM:x_switzerland_ppo_usd>> and \$<<NUM:x_va_ppo_usd>> per patient at Hungary, Switzerland and VA, against
+\$<<NUM:x_hungary_lr_usd>>, \$<<NUM:x_switzerland_lr_usd>> and \$<<NUM:x_va_lr_usd>> for the full panel, with balanced
+accuracy <<NUM:x_hungary_ppo_ba>> / <<NUM:x_switzerland_ppo_ba>> / <<NUM:x_va_ppo_ba>> versus <<NUM:x_hungary_lr_ba>> /
+<<NUM:x_switzerland_lr_ba>> / <<NUM:x_va_lr_ba>> (Table~\ref{tab:e4a}, Figure~\ref{fig:crosssite}). Much of this robustness
+comes from how little it tests: a policy that relies on free intake items cannot be hurt by a procedure that is missing.
+Unavailable procedures are masked actions. In Cleveland almost every procedure is recorded (fluoroscopy is missing for
+about 1\% of patients), so the agent has barely seen missing procedures in training and relies on the same
+masked-action fallback as in Section~\ref{sec:missing}. The static tree selected at $\lambda=1$, by contrast, splits on the thallium result, which is missing for
+most patients at the other hospitals, and collapses to specificity <<NUM:tree1_spec_lo>>--<<NUM:tree1_spec_hi>>
+(Table~\ref{tab:e4a_lam1}). Switzerland has only 8 healthy patients, so its specificity moves in steps of 12.5 points.
+
+<<TABLE:e4a>>
+
+<<TABLE:e4a_lam1>>
+
+<<TABLE:usage>>
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig7_cross_site.png}
+  \caption{Cross-hospital transfer: sensitivity and specificity at the three unseen hospitals, and what PPO orders at each
+  hospital (bars) against what is available there (ticks).}
+  \label{fig:crosssite}
+\end{figure}
+
+\subsection{A lower prevalence}\label{sec:prev}
+When only 10\% of the deployment population has cancer (breast cancer, $\rho=5$, held-out patients re-weighted),
+retraining the agent at that prevalence makes it order fewer tests (<<NUM:prev_tests_ret>> versus
+<<NUM:prev_tests_nat>>) and raises the positive predictive value from <<NUM:prev_ppv_nat>> to <<NUM:prev_ppv_ret>>, but the
+expected cost barely moves (<<NUM:prev_ret>> versus <<NUM:prev_nat>>; Table~\ref{tab:e4b}).
+
+<<TABLE:e4b>>
+
+\subsection{A test is withdrawn at deployment}\label{sec:missing}
+\paragraph{Fallback.} When a test that was available during training is withdrawn, its action is masked and the policy
+takes the best remaining legal action (the action with the highest probability among those still allowed). If the
+withdrawn test was the policy's preferred next step, this means ordering its second choice or stopping. The agent was
+\emph{never trained} with that test missing, so this experiment measures how well the fallback extrapolates, not training
+coverage; training with random test dropout would be the proper fix. B3 skips the withdrawn test in its fixed order; the
+tree (B4) has to impute it with the training mean. B3's threshold and B4's depth are chosen on validation as in the core.
+
+Removing one breast-cancer test at a time (Table~\ref{tab:e4c}, Figure~\ref{fig:missing}), PPO's expected cost rises by
+<<NUM:miss_PPO_mean>> on average and by at most <<NUM:miss_PPO_worst>> (when <<NUM:miss_PPO_worst_test>> is missing, the test
+it relies on most). The tree loses <<NUM:miss_B4_mean>> on average and up to <<NUM:miss_B4_worst>>. B3 is essentially
+unaffected because its fixed order simply moves on to the next test, so an adaptive heuristic re-routes at least as well
+as the learned policy.
+
+<<TABLE:e4c>>
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig8_prevalence_and_missing_test.png}
+  \caption{Left: deployment at 10\% prevalence, with expected cost per patient in the legend. Right: extra expected cost
+  when each test becomes unavailable.}
+  \label{fig:missing}
+\end{figure}
+
+% ==================================================================
+\section{Cost-scheme check}\label{sec:schemes}
+% ==================================================================
+The breast-cancer prices are simulated (Table~\ref{tab:wdbccosts}). Changing them changes which tests the agent buys
+(with the ``random'' scheme, concave points is almost free and the agent's test cost drops sharply), but not the
+comparison with confidence stopping (Table~\ref{tab:schemes}, Figure~\ref{fig:schemes}).
+
+<<TABLE:wdbc_costs>>
+
+<<TABLE:schemes>>
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig3_cost_schemes.png}
+  \caption{Cost-scheme check (breast cancer, $\rho=1$, seed 0): balanced accuracy against test cost under the three
+  simulated cost schemes (descriptive knob sweeps).}
+  \label{fig:schemes}
+\end{figure}
+
+% ==================================================================
+\section{Ablations}\label{sec:abl}
+% ==================================================================
+Without action masking the agent can pick illegal actions and pays a small penalty for them. It learns to avoid them but
+ends up worse: expected cost <<NUM:s_abl_nomask_cost>> against <<NUM:s_abl_full_cost>> (difference <<NUM:s_abl_nomask_d>>,
+$p=<<NUM:s_abl_nomask_p>>$), mostly through lower sensitivity (<<NUM:s_abl_nomask_sens>> against <<NUM:s_abl_full_sens>>) and
+fewer tests (<<NUM:s_abl_nomask_tests>> against <<NUM:s_abl_full_tests>>). Removing the test flags from the observation
+changes nothing measurable ($p=<<NUM:s_abl_noflags_p>>$): with continuous standardised values an exact zero almost never
+occurs, so the network can infer which tests were ordered.
+
+<<TABLE:e5>>
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\linewidth]{fig9_ablations.png}
+  \caption{Ablations: expected cost of the full agent and the two variants (run-level view).}
+  \label{fig:ablations}
+\end{figure}
+
+% ==================================================================
+\section{PPO calibration}\label{sec:calib}
+% ==================================================================
+Before the main experiments I tried three simple regularisers (observation noise and a smaller network) on a separate
+cross-validation partition of the same patients (seed 99, folds 0--2). None helped, so the library defaults with a
+2$\times$64 network were kept (Table~\ref{tab:calib}). Because this partition re-uses the same patients, it is not an
+independent test; it is reported so that the selection step is visible. On this partition B3 is shown with its best
+threshold chosen in hindsight, as it was at the time.
+
+<<TABLE:calib>>
+
+% ==================================================================
+\section{Interactive demo}\label{sec:demo}
+% ==================================================================
+The package includes a browser page (\texttt{docs/index.html}), a single self-contained file that opens offline and
+can be served by GitHub Pages. It has three views. In \emph{Beat the agent} a visitor orders tests and diagnoses the
+114 held-out patients of one fold (seed 0, fold 0) against the trained agent ($\lambda=0.1$, $\rho=1$) and keeps
+score. In \emph{Watch the agent think} the agent steps through a patient; at every step the page shows the agent's
+probability for each test and for stopping (it always takes the most probable move), a helper model's estimate of the
+evidence, and a trace of the episode. \emph{Study results} shows interactive versions of the core figures with the
+patient-level intervals. The agent runs in JavaScript from the exported network weights and takes the same actions as
+the Python agent on all 114 patients (unit test). The page shows one fold of the core agent; it is a teaching and
+showcase tool, not evidence for any conclusion.
+
+\bibliography{refs}
+\end{document}

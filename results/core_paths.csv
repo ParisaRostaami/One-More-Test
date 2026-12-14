@@ -1,0 +1,473 @@
+task,rho,lam,method,path,n_tests,share,accuracy,disease_share
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter,1,0.5700058582308143,0.9753340184994861,0.3473792394655704
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points,1,0.19625073227885179,0.9731343283582089,0.3701492537313433
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness,2,0.04159343878148799,0.9436619718309859,0.4647887323943662
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area,2,0.03046280023432923,1.0,0.40384615384615385
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture,3,0.018746338605741066,1.0,0.40625
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture,3,0.012302284710017574,0.9047619047619048,0.2857142857142857
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity,2,0.011716461628588167,0.9,0.45
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture,2,0.01054481546572935,0.7777777777777778,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness > concavity > radius > fractal dimension > area > symmetry,10,0.008787346221441126,0.8666666666666667,0.3333333333333333
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points,3,0.008201523140011716,1.0,0.42857142857142855
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > compactness > concavity > radius > fractal dimension > perimeter > smoothness,10,0.007615700058582308,1.0,0.46153846153846156
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry > compactness > perimeter > smoothness > concavity,10,0.006444053895723492,0.9090909090909091,0.2727272727272727
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > concavity > compactness > radius > perimeter > fractal dimension > smoothness,10,0.005858230814294083,0.9,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius,4,0.005272407732864675,0.7777777777777778,0.5555555555555556
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension > smoothness > compactness > concave points > area,10,0.005272407732864675,1.0,0.4444444444444444
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concave points,2,0.005272407732864675,0.8888888888888888,0.6666666666666666
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > fractal dimension > area > concavity > compactness > symmetry,10,0.0046865846514352666,1.0,0.125
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness > area > concave points > symmetry > fractal dimension,10,0.004100761570005858,0.8571428571428571,0.8571428571428571
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture,3,0.0035149384885764497,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture,3,0.0029291154071470417,1.0,0.4
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension > smoothness,7,0.0029291154071470417,0.8,0.4
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > compactness > symmetry > area > concavity > fractal dimension,10,0.0023432923257176333,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity > area > compactness > symmetry > concave points,10,0.0023432923257176333,1.0,0.75
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity,4,0.0023432923257176333,0.75,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness > symmetry > area > concavity > radius > fractal dimension > smoothness,10,0.0017574692442882249,0.6666666666666666,0.6666666666666666
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > symmetry > concavity > compactness > area > fractal dimension > concave points,10,0.0017574692442882249,1.0,0.6666666666666666
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points,4,0.0017574692442882249,1.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension,6,0.0017574692442882249,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry,4,0.0017574692442882249,1.0,0.3333333333333333
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points,5,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness,5,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness > concavity,6,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry,5,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry > compactness > perimeter > smoothness,9,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > compactness,5,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > concavity > compactness > radius,7,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness,3,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius > concavity > compactness > fractal dimension > area > concave points,9,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity,6,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity > fractal dimension > area > smoothness,9,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity > fractal dimension > area > smoothness > symmetry,10,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness > symmetry,5,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > compactness > symmetry,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > compactness > symmetry > area > concavity,9,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity > area > compactness > symmetry,9,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius,5,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness > area > concave points > symmetry,9,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness > concavity > radius,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension > smoothness > compactness > concave points,9,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness > symmetry > concavity,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness > symmetry > concavity > area > smoothness > fractal dimension,10,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > compactness > concavity > radius,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > concavity,5,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points,1,0.31985940246045697,0.978021978021978,0.37545787545787546
+breast_cancer,1.0,0.1,PPO,radius,1,0.1271236086701816,0.9861751152073732,0.3824884792626728
+breast_cancer,1.0,0.1,PPO,area,1,0.11306385471587581,0.9896373056994818,0.47668393782383417
+breast_cancer,1.0,0.1,PPO,perimeter,1,0.08670181605155243,0.9864864864864865,0.38513513513513514
+breast_cancer,1.0,0.1,PPO,area > concave points,2,0.053895723491505565,0.9891304347826086,0.14130434782608695
+breast_cancer,1.0,0.1,PPO,radius > concave points,2,0.04686584651435267,0.9125,0.25
+breast_cancer,1.0,0.1,PPO,concave points > perimeter,2,0.03046280023432923,0.9807692307692307,0.25
+breast_cancer,1.0,0.1,PPO,perimeter > concavity,2,0.02870533099004101,0.9183673469387755,0.24489795918367346
+breast_cancer,1.0,0.1,PPO,concave points > texture,2,0.02401874633860574,1.0,0.7560975609756098
+breast_cancer,1.0,0.1,PPO,concave points > radius,2,0.012302284710017574,1.0,0.09523809523809523
+breast_cancer,1.0,0.1,PPO,area > concavity,2,0.01054481546572935,0.9444444444444444,0.3333333333333333
+breast_cancer,1.0,0.1,PPO,concave points > area,2,0.009373169302870533,1.0,0.125
+breast_cancer,1.0,0.1,PPO,radius > texture,2,0.007615700058582308,0.9230769230769231,0.9230769230769231
+breast_cancer,1.0,0.1,PPO,concave points > texture > radius,3,0.007029876977152899,1.0,0.75
+breast_cancer,1.0,0.1,PPO,area > concave points > radius,3,0.006444053895723492,0.7272727272727273,0.2727272727272727
+breast_cancer,1.0,0.1,PPO,concave points > concavity,2,0.006444053895723492,0.8181818181818182,0.2727272727272727
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture,3,0.005272407732864675,0.8888888888888888,0.2222222222222222
+breast_cancer,1.0,0.1,PPO,area > concavity > texture,3,0.004100761570005858,0.7142857142857143,0.14285714285714285
+breast_cancer,1.0,0.1,PPO,radius > texture > concave points,3,0.0029291154071470417,1.0,0.6
+breast_cancer,1.0,0.1,PPO,radius > concave points > perimeter > texture,4,0.0029291154071470417,0.8,0.2
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > area,3,0.0029291154071470417,0.6,0.2
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness,3,0.0029291154071470417,0.8,0.2
+breast_cancer,1.0,0.1,PPO,concave points > texture > perimeter,3,0.0029291154071470417,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture,3,0.0029291154071470417,0.8,0.4
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > concavity,3,0.0029291154071470417,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > compactness > texture,3,0.0029291154071470417,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > perimeter,3,0.0029291154071470417,0.6,0.4
+breast_cancer,1.0,0.1,PPO,radius > concave points > texture,3,0.0023432923257176333,1.0,0.25
+breast_cancer,1.0,0.1,PPO,area > concave points > concavity,3,0.0023432923257176333,0.5,0.5
+breast_cancer,1.0,0.1,PPO,area > concave points > radius > texture > smoothness,5,0.0017574692442882249,0.6666666666666666,1.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > radius > area,4,0.0017574692442882249,0.6666666666666666,0.3333333333333333
+breast_cancer,1.0,0.1,PPO,concave points > area > texture,3,0.0017574692442882249,0.6666666666666666,0.0
+breast_cancer,1.0,0.1,PPO,concave points > fractal dimension,2,0.0017574692442882249,1.0,0.0
+breast_cancer,1.0,0.1,PPO,radius > texture > concave points > symmetry > perimeter > area > smoothness > compactness > concavity > fractal dimension,10,0.0011716461628588166,0.5,0.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > area,3,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,PPO,perimeter > texture,2,0.0011716461628588166,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > area > texture,5,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,PPO,perimeter > concave points,2,0.0011716461628588166,1.0,1.0
+breast_cancer,1.0,0.1,PPO,area > concave points > radius > texture,4,0.0011716461628588166,1.0,0.5
+breast_cancer,1.0,0.1,PPO,area > concave points > concavity > radius,4,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,PPO,area > concave points > concavity > radius > perimeter,5,0.0011716461628588166,0.5,0.5
+breast_cancer,1.0,0.1,PPO,concave points > radius > area,3,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > area,3,0.0011716461628588166,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > fractal dimension,3,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > compactness > texture > perimeter,4,0.0011716461628588166,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > texture,3,0.0011716461628588166,0.5,0.5
+breast_cancer,1.0,0.1,PPO,concave points > concavity > texture > perimeter,4,0.0011716461628588166,0.5,1.0
+breast_cancer,1.0,0.1,PPO,radius > texture > perimeter,3,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > texture > concave points > perimeter > concavity > compactness > smoothness,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,radius > texture > concave points > symmetry > perimeter > area > concavity,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,radius > texture > concave points > symmetry > perimeter > area > concavity > smoothness,8,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > texture > perimeter > concavity > compactness > smoothness > symmetry > fractal dimension,9,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > texture > perimeter > symmetry,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > texture > smoothness,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > texture > symmetry > smoothness,5,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > perimeter,3,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > perimeter > texture > concavity,5,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > smoothness,3,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > symmetry,3,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,radius > concave points > symmetry > area,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,perimeter > radius,2,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > radius > concavity > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > texture > concavity,3,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > radius > area > concave points > symmetry > fractal dimension > smoothness,8,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > radius > fractal dimension > area > texture > compactness > smoothness > symmetry > concave points,10,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > texture,3,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > area > radius,4,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > area > radius > fractal dimension > concave points > symmetry,7,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > texture > concave points,5,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > area,4,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > area > concave points,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > area > concave points > texture,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > smoothness > concave points > texture,5,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,perimeter > concavity > concave points > smoothness > area > texture > radius > compactness > fractal dimension,9,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,area > concavity > texture > concave points,4,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,PPO,area > concavity > concave points > radius,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,area > concave points > radius > texture > smoothness > perimeter,6,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,area > concave points > radius > texture > smoothness > concavity,6,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,area > concave points > radius > texture > smoothness > concavity > perimeter,7,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,area > concave points > texture > concavity > smoothness,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,area > concave points > concavity > radius > texture > perimeter > smoothness > symmetry > fractal dimension > compactness,10,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture > area,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture > area > perimeter,5,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture > area > fractal dimension > smoothness > symmetry,7,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture > smoothness,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture > concavity > area > fractal dimension,6,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > radius > texture > concavity > area > fractal dimension > perimeter > compactness,8,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > radius > area > fractal dimension > smoothness,6,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > radius > smoothness > perimeter > area,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > radius > smoothness > perimeter > fractal dimension > area > compactness > symmetry,9,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > radius > fractal dimension,4,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > perimeter > compactness > radius,5,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > perimeter > compactness > area,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > perimeter > compactness > area > radius > concavity > symmetry > smoothness,9,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > perimeter > fractal dimension,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > perimeter > fractal dimension > symmetry > area,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > texture > fractal dimension,3,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > radius,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > area,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > compactness > radius,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > compactness > radius > area,6,0.0005858230814294083,0.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > compactness > radius > area > concavity,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > compactness > radius > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > concavity > area > symmetry > fractal dimension > compactness > smoothness > radius,10,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > texture > fractal dimension > concavity > symmetry,6,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > compactness,3,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > concavity > texture,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > perimeter > concavity > area > radius,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > area > texture > radius,4,0.0005858230814294083,0.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > area > concavity,3,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > area > concavity > texture,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > compactness,2,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > compactness > texture > perimeter > radius > concavity > area,7,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > compactness > texture > perimeter > area,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > radius > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > radius > perimeter,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > texture > area > perimeter,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > perimeter > radius,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > perimeter > radius > texture,5,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > perimeter > texture > radius > smoothness > symmetry > area,8,0.0005858230814294083,1.0,1.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > area > texture,4,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > concavity > area > perimeter > radius,5,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > fractal dimension > texture,3,0.0005858230814294083,1.0,0.0
+breast_cancer,1.0,0.1,PPO,concave points > fractal dimension > perimeter > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter,1,0.4153485647334505,0.9887165021156559,0.47531734837799716
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points,1,0.19976567076742824,0.9442815249266863,0.41348973607038125
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness,2,0.06619800820152313,0.9734513274336283,0.20353982300884957
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area,2,0.031048623315758642,0.9622641509433962,0.37735849056603776
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture,3,0.02870533099004101,0.9795918367346939,0.22448979591836735
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture,2,0.02753368482718219,0.9361702127659575,0.1702127659574468
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity > area > compactness > symmetry > concave points,10,0.02401874633860574,0.8780487804878049,0.3170731707317073
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points,3,0.01757469244288225,1.0,0.23333333333333334
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness > area > concave points > symmetry > fractal dimension,10,0.015231400117164616,0.8076923076923077,0.34615384615384615
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points,2,0.014645577035735208,1.0,0.2
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture,3,0.014059753954305799,0.9166666666666666,0.041666666666666664
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity,2,0.008787346221441126,0.9333333333333333,0.3333333333333333
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness > symmetry > concavity > area > smoothness > fractal dimension,10,0.008787346221441126,0.7333333333333333,0.26666666666666666
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness > concavity > radius > fractal dimension > area > symmetry,10,0.007615700058582308,0.6923076923076923,0.07692307692307693
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness,3,0.007029876977152899,0.9166666666666666,0.25
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius,4,0.007029876977152899,0.9166666666666666,0.25
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > symmetry > concavity > compactness > area > fractal dimension > concave points,10,0.007029876977152899,0.6666666666666666,0.3333333333333333
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness > symmetry > area > concavity > radius > fractal dimension > smoothness,10,0.005858230814294083,0.6,0.4
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > compactness > symmetry > area > concavity > fractal dimension,10,0.005858230814294083,0.5,0.3
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > fractal dimension > area > concavity > compactness > symmetry,10,0.005858230814294083,0.7,0.1
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > radius > compactness > concavity > perimeter > smoothness > fractal dimension,10,0.005858230814294083,0.6,0.2
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension > smoothness > compactness > concave points > area,10,0.005272407732864675,0.7777777777777778,0.2222222222222222
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture,3,0.0046865846514352666,1.0,0.125
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture,3,0.0046865846514352666,1.0,0.125
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > compactness > concavity > radius > fractal dimension > perimeter > smoothness,10,0.004100761570005858,0.42857142857142855,0.14285714285714285
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points,5,0.0035149384885764497,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity > fractal dimension > area > smoothness > symmetry,10,0.0029291154071470417,0.8,0.2
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius,4,0.0023432923257176333,1.0,0.75
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius > concavity > compactness > fractal dimension > area > concave points > symmetry,10,0.0017574692442882249,0.3333333333333333,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness > symmetry > area,6,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity > area > compactness > symmetry,9,0.0017574692442882249,1.0,0.6666666666666666
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity,4,0.0017574692442882249,1.0,0.3333333333333333
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension > smoothness,7,0.0017574692442882249,1.0,0.3333333333333333
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness,5,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness > symmetry,6,0.0017574692442882249,1.0,0.3333333333333333
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry > compactness > perimeter > smoothness > concavity,10,0.0017574692442882249,0.3333333333333333,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry,4,0.0017574692442882249,1.0,0.3333333333333333
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius > concavity > compactness,6,0.0011716461628588166,1.0,0.5
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness,5,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness > symmetry,5,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > compactness > symmetry > area > concavity,9,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity,6,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity > area,7,0.0011716461628588166,1.0,0.5
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness > area > concave points,8,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points,4,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness,5,0.0011716461628588166,1.0,0.5
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension,6,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry,6,0.0011716461628588166,1.0,0.5
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > radius,5,0.0011716461628588166,1.0,0.5
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > smoothness > radius > concavity > compactness > fractal dimension > area > concave points,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity > fractal dimension > area,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > radius > compactness > concavity > fractal dimension > area > smoothness,9,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > texture > concave points > compactness,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > fractal dimension,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > concave points > fractal dimension > area > concavity,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > symmetry,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > symmetry > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > radius > fractal dimension > concavity > area > compactness,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness > area,7,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concavity > radius > compactness > area > concave points > symmetry,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > smoothness > texture > concave points > compactness > concavity > radius,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concavity > texture > radius > symmetry > fractal dimension > smoothness > compactness > concave points,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness > symmetry > concavity,7,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),perimeter > concave points > texture > radius > compactness > symmetry > concavity > area,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension,5,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry > compactness,7,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > radius > fractal dimension > symmetry > compactness > perimeter > smoothness,9,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > radius > compactness > concavity > perimeter,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > radius > compactness > concavity > perimeter > smoothness,9,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > compactness > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > concavity > compactness,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > concavity > compactness > radius,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,B3 (tau chosen on validation),concave points > area > texture > symmetry > concavity > compactness > radius > perimeter > fractal dimension > smoothness,10,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter,1,0.14938488576449913,0.9803921568627451,0.36470588235294116
+breast_cancer,5.0,0.1,PPO,radius,1,0.14176918570591682,0.9793388429752066,0.4132231404958678
+breast_cancer,5.0,0.1,PPO,area,1,0.1335676625659051,0.9736842105263158,0.37280701754385964
+breast_cancer,5.0,0.1,PPO,concave points,1,0.07850029291154072,0.9477611940298507,0.4626865671641791
+breast_cancer,5.0,0.1,PPO,radius > concave points,2,0.03222026947861746,0.9818181818181818,0.38181818181818183
+breast_cancer,5.0,0.1,PPO,texture > concave points,2,0.02870533099004101,1.0,0.04081632653061224
+breast_cancer,5.0,0.1,PPO,perimeter > concavity,2,0.02870533099004101,0.9387755102040817,0.24489795918367346
+breast_cancer,5.0,0.1,PPO,radius > texture,2,0.022847100175746926,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter,2,0.022847100175746926,0.9487179487179487,0.9230769230769231
+breast_cancer,5.0,0.1,PPO,perimeter > radius,2,0.01991798476859988,0.8823529411764706,0.38235294117647056
+breast_cancer,5.0,0.1,PPO,radius > area,2,0.018746338605741066,1.0,0.03125
+breast_cancer,5.0,0.1,PPO,radius > area > smoothness,3,0.01816051552431166,1.0,0.03225806451612903
+breast_cancer,5.0,0.1,PPO,area > perimeter,2,0.01757469244288225,0.7,0.36666666666666664
+breast_cancer,5.0,0.1,PPO,perimeter > texture,2,0.015231400117164616,0.8461538461538461,0.6153846153846154
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity,3,0.013473930872876391,0.9565217391304348,0.9565217391304348
+breast_cancer,5.0,0.1,PPO,area > concave points,2,0.012888107791446984,0.9545454545454546,0.045454545454545456
+breast_cancer,5.0,0.1,PPO,concave points > area,2,0.012888107791446984,1.0,0.5454545454545454
+breast_cancer,5.0,0.1,PPO,radius > concavity,2,0.00995899238429994,0.9411764705882353,0.29411764705882354
+breast_cancer,5.0,0.1,PPO,concave points > perimeter,2,0.007615700058582308,0.6923076923076923,0.3076923076923077
+breast_cancer,5.0,0.1,PPO,concave points > radius,2,0.007029876977152899,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concavity,2,0.006444053895723492,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > concavity > perimeter,3,0.005858230814294083,0.9,0.8
+breast_cancer,5.0,0.1,PPO,radius > texture > concave points,3,0.005272407732864675,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture,1,0.005272407732864675,0.8888888888888888,0.1111111111111111
+breast_cancer,5.0,0.1,PPO,perimeter > concave points,2,0.005272407732864675,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > texture,2,0.0046865846514352666,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > concave points,3,0.004100761570005858,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concavity,2,0.004100761570005858,0.8571428571428571,0.14285714285714285
+breast_cancer,5.0,0.1,PPO,radius > area > smoothness > texture,4,0.0035149384885764497,1.0,0.16666666666666666
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius,3,0.0035149384885764497,0.8333333333333334,0.6666666666666666
+breast_cancer,5.0,0.1,PPO,texture > concave points > concavity,3,0.0029291154071470417,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > concave points,4,0.0029291154071470417,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > texture,2,0.0029291154071470417,1.0,0.2
+breast_cancer,5.0,0.1,PPO,area > texture > radius,3,0.0029291154071470417,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points,3,0.0029291154071470417,1.0,0.6
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius,4,0.0023432923257176333,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points,4,0.0023432923257176333,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > texture,5,0.0023432923257176333,1.0,0.5
+breast_cancer,5.0,0.1,PPO,area > concavity > radius,3,0.0023432923257176333,0.75,0.75
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > compactness > concavity,5,0.0023432923257176333,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points,4,0.0017574692442882249,1.0,0.3333333333333333
+breast_cancer,5.0,0.1,PPO,radius > perimeter > fractal dimension,3,0.0017574692442882249,0.6666666666666666,0.3333333333333333
+breast_cancer,5.0,0.1,PPO,radius > area > texture,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > texture,3,0.0017574692442882249,1.0,0.6666666666666666
+breast_cancer,5.0,0.1,PPO,radius > fractal dimension,2,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > radius,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > area,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > area > concavity,4,0.0017574692442882249,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > concavity > area,4,0.0017574692442882249,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > radius,3,0.0017574692442882249,0.6666666666666666,0.6666666666666666
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concave points,3,0.0017574692442882249,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > texture,4,0.0017574692442882249,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > texture > symmetry,6,0.0017574692442882249,0.6666666666666666,0.3333333333333333
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > compactness,3,0.0017574692442882249,0.6666666666666666,0.3333333333333333
+breast_cancer,5.0,0.1,PPO,area > texture > concavity > radius,4,0.0017574692442882249,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > concave points > concavity,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > texture > area,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > perimeter > radius,3,0.0017574692442882249,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > smoothness > area,6,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > smoothness,3,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter > concave points,3,0.0011716461628588166,0.5,0.5
+breast_cancer,5.0,0.1,PPO,radius > area > smoothness > concavity,4,0.0011716461628588166,1.0,0.5
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > area > texture > perimeter,6,0.0011716461628588166,0.5,0.5
+breast_cancer,5.0,0.1,PPO,radius > concave points > symmetry,3,0.0011716461628588166,0.5,0.5
+breast_cancer,5.0,0.1,PPO,texture > concavity > perimeter > smoothness > concave points,5,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concavity > perimeter > concave points,4,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > radius > area,4,0.0011716461628588166,0.5,0.5
+breast_cancer,5.0,0.1,PPO,texture > concave points > area > concavity > perimeter,5,0.0011716461628588166,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius > concave points > area > compactness > smoothness,8,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius > concave points > area > compactness > fractal dimension > symmetry > smoothness,10,0.0011716461628588166,0.5,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > compactness > concave points > area > symmetry > texture,8,0.0011716461628588166,0.5,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > concave points > area,4,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > texture > concavity > radius > perimeter,5,0.0011716461628588166,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius > concavity > texture > symmetry,7,0.0011716461628588166,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > symmetry > radius > texture,6,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concavity > radius > concave points,4,0.0011716461628588166,0.5,0.5
+breast_cancer,5.0,0.1,PPO,concave points > radius > perimeter,3,0.0011716461628588166,1.0,1.0
+breast_cancer,5.0,0.1,PPO,concave points > texture > area > concavity,4,0.0011716461628588166,0.0,1.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > compactness,4,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > compactness > perimeter > concavity,6,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > compactness > perimeter > concavity > smoothness,7,0.0011716461628588166,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > area > concave points,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > area > concave points > smoothness,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > area > concave points > smoothness > concavity,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > area > smoothness,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > area > smoothness > concavity,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > smoothness,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > smoothness > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > perimeter > concave points > concavity > smoothness,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > smoothness > perimeter > concave points > area,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > smoothness > concave points,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > concave points > perimeter > smoothness > area > concavity > compactness > fractal dimension,9,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > texture > concave points > perimeter > concavity > area > smoothness > compactness > fractal dimension > symmetry,10,0.0005858230814294083,0.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > texture > concave points > smoothness > area,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter > texture > area > smoothness,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter > texture > smoothness,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter > texture > concave points > area > smoothness > compactness > symmetry > concavity > fractal dimension,10,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter > compactness,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > perimeter > fractal dimension > area,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > area > texture > smoothness > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > area > texture > smoothness > concavity > compactness > fractal dimension > concave points > perimeter > symmetry,10,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > area > texture > compactness > smoothness > concavity > fractal dimension > perimeter,8,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > area > texture > concavity > fractal dimension > smoothness,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > area > smoothness > texture > compactness,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > area > smoothness > texture > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > area > smoothness > compactness > concavity,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > area > fractal dimension > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concavity > area,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concavity > concave points,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concavity > concave points > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concavity > concave points > texture > symmetry,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concavity > concave points > area,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > texture > symmetry,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > area,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > area > texture,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > perimeter,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > area > perimeter,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > area > perimeter > fractal dimension > compactness,8,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > area > fractal dimension,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > area > fractal dimension > perimeter > smoothness,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > symmetry > area > compactness > perimeter > smoothness,9,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > texture > symmetry > compactness > perimeter > area > smoothness,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > perimeter,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > concavity > area > texture > fractal dimension > perimeter > compactness > smoothness > symmetry,10,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > concave points > symmetry > texture > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > fractal dimension > perimeter,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,radius > fractal dimension > concave points,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > perimeter,2,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > perimeter > smoothness > concave points,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > perimeter > concavity,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > concavity > perimeter > area,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > concavity > perimeter > concave points > area,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concavity > concave points,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > radius > area > concavity > perimeter,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > radius > concavity > area,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,texture > concave points > concavity > perimeter,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > radius > area,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > radius > concavity,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > radius > concavity > symmetry > area > concave points > fractal dimension > smoothness > compactness,10,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > radius > concave points,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > radius > concave points > fractal dimension > smoothness > area,7,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > area,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > area > smoothness > radius > fractal dimension,6,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > area > smoothness > compactness > radius > concave points > concavity > fractal dimension > symmetry,10,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius > smoothness,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius > concave points > area,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius > concave points > area > compactness > fractal dimension > smoothness,9,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concavity > radius > concave points > area > compactness > fractal dimension > symmetry,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concave points > radius,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concave points > concavity,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > texture > concave points > concavity > radius,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > texture > concave points > symmetry > smoothness,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > texture > concave points > symmetry > smoothness > fractal dimension,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > compactness,4,0.0005858230814294083,0.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > compactness > area > concave points > symmetry > texture,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > compactness > concave points,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > texture > symmetry > fractal dimension,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > texture > symmetry > fractal dimension > smoothness > compactness > area,10,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > area > compactness,6,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > area > compactness > symmetry,7,0.0005858230814294083,0.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > radius > concave points > area > compactness > symmetry > fractal dimension,8,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > concave points > radius,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,perimeter > concavity > concave points > texture > radius,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > texture > radius > concavity > perimeter > concave points > fractal dimension > smoothness > symmetry > compactness,10,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > texture > radius > concavity > concave points > fractal dimension > perimeter > smoothness,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > texture > concavity,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > texture > concave points > concavity,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > texture > concave points > concavity > fractal dimension,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius > texture,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius > concavity > texture > compactness > symmetry > smoothness,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius > concavity > compactness,6,0.0005858230814294083,0.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius > symmetry,5,0.0005858230814294083,0.0,1.0
+breast_cancer,5.0,0.1,PPO,area > perimeter > concave points > radius > symmetry > texture,6,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concavity > radius > concave points > compactness > fractal dimension > texture,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concavity > radius > concave points > fractal dimension > compactness > texture,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concavity > concave points > radius,4,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concavity > concave points > compactness,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concave points > texture,3,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > concave points > texture > radius > concavity,5,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > concave points > texture > concavity > radius > perimeter,6,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > concave points > texture > concavity > radius > perimeter > fractal dimension > smoothness,8,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concave points > texture > concavity > radius > perimeter > fractal dimension > smoothness > symmetry,9,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,area > concave points > concavity > texture,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,area > concave points > concavity > texture > radius > perimeter > fractal dimension > smoothness > symmetry > compactness,10,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > radius > symmetry > concavity,4,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > texture > perimeter,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > texture > area > perimeter > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > texture > area > perimeter > concavity > radius > smoothness > compactness > fractal dimension > symmetry,10,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,concave points > perimeter > radius > symmetry > area,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > perimeter > radius > symmetry > area > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > perimeter > radius > symmetry > concavity,5,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > perimeter > area > radius > symmetry,5,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > perimeter > area > radius > symmetry > concavity,6,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > perimeter,4,0.0005858230814294083,1.0,1.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > perimeter > radius,5,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > perimeter > concavity > radius > compactness,7,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > perimeter > concavity > radius > compactness > fractal dimension > smoothness,9,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > compactness > perimeter > smoothness > concavity > radius > fractal dimension,9,0.0005858230814294083,0.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > texture > compactness > perimeter > concavity > smoothness > fractal dimension > radius > symmetry,10,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > compactness,3,0.0005858230814294083,1.0,0.0
+breast_cancer,5.0,0.1,PPO,concave points > area > compactness > texture,4,0.0005858230814294083,1.0,0.0

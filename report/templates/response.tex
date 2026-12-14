@@ -1,0 +1,133 @@
+% ------------------------------------------------------------------
+%  One More Test? -- Response to the proposal feedback
+%  GENERATED FILE: edit report/templates/response.tex and run
+%      python report/build_documents.py --only response
+% ------------------------------------------------------------------
+<<PREAMBLE>>
+\begin{document}
+
+% ================= Title block =================
+\begin{center}
+  {\LARGE\bfseries\color{accent} One More Test? \textemdash\ Response to the Proposal Feedback}\\[8pt]
+  {\small\bfseries Parisa Rostami \;\textperiodcentered\; Wichita State University}\\[1pt]
+  {\small\color{muted} Course: Reinforcement Learning \;\textperiodcentered\; Instructor: Sourabh Bose \;\textperiodcentered\; <<NUM:report_date>>}
+\end{center}
+\vspace{2pt}
+
+Thank you for the feedback on my proposal. I agreed with every point and changed the project accordingly. The table
+below takes the points in the order of the feedback and says what I changed and where to find it. ``FR'' is the revised
+final report, ``PR'' the progress report, ``SR'' the supplementary results.
+
+\section{Point-by-point response}
+
+{\small
+\begin{longtable}{p{4.3cm}p{8.4cm}p{1.9cm}}
+\toprule
+\textbf{Feedback} & \textbf{What I changed} & \textbf{Where} \\
+\midrule
+\endhead
+\textbf{Focus.} Can adaptive acquisition match a full panel at lower cost, and do asymmetric penalties change evidence
+gathering rather than only the threshold? &
+Adopted as the two questions of the project: Q1 and Q2. Everything in the core serves one of them; the exact solver is
+kept only as a reference. & FR 1; PR 1 \\
+\addlinespace
+\textbf{Novelty.} Controlled acquisition and error-cost analysis, not a new diagnosis algorithm. &
+Reframed throughout. The report claims no new algorithm; the contribution is the controlled comparison, the
+threshold-only control and the exact reference. & FR abstract, 2.4 \\
+\addlinespace
+\textbf{Feasibility.} Time a complete training/fold pipeline; keep a small reproducible core; defer stretch goals;
+confirm resources. &
+Timed one complete fold from scratch on a CPU (no GPU): <<NUM:t_baselines>> s for all baselines, <<NUM:t_agent>> s per PPO
+agent, <<NUM:t_fold_min>> min for the whole fold, <<NUM:t_core_h1>> h for the 15-fold core sweep on one core. The core runs
+with one command (\texttt{run\_all.py --core}). All five stretch goals are deferred. & PR 3; FR 5.6 \\
+\addlinespace
+\textbf{Prioritise one or two questions.} &
+Two questions. The robustness question (new hospital, prevalence, missing test), the heart-disease data, the
+ablations and the demo moved to a separate, explicitly exploratory supplement. & PR 1; SR \\
+\addlinespace
+\textbf{Distinguish the empirical-training MDP optimum from held-out performance.} &
+The reference analysis reports the exact optimum on the training MDP and on held-out patients separately, and compares
+learned policies with it on both (per-patient, paired). The training optimum costs <<NUM:ref_ratio>> times more on held-out
+patients. & FR 6.3 \\
+\addlinespace
+\textbf{Freeze preprocessing, feature selection and cost choices inside training/validation folds.} &
+Audited every data-dependent choice (listed in FR 5.5). Two leaks found and fixed: (1) B3's stopping threshold was
+chosen on held-out runs; it is now chosen per fold and per $\lambda$ on the validation split, and B4's depth likewise;
+(2) the reduced problem's five tests were chosen once with all patients; they are now chosen, with the bin edges, on each
+split's training patients. Cost scheme and $\lambda$, $\rho$ grids were fixed before any experiment. A unit test checks
+that scrambling held-out labels changes no validation-chosen knob. & FR 5.5; PR 4 \\
+\addlinespace
+\textbf{Repeated folds/seeds are not independent patients.} &
+All statistics now use the patient as the unit: each patient's outcome is averaged over the three seeds, intervals come
+from a patient bootstrap stratified by diagnosis, and paired comparisons use per-patient differences with a sign-flip
+permutation test. Earlier run-level Wilcoxon tests were dropped. & FR 5.5 \\
+\addlinespace
+\textbf{Removing a previously available test at deployment needs an explicit fallback or training coverage.} &
+The experiment is now exploratory. The fallback is stated explicitly: the withdrawn test is a masked action and the
+policy takes its best remaining legal action. The agent was never trained without that test, so this measures
+extrapolation; training with random test dropout is listed as future work. Baseline knobs in this experiment are now also
+chosen on validation. & SR 3.3; FR 9 \\
+\addlinespace
+\textbf{Core experiments:} one dataset, reduced DP/Q-learning reference, full-panel and confidence-stopping baselines,
+small cost sweep. &
+Exactly this: breast cancer; reduced exact DP and two Q-learning schedules; B1 full panel and B3 confidence stopping
+(plus B2, B4, B5); $\lambda\in\{0.01,\ldots,3\}$ and $\rho\in\{1,5\}$. & FR 5, 6.1, 6.3 \\
+\addlinespace
+\textbf{Add the asymmetric-cost experiment before multi-hospital robustness or a web demo.} &
+The asymmetric-cost experiment ($\rho\in\{1,5,20\}$ with a threshold-only control, for PPO and the exact optimum) is part of
+the core and answers Q2. Multi-hospital transfer and the demo are exploratory. & FR 6.2; SR \\
+\addlinespace
+\textbf{Evaluation:} cost at matched sensitivity, specificity and paired patient-level uncertainty; test counts and
+policy paths; patient-level split units. &
+Added cost at matched sensitivity with a specificity floor of 0.95 (with bootstrap re-selection); paired per-patient
+differences in cost, sensitivity, specificity and expected cost; tests-per-patient distributions and the most common test
+sequences. Splits are by patient; every patient is held out exactly once per seed. & FR 6.1 \\
+\addlinespace
+\textbf{Show the held-out frontier and failed cases rather than declaring success from training reward.} &
+The frontier figure is computed on held-out patients, with intervals for the validation-tuned operating points. Every
+patient misdiagnosed in at least two of three seeds is listed with its test path and compared with the full panel and B3.
+No result is based on training reward. & FR 6.1, App.~B \\
+\addlinespace
+\textbf{Timing:} core by the second week of November, complete in the third. &
+The core is complete and re-run under the revised protocol; the documents in this package are complete. The remaining
+step is your review. & PR 2, 7 \\
+\addlinespace
+\textbf{Careful negative results with thoughtful analysis are acceptable.} &
+Several results are negative and are reported as such (Section~\ref{sec:changed}). & FR 7; PR 6 \\
+\bottomrule
+\end{longtable}
+}
+
+\section{How the conclusions changed}\label{sec:changed}
+Revising the protocol changed three conclusions of my first analysis, and I think the revised ones are the more
+reliable.
+\begin{itemize}
+  \item \textbf{PPO versus confidence stopping.} With B3's threshold chosen in hindsight, B3 looked clearly better than
+        PPO. With the threshold chosen on validation, PPO is cheaper in <<NUM:h_ppo_cheaper>> of <<NUM:h_n_settings>>
+        settings and the two are statistically indistinguishable in expected cost in <<NUM:h_ppo_tie>>, with B3 ahead in
+        the other <<NUM:h_ppo_worse>>. Neither is clearly better.
+  \item \textbf{Asymmetric costs.} With fixed probability bins (only 12 patients in the hardest bin), higher $\rho$ seemed
+        to raise testing for every kind of patient. With ambiguity quintiles at the patient level, the extra tests clearly
+        go to ambiguous patients (at $\rho=5$: +<<NUM:q2_ppo5_q1>> versus +<<NUM:q2_ppo5_q5>> tests for the most and least
+        ambiguous fifths). The held-out benefit over the threshold-only control is still not significant.
+  \item \textbf{Reduced problem.} With tests chosen inside each split, the selected tests vary across splits and the numbers
+        changed, but the conclusion did not: the training optimum overfits (held-out cost <<NUM:ref_ratio>> times its training
+        cost) and PPO generalises better than it in all five splits.
+\end{itemize}
+The answer to Q1 is ``partly'': adaptive acquisition costs about a sixth of the full panel but gives up about three
+points of sensitivity, and the full panel's sensitivity is not reliably reached. Q2 is answered for behaviour (yes) but
+not for outcome (no measurable benefit). The proposal's numeric success criteria S1 and S2 are not met.
+
+\section{What is in the package}
+\begin{itemize}
+  \item \textbf{Progress report} (PDF, Word): status, feasibility, protocol, results so far, next steps.
+  \item \textbf{Revised final report} (PDF, Word, LaTeX): the full study of Q1 and Q2 with the exact reference.
+  \item \textbf{This response} (PDF, Word).
+  \item \textbf{Supplementary results} (PDF, Word): heart disease with real costs, cost-scheme check, robustness,
+        ablations, PPO calibration and the web demo, all exploratory.
+  \item \textbf{Code and results package}: source, unit tests, result files, figures, cached trained agents and the
+        document builder.
+  \item \textbf{Interactive demo}: a browser page in which the trained agent diagnoses held-out patients (exploratory).
+\end{itemize}
+
+\end{document}

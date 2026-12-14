@@ -1,0 +1,512 @@
+% ------------------------------------------------------------------
+%  One More Test? -- Progress Report (after the proposal feedback)
+%  GENERATED FILE: edit report/templates/progress.tex and run
+%      python report/build_documents.py --only progress
+% ------------------------------------------------------------------
+\begin{filecontents*}[overwrite]{refs.bib}
+@inproceedings{janisch2019, author={Janisch, Jaromír and Pevný, Tomáš and Lisý, Viliam}, title={Classification with Costly Features Using Deep Reinforcement Learning}, booktitle={Proceedings of the AAAI Conference on Artificial Intelligence}, volume={33}, number={01}, pages={3959--3966}, year={2019}}
+@article{janisch2020, author={Janisch, Jaromír and Pevný, Tomáš and Lisý, Viliam}, title={Classification with Costly Features as a Sequential Decision-Making Problem}, journal={Machine Learning}, volume={109}, year={2020}, doi={10.1007/s10994-020-05874-8}}
+@inproceedings{yu2023, author={Yu, Zheng and Li, Yikuan and Kim, Joseph and Huang, Kaixuan and Luo, Yuan and Wang, Mengdi}, title={Deep Reinforcement Learning for Cost-Effective Medical Diagnosis}, booktitle={International Conference on Learning Representations (ICLR)}, year={2023}}
+@inproceedings{shim2018, author={Shim, Hajin and Hwang, Sung Ju and Yang, Eunho}, title={Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding}, booktitle={Advances in Neural Information Processing Systems 31}, year={2018}}
+@inproceedings{dulacarnold2011, author={Dulac-Arnold, Gabriel and Denoyer, Ludovic and Preux, Philippe and Gallinari, Patrick}, title={Datum-Wise Classification: A Sequential Approach to Sparsity}, booktitle={Machine Learning and Knowledge Discovery in Databases (ECML PKDD)}, year={2011}}
+@inproceedings{kachuee2019, author={Kachuee, Mohammad and Goldstein, Orpaz and Kärkkäinen, Kimmo and Darabi, Sajad and Sarrafzadeh, Majid}, title={Opportunistic Learning: Budgeted Cost-Sensitive Learning from Data Streams}, booktitle={International Conference on Learning Representations (ICLR)}, year={2019}}
+@article{turney1995, author={Turney, Peter D.}, title={Cost-Sensitive Classification: Empirical Evaluation of a Hybrid Genetic Decision Tree Induction Algorithm}, journal={Journal of Artificial Intelligence Research}, volume={2}, pages={369--409}, year={1995}, doi={10.1613/jair.120}}
+@article{detrano1989, author={Detrano, Robert and Jánosi, András and Steinbrunn, Walter and Pfisterer, Matthias and others}, title={International Application of a New Probability Algorithm for the Diagnosis of Coronary Artery Disease}, journal={American Journal of Cardiology}, volume={64}, number={5}, pages={304--310}, year={1989}}
+@inproceedings{street1993, author={Street, W. Nick and Wolberg, William H. and Mangasarian, Olvi L.}, title={Nuclear Feature Extraction for Breast Tumor Diagnosis}, booktitle={Proceedings of SPIE 1905, Biomedical Image Processing and Biomedical Visualization}, year={1993}}
+@misc{wdbc, author={Wolberg, William and Mangasarian, Olvi and Street, Nick and Street, W.}, title={Breast Cancer Wisconsin (Diagnostic) [Dataset]}, howpublished={UCI Machine Learning Repository}, year={1993}, doi={10.24432/C5DW2B}}
+@misc{heart, author={Janosi, Andras and Steinbrunn, William and Pfisterer, Matthias and Detrano, Robert}, title={Heart Disease [Dataset]}, howpublished={UCI Machine Learning Repository}, year={1989}, doi={10.24432/C52P4X}}
+@article{gottesman2019, author={Gottesman, Omer and Johansson, Fredrik and Komorowski, Matthieu and Faisal, Aldo and Sontag, David and Doshi-Velez, Finale and Celi, Leo Anthony}, title={Guidelines for Reinforcement Learning in Healthcare}, journal={Nature Medicine}, volume={25}, number={1}, pages={16--18}, year={2019}}
+@article{komorowski2018, author={Komorowski, Matthieu and Celi, Leo A. and Badawi, Omar and Gordon, Anthony C. and Faisal, A. Aldo}, title={The Artificial Intelligence Clinician Learns Optimal Treatment Strategies for Sepsis in Intensive Care}, journal={Nature Medicine}, volume={24}, number={11}, pages={1716--1720}, year={2018}}
+@misc{schulman2017, author={Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Klimov, Oleg}, title={Proximal Policy Optimization Algorithms}, howpublished={arXiv:1707.06347}, year={2017}}
+@inproceedings{huang2022, author={Huang, Shengyi and Ontañón, Santiago}, title={A Closer Look at Invalid Action Masking in Policy Gradient Algorithms}, booktitle={Proceedings of the 35th International FLAIRS Conference}, year={2022}}
+@article{raffin2021, author={Raffin, Antonin and Hill, Ashley and Gleave, Adam and Kanervisto, Anssi and Ernestus, Maximilian and Dormann, Noah}, title={Stable-Baselines3: Reliable Reinforcement Learning Implementations}, journal={Journal of Machine Learning Research}, volume={22}, number={268}, pages={1--8}, year={2021}}
+@misc{towers2024, author={Towers, Mark and others}, title={Gymnasium: A Standard Interface for Reinforcement Learning Environments}, howpublished={arXiv:2407.17032}, year={2024}}
+@book{sutton2018, author={Sutton, Richard S. and Barto, Andrew G.}, title={Reinforcement Learning: An Introduction}, edition={2nd}, publisher={MIT Press}, year={2018}}
+@article{watkins1992, author={Watkins, Christopher J. C. H. and Dayan, Peter}, title={Q-Learning}, journal={Machine Learning}, volume={8}, number={3--4}, pages={279--292}, year={1992}}
+@inproceedings{vanhasselt2016, author={van Hasselt, Hado and Guez, Arthur and Silver, David}, title={Deep Reinforcement Learning with Double Q-Learning}, booktitle={Proceedings of the AAAI Conference on Artificial Intelligence}, volume={30}, year={2016}}
+@article{bengio2004, author={Bengio, Yoshua and Grandvalet, Yves}, title={No Unbiased Estimator of the Variance of K-Fold Cross-Validation}, journal={Journal of Machine Learning Research}, volume={5}, pages={1089--1105}, year={2004}}
+@article{cawley2010, author={Cawley, Gavin C. and Talbot, Nicola L. C.}, title={On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation}, journal={Journal of Machine Learning Research}, volume={11}, pages={2079--2107}, year={2010}}
+@article{varma2006, author={Varma, Sudhir and Simon, Richard}, title={Bias in Error Estimation When Using Cross-Validation for Model Selection}, journal={BMC Bioinformatics}, volume={7}, pages={91}, year={2006}}
+@book{efron1993, author={Efron, Bradley and Tibshirani, Robert J.}, title={An Introduction to the Bootstrap}, publisher={Chapman and Hall}, year={1993}}
+\end{filecontents*}
+\documentclass[11pt,letterpaper]{article}
+
+% ---------- Fonts: Times ----------
+\usepackage[T1]{fontenc}
+\IfFileExists{newtxtext.sty}{\usepackage{newtxtext,newtxmath}}{\usepackage{mathptmx}}
+\IfFileExists{newtxtt.sty}{\usepackage[scaled=.92]{newtxtt}}{\usepackage{courier}}
+\usepackage{microtype}
+
+% ---------- Layout ----------
+\usepackage[margin=0.95in,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{accent}{RGB}{25,55,95}
+\definecolor{boxfill}{RGB}{241,245,250}
+\definecolor{rulegray}{RGB}{190,198,210}
+\definecolor{muted}{RGB}{90,98,110}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{accent}}{\thesection}{0.6em}{}[\vspace{-0.5em}\textcolor{rulegray}{\rule{\linewidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{1.4em}{0.6em}
+\titleformat{\subsection}{\large\bfseries\color{accent}}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.35em}
+\titleformat{\subsubsection}[runin]{\normalsize\bfseries}{}{0pt}{}[.]
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\color{muted}\textit{One More Test?} \;|\; Progress Report}
+\fancyhead[R]{\small\color{muted}Parisa Rostami}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,longtable}
+\renewcommand{\arraystretch}{1.15}
+\usepackage{enumitem}
+\setlist{topsep=0.3em,itemsep=0.15em,leftmargin=1.4em}
+\usepackage{graphicx}
+\graphicspath{{../../figures/}{../figures/}{figures/}{./}}
+\usepackage[font=small,labelfont={bf,color=accent}]{caption}
+\usepackage{float}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[round,sort]{natbib}
+\bibliographystyle{plainnat}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+% let figures and tables share pages instead of leaving large gaps
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\newtcolorbox{summarybox}{enhanced,colback=boxfill,colframe=accent,boxrule=0pt,leftrule=3pt,arc=2pt,left=10pt,right=10pt,top=7pt,bottom=7pt}
+\newtcolorbox{notebox}[1]{enhanced,colback=white,colframe=rulegray,boxrule=0.6pt,arc=2pt,left=8pt,right=8pt,top=5pt,bottom=5pt,title={#1},coltitle=accent,colbacktitle=boxfill,fonttitle=\bfseries\small,attach title to upper,after title={.\quad}}
+
+\title{One More Test? Reinforcement Learning for Cost-Aware Sequential Diagnosis}
+\author{Parisa Rostami}
+
+
+\begin{document}
+
+% ================= Title block =================
+\begin{center}
+  {\LARGE\bfseries\color{accent} One More Test? \textemdash\ Progress Report}\\[4pt]
+  {\large Reinforcement Learning for Cost-Aware Sequential Diagnosis}\\[8pt]
+  {\small\bfseries Parisa Rostami \;\textperiodcentered\; Wichita State University}\\[1pt]
+  {\small\color{muted} Course: Reinforcement Learning \;\textperiodcentered\; Instructor: Sourabh Bose \;\textperiodcentered\; November 23, 2026}
+\end{center}
+\vspace{2pt}
+
+\begin{summarybox}
+\textbf{\color{accent}Status.} The reproducible core of the project is complete. After the proposal feedback I narrowed
+the project to two questions, froze every data-dependent choice inside the training folds, moved all statistics to the
+patient level, and re-ran the core. All results below come from that revised protocol.
+
+\textbf{\color{accent}Q1: can adaptive test acquisition match a full panel at lower cost?} Partly. On breast cancer
+($\lambda=0.1$, $\rho=1$) PPO orders 1.6 of 10 tests on average, 16\% of the full-panel cost, with
+sensitivity 0.931 and specificity 0.974 against 0.958 and 0.992 for the
+full panel: a loss of $-$2.7 ($-$5.3 to $-$0.5) sensitivity points ($p=0.036$). A confidence-stopping rule
+with its threshold chosen on validation does about as well: PPO is cheaper in 9 of
+10 settings but never has a significantly lower expected cost.
+
+\textbf{\color{accent}Q2: do asymmetric error costs change evidence gathering, or only the threshold?} They change evidence
+gathering: when a missed cancer costs 5 false alarms, PPO orders 0.39 extra tests per patient, mostly
+for the most ambiguous fifth of patients (+0.83 versus +0.24 for the clearest fifth). But on
+held-out patients this extra evidence did not lower expected cost compared with only moving the threshold.
+
+\textbf{\color{accent}Reference.} The exact optimum of the empirical training MDP costs 0.111 per patient on
+the training patients and 0.282 on held-out patients. PPO is 8--26\% worse on
+the training MDP but better on held-out patients in all five splits.
+
+\textbf{\color{accent}Documents sent with this report.} Revised final report, response to the feedback, supplementary
+(exploratory) results, the code and results package, and the interactive demo.
+\end{summarybox}
+
+% ==================================================================
+\section{Scope after the proposal feedback}
+% ==================================================================
+The feedback asked me to prioritise one or two questions, keep a small reproducible core, and present the work as a
+controlled study of test acquisition and error costs rather than as a new diagnosis algorithm. The project now has two
+questions:
+\begin{description}[leftmargin=2.2em,style=nextline]
+  \item[Q1] Can adaptive test acquisition match a full test panel at a lower test cost?
+  \item[Q2] Do asymmetric error penalties change \emph{how evidence is gathered}, or only the final decision threshold?
+\end{description}
+Exact dynamic programming on a reduced version of the problem stays in the core, but only as a reference: it shows how
+far learning is from the optimum of the training MDP and how that optimum differs from performance on new patients.
+Table~\ref{tab:scope} shows what is core, what is now exploratory, and what is deferred.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Scope of the project after the feedback.}\label{tab:scope}
+\begin{tabular}{p{2.3cm}p{12.4cm}}
+\toprule
+\textbf{Part} & \textbf{Content} \\
+\midrule
+Core & One dataset (Breast Cancer Wisconsin, 569 patients, 10 tests). Maskable PPO; full-panel (B1), static-panel (B2),
+confidence-stopping (B3), cost-sensitive tree (B4) and random-order (B5) baselines; a small cost sweep
+($\lambda\in\{0.01,0.03,0.1,0.3,1,3\}$, $\rho\in\{1,5\}$); the asymmetric-cost experiment ($\rho\in\{1,5,20\}$ with a
+threshold-only control); the reduced exact DP and Q-learning reference. \\
+Exploratory (supplement) & Heart disease with real Turney costs, the cost-scheme check, cross-hospital transfer,
+prevalence shift, a withdrawn test, ablations, PPO calibration and the web demo. Reported, but not used for any
+conclusion. \\
+Deferred & Refer-to-specialist action, a single cost-conditioned policy, distillation into a tree, hard budgets,
+training with random test dropout. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Status against the plan}
+% ==================================================================
+A first run of all five experiments was finished before the feedback arrived. After the feedback I changed the
+protocol (Section~\ref{sec:protocol}) and re-ran everything in the core. Table~\ref{tab:status} lists the work items.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Work items and their status on November 23, 2026.}\label{tab:status}
+\begin{tabular}{p{6.4cm}p{2.2cm}p{6.0cm}}
+\toprule
+\textbf{Work item} & \textbf{Status} & \textbf{Evidence} \\
+\midrule
+Environment, data loaders, metric function, unit tests & Done & 33 unit tests pass \\
+Baselines B1--B5; B3 and B4 knobs chosen on validation & Done (revised) & Final report, Section 5.3 \\
+PPO cost sweep on breast cancer (6 $\lambda$ $\times$ 2 $\rho$ $\times$ 15 runs) & Done & 180 trained agents \\
+Reduced exact DP and Q-learning reference, tests chosen inside each split & Done (revised) & Final report, Section 6.3 \\
+Asymmetric-cost experiment with threshold-only control & Done (revised analysis) & Final report, Section 6.2 \\
+Patient-level statistics, cost at matched sensitivity, failed cases & Done (new) & Section~\ref{sec:results} \\
+Timing of a complete fold, resource statement & Done (new) & Section~\ref{sec:feasibility} \\
+Heart disease, robustness, ablations, web demo & Done, exploratory & Supplementary results \\
+Stretch goals & Deferred & Final report, Section 9 \\
+Advisor review of this package and final revisions & Open & Section~\ref{sec:next} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==================================================================
+\section{Feasibility: resources and timing}\label{sec:feasibility}
+% ==================================================================
+Everything runs on a CPU; no GPU is used. I timed one complete fold of the core experiment from scratch, with the result
+cache switched off: all baselines at both $\rho$ values (including the validation selection of B3 and B4) and twelve
+PPO agents (six $\lambda$ values $\times$ two $\rho$ values), each trained for 100{,}000 steps and evaluated on the held-out
+patients. Table~\ref{tab:timing} gives the measured times.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Measured run times (one CPU core per process; x86\_64, 2 logical CPUs, no GPU).}\label{tab:timing}
+\begin{tabular}{p{8.6cm}r}
+\toprule
+\textbf{Step} & \textbf{Time} \\
+\midrule
+All baselines on one fold, $\rho\in\{1,5\}$ & 5 s \\
+One PPO agent (100k steps, training + held-out evaluation) & 33 s \\
+\textbf{One complete fold} (baselines + 12 agents) & \textbf{6.7 min} \\
+Core cost sweep, 15 folds (3 seeds $\times$ 5 folds), one core / two cores & 1.7 h / 0.8 h \\
+Mean PPO training time over all 180 core agents & 34 s \\
+Reduced DP + Q-learning reference (5 splits, 3M episodes each) & about 15 min on two cores \\
+Patient-level analysis and all figures & about 2 min \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The whole core is one command, \texttt{python run\_all.py --core}. Every trained agent is cached under a hash of its
+configuration (486 agents are shipped), so the tables and figures can be rebuilt in a few minutes without
+retraining, and an interrupted run resumes where it stopped. Seeds are fixed (cross-validation seeds 0, 1, 2; tabular
+splits 0--4).
+
+% ==================================================================
+\section{Protocol: what is fixed where}\label{sec:protocol}
+% ==================================================================
+Every choice that depends on data is now made inside the training part of a fold, and the held-out patients are used
+only once, for evaluation (Table~\ref{tab:frozen}). Checking the earlier protocol against this rule found two leaks,
+both fixed: B3's stopping threshold had been chosen on the held-out runs, a known source of optimistic bias
+\citep{varma2006,cawley2010}, and the five tests of the reduced problem had
+been chosen once with all patients. A unit test now checks that scrambling the held-out labels does not change any
+validation-chosen threshold or tree depth.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Where each data-dependent choice is made. ``Fit'' = 80\% of the training fold, ``validation'' = the other 20\%.}\label{tab:frozen}
+\begin{tabular}{p{6.6cm}p{8.0cm}}
+\toprule
+\textbf{Choice} & \textbf{Made on} \\
+\midrule
+Feature standardisation & training fold \\
+Test order for B2, B3 and the prefix classifiers & training fold (B3/B4 knob selection: fit part only) \\
+B3 threshold $\tau$, B4 tree depth & validation split, per $\lambda$; then applied unchanged \\
+PPO checkpoint (early stopping) & validation split \\
+Reduced problem: which 5 tests, bin edges & the 400 training patients of each split \\
+Cost scheme (uniform), $\lambda$ and $\rho$ grids & fixed before any experiment \\
+PPO hyperparameters & a separate partition (seed 99) of the same patients; defaults kept \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Patients, not runs, are the unit.} The three seeds re-use the same 569 patients, so the 15 runs of a method are
+not independent. Each patient's outcome is averaged over the three seeds in which it was held out, and uncertainty comes
+from a bootstrap over patients, stratified by diagnosis \citep{efron1993}; run-level intervals would be too narrow,
+because cross-validation runs share training and test patients \citep{bengio2004}. Paired comparisons use per-patient differences and a sign-flip
+permutation test. Sensitivity differences are computed on the 212 patients with cancer, specificity differences on the
+357 without.
+
+\paragraph{Held-out frontier.} The full $\lambda$ and knob sweeps are shown as a held-out frontier, which is descriptive.
+Head-to-head claims use only operating points whose knobs were fixed on validation.
+
+% ==================================================================
+\section{Results so far}\label{sec:results}
+% ==================================================================
+
+\subsection{Q1: cost versus a full panel}
+Figure~\ref{fig:frontier} shows the held-out frontier and Table~\ref{tab:core_ops_1} the main operating points. Both
+adaptive methods reach a sensitivity around 0.93 at 16--22\% of the full-panel cost. Neither reaches the full panel:
+at $\lambda=0.1$, PPO loses $-$2.7 ($-$5.3 to $-$0.5) points of sensitivity ($p=0.036$) and
+$-$1.8 ($-$3.0 to $-$0.7) points of specificity ($p=0.004$), and B3 loses $-$3.0 ($-$5.3 to $-$0.8) points of
+sensitivity. Against B3 (Table~\ref{tab:core_paired}), PPO is significantly cheaper in 9 of
+10 settings, mainly because it seldom orders the whole panel (0.3\% of episodes against
+5.2\% for B3), but its expected cost is never significantly lower: the interval favours B3 in
+3 settings and contains zero in the other 7.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.93\linewidth]{core_frontier.png}
+  \caption{Held-out frontier on breast cancer. PPO (one agent per $\lambda$) and the validation-tuned B3 and B4 carry 95\%
+  patient-bootstrap intervals; thin lines are descriptive knob sweeps of B2, B3 and B5 on the held-out patients.}
+  \label{fig:frontier}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Breast cancer, $\rho=1$: operating points of PPO and the validation-tuned baselines.}
+\label{tab:core_ops_1}
+\begin{tabular}{rlrrllr}
+\toprule
+\textbf{$\lambda$} & \textbf{Method} & \textbf{Tests} & \textbf{Test cost} & \textbf{Sensitivity (95\% CI)} & \textbf{Specificity (95\% CI)} & \textbf{Expected cost (95\% CI)} \\
+\midrule
+0.03 & PPO & 2.02 & 0.202 & 0.929 (0.899--0.958) & 0.976 (0.963--0.988) & 0.048 (0.034--0.062) \\
+ & B3 (val.\ $\tau$) & 2.18 & 0.218 & 0.942 (0.915--0.965) & 0.991 (0.983--0.997) & 0.034 (0.024--0.045) \\
+0.1 & PPO & 1.60 & 0.160 & 0.931 (0.899--0.958) & 0.974 (0.962--0.986) & 0.058 (0.044--0.072) \\
+ & B3 (val.\ $\tau$) & 1.83 & 0.183 & 0.928 (0.899--0.956) & 0.988 (0.979--0.995) & 0.053 (0.040--0.066) \\
+0.3 & PPO & 1.21 & 0.121 & 0.895 (0.857--0.928) & 0.977 (0.964--0.988) & 0.090 (0.075--0.107) \\
+ & B3 (val.\ $\tau$) & 1.44 & 0.144 & 0.923 (0.893--0.953) & 0.984 (0.973--0.993) & 0.082 (0.068--0.096) \\
+-- & Full panel (LR) & 10.0 & 1.000 & 0.958 (0.931--0.980) & 0.992 (0.981--0.999) & see note \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize Held-out patients; each patient's outcome is averaged over the 3 seeds and the intervals come from a stratified patient bootstrap. Expected cost = misdiagnosis loss + $\lambda\times$test cost (lower is better). B3's threshold is chosen on the validation split of each training fold. The full panel's expected cost depends on $\lambda$ (it always pays 1); it is listed in the paired table.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Breast cancer: PPO minus B3 with $\tau$ chosen on validation, paired on the same held-out patients (negative cost differences favour PPO).}
+\label{tab:core_paired}
+\begin{tabular}{rrllllr}
+\toprule
+\textbf{$\rho$} & \textbf{$\lambda$} & \textbf{$\Delta$ test cost} & \textbf{$\Delta$ sensitivity (pts)} & \textbf{$\Delta$ specificity (pts)} & \textbf{$\Delta$ expected cost} & \textbf{$p$} \\
+\midrule
+1 & 0.01 & $-$0.065 ($-$0.080, $-$0.050) & +0.5 ($-$1.6, +2.5); $p{=}0.77$ & $-$1.8 ($-$2.9, $-$0.8); $p{<}0.001$ & +0.009 ($-$0.001, +0.019) & 0.089 \\
+ & 0.03 & $-$0.017 ($-$0.028, $-$0.006) & $-$1.3 ($-$3.0, +0.3); $p{=}0.20$ & $-$1.5 ($-$2.6, $-$0.5); $p{=}0.008$ & +0.014 (+0.005, +0.022) & 0.003 \\
+ & 0.1 & $-$0.023 ($-$0.033, $-$0.013) & +0.3 ($-$1.9, +2.4); $p{=}0.89$ & $-$1.4 ($-$2.5, $-$0.4); $p{=}0.01$ & +0.005 ($-$0.006, +0.017) & 0.325 \\
+ & 0.3 & $-$0.023 ($-$0.032, $-$0.014) & $-$2.8 ($-$6.0, +0.3); $p{=}0.08$ & $-$0.7 ($-$1.9, +0.3); $p{=}0.23$ & +0.008 ($-$0.004, +0.022) & 0.197 \\
+ & 1 & $-$0.013 ($-$0.018, $-$0.009) & +0.5 ($-$2.8, +3.6); $p{=}0.84$ & $-$1.2 ($-$2.8, +0.3); $p{=}0.14$ & $-$0.007 ($-$0.021, +0.008) & 0.335 \\
+5 & 0.01 & +0.030 (+0.016, +0.044) & $-$1.3 ($-$2.4, $-$0.3); $p{=}0.06$ & +3.3 (+1.6, +5.0); $p{<}0.001$ & +0.003 ($-$0.018, +0.028) & 0.778 \\
+ & 0.03 & $-$0.013 ($-$0.027, $-$0.000) & $-$3.1 ($-$5.2, $-$1.6); $p{<}0.001$ & +3.4 (+1.7, +5.3); $p{<}0.001$ & +0.037 (+0.006, +0.077) & 0.049 \\
+ & 0.1 & $-$0.051 ($-$0.065, $-$0.037) & $-$3.3 ($-$5.7, $-$1.3); $p{=}0.003$ & +2.6 (+0.7, +4.6); $p{=}0.007$ & +0.040 (+0.001, +0.088) & 0.074 \\
+ & 0.3 & $-$0.034 ($-$0.046, $-$0.023) & $-$1.1 ($-$2.4, $-$0.0); $p{=}0.15$ & +1.0 ($-$0.6, +2.7); $p{=}0.28$ & +0.004 ($-$0.020, +0.030) & 0.779 \\
+ & 1 & $-$0.042 ($-$0.052, $-$0.032) & $-$2.5 ($-$4.2, $-$0.9); $p{=}0.005$ & $-$0.7 ($-$2.9, +1.2); $p{=}0.52$ & +0.010 ($-$0.022, +0.044) & 0.584 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize One value per patient (mean over 3 seeds); 95\% stratified patient-bootstrap intervals; $p$ from a paired sign-flip permutation test (10{,}000 permutations). Sensitivity and specificity differences in percentage points.}
+\end{table}
+
+\paragraph{Cost at matched sensitivity.} Table~\ref{tab:core_matched} reads the frontier at fixed sensitivity targets,
+requiring specificity $\ge$0.95 so that ``call everyone sick'' cannot qualify. At a target of 0.93, PPO and B3 cost
+0.160 and 0.168 (difference $-$0.008 ($-$0.160, +0.117)). The full panel's sensitivity, 0.958, is
+reached by a single PPO operating point ($\rho{=}5$, $\lambda{=}0.01$, cost 0.297, specificity 0.972), and only
+in 63\% of the bootstrap replicates. I report this but do not count it as a match.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Cost at matched sensitivity: the cheapest held-out operating point of each method family that reaches the sensitivity target while keeping specificity $\ge$0.95.}
+\label{tab:core_matched}
+\begin{tabular}{llllrrrr}
+\toprule
+\textbf{Sensitivity target} & \textbf{Family} & \textbf{Operating point} & \textbf{Test cost (95\% CI)} & \textbf{Sens.} & \textbf{Spec.} & \textbf{Tests} & \textbf{Feasible} \\
+\midrule
+$\ge$0.958 (full panel) & PPO & $\rho{=}5$, $\lambda{=}0.01$ & 0.297 (0.157--0.311) & 0.959 & 0.972 & 2.97 & 63\% \\
+ & B3 confidence stopping & $\rho{=}1$, $\tau{=}0$ & 0.999 (0.155--1.000) & 0.958 & 0.992 & 9.99 & 100\% \\
+ & B5 random order & $\rho{=}5$, $\tau{=}0.05$ & 0.444 (0.269--0.990) & 0.970 & 0.951 & 4.44 & 76\% \\
+ & B2 static panel & $\rho{=}1$, $k{=}10$ & 1.000 (0.398--1.000) & 0.958 & 0.992 & 10.00 & 100\% \\
+ & B4 decision tree & none & -- & -- & -- & -- & 0\% \\
+ & Full panel (LR) & $\rho{=}1$ & 1.000 (1.000--1.000) & 0.958 & 0.992 & 10.00 & 100\% \\
+ & \textit{PPO $-$ B3} &  & $-$0.702 ($-$0.833, +0.128) &  &  &  &  \\
+$\ge$0.95 & PPO & $\rho{=}5$, $\lambda{=}0.01$ & 0.297 (0.155--0.309) & 0.959 & 0.972 & 2.97 & 78\% \\
+ & B3 confidence stopping & $\rho{=}1$, $\tau{=}0.02$ & 0.349 (0.137--1.000) & 0.954 & 0.994 & 3.49 & 80\% \\
+ & B5 random order & $\rho{=}5$, $\tau{=}0.05$ & 0.444 (0.263--0.990) & 0.970 & 0.951 & 4.44 & 86\% \\
+ & B2 static panel & $\rho{=}1$, $k{=}10$ & 1.000 (0.300--1.000) & 0.958 & 0.992 & 10.00 & 76\% \\
+ & B4 decision tree & none & -- & -- & -- & -- & 0\% \\
+ & Full panel (LR) & $\rho{=}1$ & 1.000 (1.000--1.000) & 0.958 & 0.992 & 10.00 & 75\% \\
+ & \textit{PPO $-$ B3} &  & $-$0.052 ($-$0.710, +0.127) &  &  &  &  \\
+$\ge$0.93 & PPO & $\rho{=}1$, $\lambda{=}0.1$ & 0.160 (0.122--0.304) & 0.931 & 0.974 & 1.60 & 99\% \\
+ & B3 confidence stopping & $\rho{=}1$, $\tau{=}0.15$ & 0.168 (0.135--0.363) & 0.940 & 0.989 & 1.68 & 99\% \\
+ & B5 random order & $\rho{=}1$, $\tau{=}0.1$ & 0.271 (0.222--0.459) & 0.936 & 0.970 & 2.71 & 99\% \\
+ & B2 static panel & $\rho{=}1$, $k{=}3$ & 0.300 (0.200--1.000) & 0.934 & 0.981 & 3.00 & 98\% \\
+ & B4 decision tree & none & -- & -- & -- & -- & 4\% \\
+ & Full panel (LR) & $\rho{=}1$ & 1.000 (1.000--1.000) & 0.958 & 0.992 & 10.00 & 98\% \\
+ & \textit{PPO $-$ B3} &  & $-$0.008 ($-$0.160, +0.117) &  &  &  &  \\
+$\ge$0.90 & PPO & $\rho{=}1$, $\lambda{=}0.1$ & 0.160 (0.107--0.170) & 0.931 & 0.974 & 1.60 & 100\% \\
+ & B3 confidence stopping & $\rho{=}1$, $\tau{=}0.2$ & 0.146 (0.115--0.169) & 0.928 & 0.983 & 1.46 & 100\% \\
+ & B5 random order & $\rho{=}1$, $\tau{=}0.15$ & 0.229 (0.192--0.284) & 0.912 & 0.971 & 2.29 & 100\% \\
+ & B2 static panel & $\rho{=}1$, $k{=}3$ & 0.300 (0.200--0.300) & 0.934 & 0.981 & 3.00 & 100\% \\
+ & B4 decision tree & $\rho{=}1$, $\text{depth}{=}4$ & 0.296 (0.195--0.364) & 0.901 & 0.951 & 2.96 & 40\% \\
+ & Full panel (LR) & $\rho{=}1$ & 1.000 (1.000--1.000) & 0.958 & 0.992 & 10.00 & 100\% \\
+ & \textit{PPO $-$ B3} &  & +0.014 ($-$0.042, +0.038) &  &  &  &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize Operating points pooled over $\rho\in\{1,5\}$ and each family's knob. This reads the held-out frontier and is descriptive: the point is selected on the evaluated patients, for every family alike. The interval re-selects the point in each of 1{,}000 patient-bootstrap replicates; ``Feasible'' is the share of replicates in which any point qualified.}
+\end{table}
+
+\paragraph{Failed cases.} 22 patients are misdiagnosed by PPO ($\lambda=0.1$, $\rho=1$) in at least two of
+three seeds: 14 missed cancers and 8 false alarms (Figure~\ref{fig:failed}). The missed cancers
+typically stop early (2.2 tests on average; 7 of 14 stop after at most two),
+and 9 of them would have been called malignant by the full-panel model, so more testing would have helped
+them. Only 5 are also missed by the full panel, but 10 are also missed by B3: the two
+adaptive methods fail on largely the same patients. False alarms are the opposite case: long, conflicting paths
+(4.1 tests on average).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{core_failed_cases.png}
+  \caption{Left: every patient PPO misdiagnoses in $\ge$2 of 3 seeds, by the out-of-fold probability of a full-panel
+  model and the number of tests PPO ordered. Right: tests per patient for PPO and B3 ($\lambda=0.1$, $\rho=1$).}
+  \label{fig:failed}
+\end{figure}
+
+\subsection{Q2: asymmetric error costs}
+Raising $\rho$ changes where tests go (Figure~\ref{fig:caution}, Table~\ref{tab:q2quint}). At $\rho=5$, PPO orders
+0.39 extra tests per patient: +0.83 in the most ambiguous fifth and +0.24 in the
+clearest fifth (difference +0.59 (+0.32, +0.89)). At $\rho=20$ the gap grows to +1.15 (+0.81, +1.49). The exact optimum
+of the reduced problem shows the same direction but a weaker gradient (+0.21 (+0.03, +0.40) at $\rho=5$).
+
+The threshold-only control (Table~\ref{tab:q2ctrl}) asks whether this extra evidence pays off. For PPO at $\rho=5$ the
+difference in expected cost is +0.019 ($-$0.020, +0.063) ($p=0.411$), and at $\rho=20$ it is
+$-$0.108 ($-$0.243, +0.040) ($p=0.166$). For the exact optimum at $\rho=20$ the extra testing \emph{raises}
+held-out cost by +0.187 (+0.047, +0.349) ($p=0.011$): it is optimal for the training patients, not for new ones.
+So far, asymmetric penalties change evidence gathering, but I cannot show that the change is better than moving the
+threshold.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{core_caution.png}
+  \caption{Left and centre: extra tests per patient at $\rho=5$ and $\rho=20$ relative to $\rho=1$, by ambiguity
+  quintile (95\% patient-bootstrap intervals). Right: expected cost of the policy trained at $\rho$ minus that of the
+  threshold-only control (bars below zero would mean the extra evidence paid off).}
+  \label{fig:caution}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Q2: extra tests per patient when a missed cancer costs $\rho$ instead of 1 false alarm, by ambiguity quintile of the held-out patient (95\% patient-bootstrap CI).}
+\label{tab:q2quint}
+\begin{tabular}{lllll}
+\toprule
+\textbf{Ambiguity quintile} & \textbf{PPO $\rho{=}5$} & \textbf{PPO $\rho{=}20$} & \textbf{Exact $\rho{=}5$} & \textbf{Exact $\rho{=}20$} \\
+\midrule
+1 (most ambiguous) & 0.83 (0.56--1.12) & 1.29 (0.94--1.65) & 0.49 (0.33--0.65) & 0.64 (0.44--0.84) \\
+2 & 0.47 (0.34--0.61) & 1.15 (0.91--1.38) & 0.47 (0.33--0.62) & 0.89 (0.71--1.09) \\
+3 & 0.24 (0.16--0.32) & 0.57 (0.45--0.69) & 0.41 (0.29--0.55) & 0.83 (0.64--1.03) \\
+4 & 0.18 (0.11--0.25) & 0.38 (0.27--0.50) & 0.47 (0.38--0.57) & 0.81 (0.67--0.96) \\
+5 (clearest) & 0.24 (0.19--0.29) & 0.14 (0.08--0.19) & 0.28 (0.21--0.37) & 0.40 (0.31--0.49) \\
+\textit{all patients} & 0.39 & 0.71 & 0.42 & 0.71 \\
+\textit{quintile 1 $-$ 5} & +0.59 (+0.32, +0.89) & +1.15 (+0.81, +1.49) & +0.21 (+0.03, +0.40) & +0.24 (+0.03, +0.46) \\
+\textit{slope on ambiguity rank} & $-$0.72 ($-$1.05, $-$0.42) & $-$1.51 ($-$1.90, $-$1.11) & $-$0.22 ($-$0.42, $-$0.02) & $-$0.24 ($-$0.50, +0.00) \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize Ambiguity is $|\mathrm{logit}\,p|$ of a full-panel logistic regression fit on the same training data (quintile 1 = smallest = hardest). PPO: breast cancer, 10 tests, $\lambda=0.1$, 569 patients averaged over 3 seeds. Exact: optimal policy of the reduced 5-test problem, 482 patients that were held out in at least one of 5 splits. A negative slope means the extra tests go to the hard cases.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Q2: the policy trained (or solved) at $\rho$ minus the threshold-only control, on held-out patients. The control keeps the $\rho=1$ test paths and only re-decides the diagnosis with the Bayes rule for $\rho$.}
+\label{tab:q2ctrl}
+\begin{tabular}{lrrllll}
+\toprule
+\textbf{Policy} & \textbf{$\rho$} & \textbf{$\Delta$ tests} & \textbf{$\Delta$ sens.\ (pts)} & \textbf{$\Delta$ spec.\ (pts)} & \textbf{$\Delta$ exp.\ cost (95\% CI)} & \textbf{$p$} \\
+\midrule
+PPO, 569 patients & 5 & +0.39 & $-$3.0 ($-$5.2, $-$0.9) & +6.4 (+4.3, +8.7) & +0.019 ($-$0.020, +0.063) & 0.411 \\
+ & 20 & +0.71 & $-$2.2 ($-$4.1, $-$0.5) & +44.4 (+40.6, +48.4) & $-$0.108 ($-$0.243, +0.040) & 0.166 \\
+Exact optimum, 482 patients & 5 & +0.42 & -- & -- & +0.005 ($-$0.045, +0.050) & 0.837 \\
+ & 20 & +0.71 & -- & -- & +0.187 (+0.047, +0.349) & 0.011 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize Expected cost at that $\rho$ (lower is better), so a negative difference means the extra evidence paid off. Paired per patient; patient-bootstrap intervals and sign-flip $p$-values.}
+\end{table}
+
+\subsection{Reference: training-MDP optimum versus held-out patients}
+On the reduced problem (5 tests chosen inside each split, 3 bins, about 675 reachable states), backward
+induction gives the exact optimum of the MDP the learners train on. Table~\ref{tab:ref} separates the two kinds of error.
+Q-learning ends 0.2--6.9\% above the optimum on the training MDP (within 2\% in
+1 of 5 splits for the GLIE schedule). The optimum itself costs 2.5 times more on held-out
+patients than on the training patients. PPO is 8--26\% worse than the optimum on the
+training MDP, yet its held-out cost is lower in all five splits: $-$0.060 ($-$0.116, $-$0.003) per patient ($p=0.031$),
+significant on its own in 1 split.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Reference: learned policies vs.\ the exact optimum of the empirical training MDP (reduced problem, 5 random 400/169 splits, $\lambda=0.1$, $\rho=5$). Tests and bin edges are chosen on each split's training patients.}
+\label{tab:ref}
+\begin{tabular}{lrrrrrlrr}
+\toprule
+\textbf{Policy} & \textbf{\% above opt.} & \textbf{Range} & \textbf{$\le$2\%} & \textbf{Train cost} & \textbf{Held-out cost} & \textbf{$\Delta$ held-out vs exact} & \textbf{$p$} & \textbf{Better} \\
+\midrule
+Q-learning, $\varepsilon$ floor & 3.7 & 0.2--6.9 & 1/5 & 0.116 & 0.286 & +0.004 ($-$0.005, +0.013) & 0.442 & 2/5 \\
+Q-learning, GLIE & 3.1 & 1.3--6.8 & 1/5 & 0.115 & 0.284 & +0.009 ($-$0.013, +0.035) & 0.613 & 1/5 \\
+Maskable PPO & 14.9 & 7.9--25.6 & 0/5 & 0.128 & 0.206 & $-$0.060 ($-$0.116, $-$0.003) & 0.031 & 5/5 \\
+Exact optimal policy & 0.0 & -- & 5/5 & 0.111 & 0.282 & -- &  & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{0.95\linewidth}{\footnotesize ``\% above opt.'': expected cost on the training MDP relative to its exact optimum after 3 million episodes (Q-learning) or 300k steps (PPO). ``Held-out cost'': on the 169 held-out patients of each split. $\Delta$: learned minus exact expected cost per held-out patient (negative = learned is better), patient means over splits with bootstrap CI; ``Better'': splits in which the learned policy's held-out cost is lower than the exact policy's.}
+\end{table}
+
+% ==================================================================
+\section{What did not work}
+% ==================================================================
+\begin{itemize}
+  \item \textbf{PPO does not beat a simple adaptive rule.} With B3's threshold chosen on validation, PPO is cheaper but
+        not better in expected cost. The earlier claim that B3 was clearly better rested on a threshold chosen in
+        hindsight; neither method wins once both are tuned fairly.
+  \item \textbf{No adaptive method matches the full panel.} About three points of sensitivity are lost at 16--18\% of
+        the cost. Whether that trade is acceptable is a clinical question, not a statistical one.
+  \item \textbf{More evidence at high $\rho$ is not yet shown to help.} The behaviour changes in the expected direction,
+        but the held-out benefit over the threshold-only control is not significant, and for the exact optimum it is
+        negative.
+  \item \textbf{The proposal's success criteria S1 and S2 are not met} (S1: full-panel sensitivity within one point at
+        $\le$50\% cost and not dominated by B3; S2: Q-learning within 2\% of the optimum on $\ge$4 of 5 splits).
+\end{itemize}
+
+% ==================================================================
+\section{Next steps}\label{sec:next}
+% ==================================================================
+\begin{enumerate}
+  \item Advisor review of this package (progress report, revised final report, response to feedback, supplementary
+        results, code and demo).
+  \item Revise the documents and, if requested, add analyses within the existing core (no new datasets).
+  \item Final submission and presentation on the course schedule.
+\end{enumerate}
+The stretch goals stay deferred. If time remains after the review, the most useful addition would be a hybrid agent in
+which the policy chooses tests and a calibrated classifier makes the final call, because the failed-case analysis shows
+that most of PPO's missed cancers stop too early rather than test the wrong thing.
+
+\paragraph{Risks.} The main risk is over-reading small differences: the data have 569 patients, so a difference of one or
+two points of sensitivity is about two to four patients with cancer. All claims are therefore stated with patient-level
+intervals, and conclusions are limited to the core dataset.
+
+\bibliography{refs}
+\end{document}

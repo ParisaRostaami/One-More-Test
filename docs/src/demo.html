@@ -1,0 +1,1064 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>One More Test?</title>
+<meta name="description" content="Play against a reinforcement-learning agent that decides which breast-biopsy measurements to order before diagnosing, see what it weighs at every step, and explore the study's results.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a diagnostic workbench. Play and Watch share the bench: the test tray
+   and the agent's reasoning (left) and the decision desk (right: evidence,
+   cost, diagnosis, score), stacking to one column on phones. Results is a
+   dashboard of the study's patient-level numbers.
+   Palette from the H&E stain used on cytology slides: hematoxylin blue-violet
+   marks the agent, eosin rose marks the player. Other methods take earth tones. */
+:root {
+  --bg: #f6f6f9;          /* slide glass */
+  --surface: #ffffff;
+  --ink: #1d1e2c;
+  --muted: #5c5f71;
+  --line: #dddee8;
+  --grid: #ebebf2;
+  --hema: #3d4494;        /* hematoxylin: the agent / PPO */
+  --hema-2: #8d93cf;      /* lighter hematoxylin: second series */
+  --eosin: #b9406f;       /* eosin: the player */
+  --b3: #b8641d;          /* confidence stopping */
+  --b4: #8c7a14;          /* decision tree */
+  --full: #3b3c4a;        /* full panel */
+  --benign: #2d7a67;
+  --malignant: #b0442f;
+  --band-benign: rgba(45, 122, 103, .22);
+  --band-malignant: rgba(176, 68, 47, .22);
+  --hema-soft: rgba(61, 68, 148, .10);
+  --eosin-soft: rgba(185, 64, 111, .10);
+  --tip-bg: #1d1e2c;
+  --tip-fg: #f6f6f9;
+  --font-display: "Newsreader", "Times New Roman", Georgia, serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15161f; --surface: #1d1f2b; --ink: #ecedf5; --muted: #a4a7ba; --line: #2f3242; --grid: #262836;
+    --hema: #9ea5f0; --hema-2: #5c63a8; --eosin: #ec8db2; --b3: #f0a35e; --b4: #d6c46a; --full: #d9dae6;
+    --benign: #6cc7ae; --malignant: #ef8b74;
+    --band-benign: rgba(108, 199, 174, .25); --band-malignant: rgba(239, 139, 116, .25);
+    --hema-soft: rgba(158, 165, 240, .14); --eosin-soft: rgba(236, 141, 178, .14);
+    --tip-bg: #ecedf5; --tip-fg: #15161f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15161f; --surface: #1d1f2b; --ink: #ecedf5; --muted: #a4a7ba; --line: #2f3242; --grid: #262836;
+  --hema: #9ea5f0; --hema-2: #5c63a8; --eosin: #ec8db2; --b3: #f0a35e; --b4: #d6c46a; --full: #d9dae6;
+  --benign: #6cc7ae; --malignant: #ef8b74;
+  --band-benign: rgba(108, 199, 174, .25); --band-malignant: rgba(239, 139, 116, .25);
+  --hema-soft: rgba(158, 165, 240, .14); --eosin-soft: rgba(236, 141, 178, .14);
+  --tip-bg: #ecedf5; --tip-fg: #15161f;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+}
+.wrap {
+  max-width: 1160px; margin: 0 auto; padding-block: 28px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1.05; letter-spacing: -.01em; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.08rem; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--hema); outline-offset: 2px; }
+
+/* ---------- header and view switch ---------- */
+header.top { display: grid; gap: 10px; margin-bottom: 20px; }
+.lede { max-width: 70ch; color: var(--muted); }
+.note { font-size: .8rem; color: var(--muted); }
+.views { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.views a {
+  text-decoration: none; color: var(--muted); font-weight: 600; padding: 9px 14px 10px;
+  border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.views a:hover { color: var(--ink); }
+.views a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.views a[data-view="watch"][aria-current="page"] { border-bottom-color: var(--hema); }
+.views a[data-view="play"][aria-current="page"] { border-bottom-color: var(--eosin); }
+
+/* ---------- controls ---------- */
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.patient-nav { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 6px 12px; }
+.btn:hover { border-color: var(--muted); }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn.primary { background: var(--hema); border-color: var(--hema); color: var(--surface); }
+.keys { font-size: .78rem; color: var(--muted); }
+.keys kbd { font-family: var(--font-data); font-size: .75rem; border: 1px solid var(--line); border-bottom-width: 2px;
+  border-radius: 4px; padding: 0 5px; background: var(--surface); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--surface); flex-wrap: wrap; }
+.seg button { border: 0; background: transparent; padding: 4px 12px; border-radius: 999px; font-weight: 500; color: var(--muted); font-size: .88rem; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* ---------- workbench ---------- */
+.bench { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+@media (max-width: 860px) { .bench { grid-template-columns: minmax(0, 1fr); } }
+.left { display: grid; gap: 16px; min-width: 0; }
+.tray { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+@media (max-width: 520px) {
+  .tray { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile { min-height: 96px; padding: 8px 9px; }
+  .meas { grid-template-columns: 2.6em minmax(0, 1fr) auto; }
+}
+.tile { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 10px 12px;
+  display: grid; gap: 6px; min-height: 120px; position: relative; text-align: left; }
+.tile .name { font-weight: 600; text-transform: capitalize; }
+.tile .cost { font-size: .78rem; color: var(--muted); }
+.tile.order { cursor: pointer; }
+.tile.order:hover { border-color: var(--eosin); }
+.tile.locked { cursor: default; }
+.tile.next-pick { border-color: var(--hema); border-style: dashed; }
+.tile.revealed.by-user { border-color: var(--eosin); background: var(--eosin-soft); }
+.tile.revealed.by-agent { border-color: var(--hema); background: var(--hema-soft); }
+.badge { position: absolute; top: 8px; right: 10px; font-family: var(--font-data); font-size: .75rem;
+  border-radius: 999px; padding: 1px 7px; background: var(--ink); color: var(--bg); }
+.tile .hint { align-self: end; font-size: .8rem; color: var(--muted); }
+.tile .key { position: absolute; top: 8px; right: 10px; font-family: var(--font-data); font-size: .72rem; color: var(--muted); }
+.meas { display: grid; grid-template-columns: 3.3em minmax(0, 1fr) auto; gap: 6px; align-items: center; font-size: .78rem; }
+.meas .stat { color: var(--muted); }
+.range { position: relative; height: 10px; border-radius: 3px; background: var(--bg); }
+.range .b, .range .m { position: absolute; top: 0; bottom: 0; border-radius: 3px; }
+.range .b { background: var(--band-benign); }
+.range .m { background: var(--band-malignant); }
+.range .v { position: absolute; top: -3px; width: 3px; height: 16px; border-radius: 2px; background: var(--ink); }
+
+.desk { display: grid; gap: 14px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); }
+@media (max-width: 860px) { .desk { position: static; } }
+.panel { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px 16px; display: grid; gap: 10px; min-width: 0; }
+.meter { position: relative; height: 16px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--benign), var(--line) 50%, var(--malignant)); }
+.meter .needle { position: absolute; top: -4px; width: 4px; height: 24px; border-radius: 2px; background: var(--ink); transition: left .35s ease; }
+.meter-ends { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); margin-top: 8px; gap: 8px; }
+.ledger { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: .9rem; }
+.costbar { height: 8px; background: var(--bg); border-radius: 999px; overflow: hidden; }
+.costbar span { display: block; height: 100%; background: var(--eosin); width: 0; transition: width .3s; }
+.costbar.agent span { background: var(--hema); }
+.decide { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.decide button { border-radius: 8px; padding: 10px; font-weight: 600; border: 1px solid; background: var(--surface); }
+.decide .ben { border-color: var(--benign); color: var(--benign); }
+.decide .mal { border-color: var(--malignant); color: var(--malignant); }
+.decide button:disabled { opacity: .4; cursor: default; }
+.verdict { display: grid; gap: 8px; font-size: .92rem; }
+.verdict .row { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); gap: 8px; }
+.pill { display: inline-block; border-radius: 999px; padding: 0 8px; font-size: .8rem; font-weight: 600; }
+.pill.ok { background: var(--band-benign); color: var(--benign); }
+.pill.bad { background: var(--band-malignant); color: var(--malignant); }
+.who-you { color: var(--eosin); font-weight: 600; }
+.who-agent { color: var(--hema); font-weight: 600; }
+.score { display: grid; grid-template-columns: auto 1fr 1fr; gap: 4px 12px; font-size: .88rem; align-items: baseline; }
+
+/* ---------- the agent's reasoning ---------- */
+.mind-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between; }
+.switch { display: inline-flex; align-items: center; gap: 8px; font-size: .88rem; color: var(--muted); cursor: pointer; }
+.switch input { accent-color: var(--hema); width: 16px; height: 16px; }
+.split { display: flex; height: 22px; border-radius: 6px; overflow: hidden; font-size: .75rem; font-weight: 600; }
+.split span { display: flex; align-items: center; padding-inline: 8px; white-space: nowrap; overflow: hidden; color: var(--surface); }
+.split .go { background: var(--hema); }
+.split .stop { background: var(--full); }
+.acts { display: grid; gap: 3px; }
+.act { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3.6em; gap: 10px; align-items: center; font-size: .82rem; }
+@media (max-width: 520px) { .act { grid-template-columns: 7.4em minmax(0, 1fr) 3.4em; gap: 6px; } }
+.act .nm { text-transform: capitalize; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.act .track { height: 12px; background: var(--bg); border-radius: 3px; overflow: hidden; }
+.act .fill { height: 100%; background: var(--hema-2); border-radius: 3px; transition: width .3s ease; }
+.act.top .fill { background: var(--hema); }
+.act.top .nm { font-weight: 600; }
+.act.dx-ben .fill { background: var(--benign); }
+.act.dx-mal .fill { background: var(--malignant); }
+.act.done { color: var(--muted); }
+.act.done .track { background: repeating-linear-gradient(45deg, var(--bg), var(--bg) 4px, var(--line) 4px, var(--line) 6px); }
+.act .pc { text-align: right; }
+.group-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; margin-top: 6px; }
+.why { font-size: .86rem; color: var(--muted); max-width: 72ch; }
+.why strong { color: var(--ink); font-weight: 600; }
+.trace { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: .84rem; counter-reset: step; }
+.trace li { display: grid; grid-template-columns: 1.6em minmax(0, 1fr) auto; gap: 8px; align-items: baseline; counter-increment: step; }
+.trace li::before { content: counter(step); font-family: var(--font-data); color: var(--muted); font-size: .78rem; }
+.trace .pm { font-family: var(--font-data); color: var(--muted); font-size: .78rem; white-space: nowrap; }
+.mind-off { font-size: .86rem; color: var(--muted); }
+
+/* ---------- results dashboard ---------- */
+.res { display: grid; gap: 20px; }
+.res-intro { max-width: 78ch; color: var(--muted); }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .kpis { grid-template-columns: minmax(0, 1fr); } }
+.kpi { border-top: 3px solid var(--line); padding-top: 8px; display: grid; gap: 2px; align-content: start; }
+.kpi.agent { border-top-color: var(--hema); }
+.kpi .big { font-family: var(--font-data); font-size: 1.55rem; font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: .82rem; color: var(--muted); }
+.state { display: inline-block; border-radius: 999px; padding: 0 8px; font-size: .74rem; font-weight: 600; justify-self: start; }
+.state.neutral { background: var(--grid); color: var(--muted); }
+.state.down { background: var(--band-malignant); color: var(--malignant); }
+.state.up { background: var(--band-benign); color: var(--benign); }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .cards { grid-template-columns: minmax(0, 1fr); } }
+.card { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px 16px 12px; display: grid; gap: 10px; min-width: 0; align-content: start; }
+.card.wide { grid-column: 1 / -1; }
+.card-head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+.card .takeaway { font-size: .88rem; color: var(--muted); max-width: 80ch; }
+.card .takeaway strong { color: var(--ink); font-weight: 600; }
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--muted); font-family: var(--font-body); font-size: 11px; }
+.chart .gridline { stroke: var(--grid); stroke-width: 1; }
+.chart .axis { stroke: var(--line); stroke-width: 1; }
+.chart .zero { stroke: var(--muted); stroke-width: 1; }
+.chart .pt { cursor: pointer; }
+.chart .pt:focus { outline: none; }
+.chart .pt:focus-visible, .chart .pt.hot { stroke: var(--ink); stroke-width: 2; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .8rem; color: var(--muted); }
+.legend button { display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; padding: 2px 0; color: var(--muted); font-size: .8rem; }
+.legend button[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+.legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.legend i.dot { width: 9px; height: 9px; border-radius: 50%; }
+.tip { position: absolute; pointer-events: none; background: var(--tip-bg); color: var(--tip-fg); border-radius: 8px;
+  padding: 7px 10px; font-size: .78rem; line-height: 1.4; max-width: 240px; z-index: 5; transform: translate(-50%, calc(-100% - 12px)); }
+.tip .num { font-size: .76rem; }
+.tablewrap { overflow-x: auto; }
+table.mini { border-collapse: collapse; font-size: .82rem; width: 100%; }
+table.mini th, table.mini td { padding: 4px 8px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.mini th:first-child, table.mini td:first-child { text-align: left; }
+table.mini th { font-weight: 600; color: var(--muted); font-size: .76rem; }
+
+/* ---------- explainer ---------- */
+.explain { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+.explain p { color: var(--muted); max-width: 62ch; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
+.fact { border-top: 2px solid var(--hema); padding-top: 6px; }
+.fact .big { font-family: var(--font-data); font-size: 1.35rem; }
+footer { margin-top: 36px; font-size: .82rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+@media (prefers-reduced-motion: reduce) { .meter .needle, .costbar span, .act .fill { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="label">Reinforcement learning · sequential diagnosis</span>
+    <h1>One More Test?</h1>
+    <p class="lede">Each breast-mass biopsy below is described by ten measurements of its cell nuclei. Every
+      measurement you order costs something. Order as few as you dare, then diagnose. A reinforcement-learning agent
+      faced the same choice: play against it, watch what it weighs at every step, or look at the study's results.</p>
+    <p class="note">Research demo on public, de-identified data (Breast Cancer Wisconsin, UCI). Not a clinical tool.
+      Exploratory showcase: the agent here is one of 180 trained in the study.</p>
+  </header>
+
+  <nav class="views" aria-label="Views">
+    <a href="#play" data-view="play">Beat the agent</a>
+    <a href="#watch" data-view="watch">Watch the agent think</a>
+    <a href="#results" data-view="results">Study results</a>
+  </nav>
+
+  <!-- ================= Play / Watch ================= -->
+  <section id="bench-view" aria-label="Diagnosis workbench">
+    <div class="controls">
+      <div class="patient-nav">
+        <button class="btn" id="prev" type="button" aria-label="Previous patient">&larr;</button>
+        <span id="patient-label" class="num">Patient</span>
+        <button class="btn" id="next" type="button" aria-label="Next patient">&rarr;</button>
+        <button class="btn" id="random" type="button">Random patient</button>
+        <button class="btn" id="restart" type="button">Restart patient</button>
+      </div>
+      <p class="keys" id="keys"></p>
+    </div>
+
+    <div class="bench">
+      <div class="left">
+        <section aria-label="Tests">
+          <div class="tray" id="tray"></div>
+          <p class="note" style="margin-top:10px">Bars show the typical range (10th&ndash;90th percentile) of each value in
+            <span style="color:var(--benign);font-weight:600">benign</span> and
+            <span style="color:var(--malignant);font-weight:600">malignant</span> training cases; the dark tick is this patient.</p>
+        </section>
+
+        <section class="panel" id="mind" aria-label="The agent's reasoning">
+          <div class="mind-head">
+            <h3>What the agent weighs now</h3>
+            <label class="switch" id="peek-wrap"><input type="checkbox" id="peek"> Peek at the agent</label>
+          </div>
+          <div id="mind-body"></div>
+        </section>
+      </div>
+
+      <aside class="desk">
+        <div class="panel">
+          <div class="label">Evidence so far</div>
+          <div>
+            <div class="meter" aria-hidden="true"><div class="needle" id="needle"></div></div>
+            <div class="meter-ends"><span>benign</span><span id="pval" class="num">P(malignant) = 0.37</span><span>malignant</span></div>
+          </div>
+          <p class="note">From a helper logistic model that accepts any subset of tests. It helps you read the evidence;
+            the agent decides with its own network and never sees this number.</p>
+        </div>
+
+        <div class="panel">
+          <div class="label">Cost</div>
+          <div class="ledger">
+            <span id="cost-who">Your tests</span><span class="num" id="cost-val">0 / 10 &middot; 0.00</span>
+          </div>
+          <div class="costbar" id="costbar"><span id="costfill"></span></div>
+          <p class="note">Full panel = 1.00. Each test costs 0.10 (uniform, simulated costs).</p>
+        </div>
+
+        <div class="panel" id="decide-panel">
+          <div class="label" id="decide-label">Your diagnosis</div>
+          <div class="decide" id="play-controls">
+            <button class="ben" id="dx-benign" type="button">Benign</button>
+            <button class="mal" id="dx-malignant" type="button">Malignant</button>
+          </div>
+          <div class="decide" id="watch-controls" hidden>
+            <button class="btn" id="step" type="button">Next step</button>
+            <button class="btn primary" id="autoplay" type="button">Play</button>
+          </div>
+          <div class="verdict" id="verdict" hidden></div>
+        </div>
+
+        <div class="panel">
+          <div class="label">Your score vs the agent (patients you diagnosed)</div>
+          <div class="score" id="score"></div>
+          <button class="btn" id="reset-score" type="button">Reset score</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= Results ================= -->
+  <section id="results-view" class="res" aria-label="Study results" hidden>
+    <p class="res-intro" id="res-intro"></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="cards">
+      <article class="card wide">
+        <div class="card-head">
+          <h3>Q1 · Cost versus accuracy on held-out patients</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <div class="seg" role="group" aria-label="Penalty for a missed cancer" id="rho-seg"></div>
+            <div class="seg" role="group" aria-label="Metric" id="metric-seg"></div>
+          </div>
+        </div>
+        <div class="legend" id="frontier-legend"></div>
+        <div class="chart" id="frontier"></div>
+        <p class="takeaway" id="frontier-take"></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Q1 · PPO minus confidence stopping</h3>
+          <div class="seg" role="group" aria-label="Difference shown" id="diff-seg"></div>
+        </div>
+        <div class="chart" id="forest"></div>
+        <p class="takeaway" id="forest-take"></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Q2 · Who gets the extra tests?</h3>
+          <div class="seg" role="group" aria-label="Policy" id="q2-seg"></div>
+        </div>
+        <div class="legend" id="q2-legend"></div>
+        <div class="chart" id="q2"></div>
+        <p class="takeaway" id="q2-take"></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head"><h3>Reference · Optimal on training patients, not on new ones</h3></div>
+        <div class="legend" id="ref-legend"></div>
+        <div class="chart" id="ref"></div>
+        <p class="takeaway" id="ref-take"></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head"><h3>Where the agent fails</h3></div>
+        <div id="failed"></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="explain">
+    <div>
+      <h2>What the agent learned</h2>
+      <p style="margin-top:8px">The agent is a Maskable PPO policy (a 2&times;64 network) trained on the other 455
+        patients of its cross-validation fold. It pays &lambda;&middot;cost for each test (&lambda; = 0.1) and loses 1 for
+        a wrong diagnosis. It learned to stop early on clear cases and to keep testing on ambiguous ones. It runs live in
+        your browser; the patients here are held-out cases it never saw during training.</p>
+      <div class="facts" id="facts"></div>
+    </div>
+    <div>
+      <h2>How to read this</h2>
+      <p style="margin-top:8px">Each tile is one nuclear characteristic measured on the biopsy image; ordering it
+        reveals its mean, standard error and worst (largest) value. Because all ten come from one image, the costs are
+        simulated. In <em>Watch the agent think</em>, the bars are the agent's own probabilities for each move: it always
+        takes the tallest one. Over all held-out patients this agent is about as good as a simple confidence-stopping
+        rule, at about a sixth of the full-panel cost; see <a href="#results" style="color:var(--hema)">Study results</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    Parisa Rostami &middot; Wichita State University &middot; Reinforcement Learning project, Fall 2026 &middot;
+    code and results: <a href="https://github.com/ParisaRostaami/One-More-Test">One-More-Test</a> &middot;
+    this demo was built with the help of AI
+  </footer>
+</div>
+
+<!-- DEMO DATA -->
+<script>
+"use strict";
+const D = window.DEMO;
+const K = D.tests.length, DIAG0 = K, DIAG1 = K + 1;
+const THRESH = 1 / (1 + D.rho);
+
+// ------------------------------------------------------------------ model math
+const tanh = Math.tanh;
+function matvec(W, x) { return W.map(row => row.reduce((s, w, j) => s + w * x[j], 0)); }
+function add(a, b) { return a.map((v, i) => v + b[i]); }
+
+// Observation exactly as in onemoretest/env.py: [standardised revealed values | ordered flags]
+function observation(p, ordered) {
+  const vals = new Array(D.mean.length).fill(0);
+  ordered.forEach((on, k) => {
+    if (!on) return;
+    D.tests[k].features.forEach(f => { vals[f.col] = (p.raw[f.col] - D.mean[f.col]) / D.std[f.col]; });
+  });
+  return vals.concat(ordered.map(o => (o ? 1 : 0)));
+}
+// The PPO actor's output: one score (logit) per action
+function agentLogits(p, ordered) {
+  const P = D.policy, x = observation(p, ordered);
+  const h1 = add(matvec(P.W1, x), P.b1).map(tanh);
+  const h2 = add(matvec(P.W2, h1), P.b2).map(tanh);
+  return add(matvec(P.Wout, h2), P.bout);
+}
+// The deterministic agent: illegal actions masked, argmax (same as the Python agent)
+function agentAction(p, ordered) {
+  const z = agentLogits(p, ordered);
+  let best = -1, bestZ = -Infinity;
+  z.forEach((v, a) => { const legal = a >= K || !ordered[a]; if (legal && v > bestZ) { bestZ = v; best = a; } });
+  return best;
+}
+// The policy's probabilities: softmax over the legal actions (what PPO samples from in training)
+function agentProbs(p, ordered) {
+  const z = agentLogits(p, ordered);
+  const legal = z.map((_, a) => a >= K || !ordered[a]);
+  const m = Math.max(...z.filter((_, a) => legal[a]));
+  const e = z.map((v, a) => (legal[a] ? Math.exp(v - m) : 0));
+  const s = e.reduce((a, b) => a + b, 0);
+  return e.map(v => v / s);
+}
+function evidence(p, ordered) {
+  const x = observation(p, ordered);
+  const s = D.masked_lr.intercept + D.masked_lr.coef.reduce((acc, c, j) => acc + c * x[j], 0);
+  return 1 / (1 + Math.exp(-s));
+}
+function agentEpisode(p) {
+  const ordered = new Array(K).fill(false), path = [];
+  for (let t = 0; t <= K; t++) {
+    const a = agentAction(p, ordered);
+    if (a >= K) return { path, pred: a - K };
+    ordered[a] = true; path.push(a);
+  }
+  return { path, pred: 0 };
+}
+// Step-by-step record of an episode: the move, its probability and the evidence after it
+function agentTrace(p) {
+  const ordered = new Array(K).fill(false), steps = [];
+  for (let t = 0; t <= K; t++) {
+    const pr = agentProbs(p, ordered), a = agentAction(p, ordered);
+    if (a >= K) { steps.push({ a, prob: pr[a], pm: evidence(p, ordered) }); break; }
+    ordered[a] = true;
+    steps.push({ a, prob: pr[a], pm: evidence(p, ordered) });
+  }
+  return steps;
+}
+
+// ------------------------------------------------------------------ state
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } },
+};
+const S = {
+  view: "play", idx: store.get("omt-idx", 0) % D.patients.length,
+  ordered: [], order: [], done: false, timer: null, peek: store.get("omt-peek", false),
+  score: store.get("omt-score", { n: 0, you: { correct: 0, cost: 0 }, agent: { correct: 0, cost: 0 } }),
+};
+const $ = id => document.getElementById(id);
+const fmt = (v, d = 2) => Number(v).toFixed(d);
+const pctf = (v, d = 0) => `${(100 * v).toFixed(d)}%`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const KEYS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"];
+
+function patient() { return D.patients[S.idx]; }
+function watching() { return S.view === "watch"; }
+function actName(a) { return a < K ? D.tests[a].name : a === DIAG0 ? "diagnose benign" : "diagnose malignant"; }
+
+function resetEpisode() {
+  clearInterval(S.timer); S.timer = null;
+  $("autoplay").textContent = "Play";
+  S.ordered = new Array(K).fill(false); S.order = []; S.done = false;
+  $("verdict").hidden = true;
+  store.set("omt-idx", S.idx);
+  render();
+}
+
+// ------------------------------------------------------------------ rendering: bench
+function rangeBar(col, value) {
+  const b = D.ranges.benign[col], m = D.ranges.malignant[col];
+  let lo = Math.min(b[0], m[0]), hi = Math.max(b[1], m[1]);
+  const pad = (hi - lo) * 0.15 || 1; lo -= pad; hi += pad;
+  const pos = v => Math.max(0, Math.min(100, (v - lo) / (hi - lo) * 100));
+  return `<div class="range" aria-hidden="true">
+    <div class="b" style="left:${pos(b[0])}%;width:${pos(b[1]) - pos(b[0])}%"></div>
+    <div class="m" style="left:${pos(m[0])}%;width:${pos(m[1]) - pos(m[0])}%"></div>
+    <div class="v" style="left:calc(${pos(value)}% - 1px)"></div></div>`;
+}
+
+function render() {
+  const p = patient(), play = !watching();
+  $("patient-label").textContent = `Patient ${S.idx + 1} of ${D.patients.length} (row ${p.id})`;
+  const who = play ? "by-user" : "by-agent";
+  const nextPick = (!play && !S.done) ? agentAction(p, S.ordered) : -1;
+  $("tray").innerHTML = D.tests.map((t, k) => {
+    const rank = S.order.indexOf(k);
+    if (S.ordered[k]) {
+      const rows = t.features.map((f, j) => `<div class="meas"><span class="stat">${["mean", "SE", "worst"][j]}</span>
+        ${rangeBar(f.col, p.raw[f.col])}<span class="num">${fmt(p.raw[f.col], p.raw[f.col] < 1 ? 3 : 1)}</span></div>`).join("");
+      return `<div class="tile revealed ${who}"><span class="badge">${rank + 1}</span>
+        <span class="name">${t.name}</span>${rows}</div>`;
+    }
+    const clickable = play && !S.done;
+    const hint = clickable ? "Order this test" : (k === nextPick ? "The agent's next pick" : "Not ordered");
+    return `<button type="button" class="tile ${clickable ? "order" : "locked"} ${k === nextPick ? "next-pick" : ""}" data-k="${k}"
+      ${clickable ? "" : "disabled"} aria-label="Order ${t.name}"><span class="name">${t.name}</span>
+      ${clickable ? `<span class="key">${KEYS[k]}</span>` : ""}
+      <span class="cost num">cost ${fmt(t.cost)}</span><span class="hint">${hint}</span></button>`;
+  }).join("");
+  $("tray").querySelectorAll("button.tile.order").forEach(el =>
+    el.addEventListener("click", () => orderTest(Number(el.dataset.k))));
+
+  const pm = evidence(p, S.ordered);
+  $("needle").style.left = `calc(${pm * 100}% - 2px)`;
+  $("pval").textContent = `P(malignant) = ${fmt(pm)}`;
+
+  const n = S.order.length, cost = S.order.reduce((s, k) => s + D.tests[k].cost, 0);
+  $("cost-who").textContent = play ? "Your tests" : "Agent's tests";
+  $("cost-val").textContent = `${n} / ${K} · ${fmt(cost)}`;
+  $("costfill").style.width = `${cost * 100}%`;
+  $("costbar").classList.toggle("agent", !play);
+
+  $("decide-label").textContent = play ? "Your diagnosis" : "The agent's turn";
+  $("play-controls").hidden = !play;
+  $("watch-controls").hidden = play;
+  $("dx-benign").disabled = $("dx-malignant").disabled = S.done;
+  $("step").disabled = $("autoplay").disabled = S.done;
+  $("keys").innerHTML = play
+    ? `Keys: <kbd>1</kbd>&ndash;<kbd>0</kbd> order a test · <kbd>B</kbd> / <kbd>M</kbd> diagnose · <kbd>&larr;</kbd> <kbd>&rarr;</kbd> patient`
+    : `Keys: <kbd>S</kbd> next step · <kbd>P</kbd> play · <kbd>&larr;</kbd> <kbd>&rarr;</kbd> patient`;
+  renderMind();
+  renderScore();
+}
+
+// The agent's reasoning at the current state (watch mode, or play mode with "peek")
+function renderMind() {
+  const p = patient(), play = !watching();
+  $("peek-wrap").hidden = !play;
+  $("peek").checked = S.peek;
+  if (play && !S.peek) {
+    $("mind-body").innerHTML = `<p class="mind-off">Switch on <strong>Peek at the agent</strong> to see what it would
+      do in your position: its probability for every test and for stopping. It may spoil the game.</p>`;
+    return;
+  }
+  const pr = agentProbs(p, S.ordered), best = agentAction(p, S.ordered);
+  const go = pr.slice(0, K).reduce((a, b) => a + b, 0), stop = 1 - go;
+  const pm = evidence(p, S.ordered);
+  const loss = Math.min(D.rho * pm, 1 - pm), lean = D.rho * pm > 1 - pm ? "malignant" : "benign";
+  const minCost = Math.min(...D.tests.map((t, k) => (S.ordered[k] ? Infinity : t.cost))) * D.lam;
+  const done = S.done;
+  const row = a => {
+    const isDone = a < K && S.ordered[a];
+    const cls = ["act", a === best && !done ? "top" : "", a === DIAG0 ? "dx-ben" : "", a === DIAG1 ? "dx-mal" : "", isDone ? "done" : ""].join(" ");
+    return `<div class="${cls}"><span class="nm">${a < K ? D.tests[a].name : a === DIAG0 ? "Benign" : "Malignant"}</span>
+      <span class="track"><span class="fill" style="display:block;width:${(pr[a] * 100).toFixed(1)}%"></span></span>
+      <span class="pc num">${isDone ? "done" : pctf(pr[a], pr[a] < 0.1 && pr[a] > 0 ? 1 : 0)}</span></div>`;
+  };
+  let head = done
+    ? `<p class="why">Episode over. The agent's full trace for this patient is below.</p>`
+    : `<p class="why">${play ? "If the agent were in your position" : "The agent's next move"}:
+        <strong>${best < K ? "order " + D.tests[best].name : best === DIAG0 ? "stop and diagnose benign" : "stop and diagnose malignant"}</strong>
+        (${pctf(pr[best])} of its probability).</p>`;
+  const split = `<div class="split" role="img" aria-label="Continue testing ${pctf(go)}, stop ${pctf(stop)}">
+      <span class="go" style="width:${Math.max(go * 100, 0)}%">${go > 0.12 ? "test " + pctf(go) : ""}</span>
+      <span class="stop" style="width:${Math.max(stop * 100, 0)}%">${stop > 0.12 ? "stop " + pctf(stop) : ""}</span></div>`;
+  const helper = `<p class="why">Helper model: P(malignant) = <strong>${fmt(pm)}</strong>. Stopping now would risk an
+      expected misdiagnosis loss of <strong>${fmt(loss)}</strong> (saying ${lean}); the cheapest next test costs
+      ${isFinite(minCost) ? fmt(minCost, 2) : "–"} (&lambda; &times; price). The agent was trained to weigh exactly this
+      trade, but from its own network, not from this number.</p>`;
+  const tests = [...Array(K).keys()].map(row).join("");
+  const dx = [DIAG0, DIAG1].map(row).join("");
+  const steps = agentTrace(p);
+  const shown = watching() ? steps.slice(0, S.done ? steps.length : S.order.length) : (S.done ? steps : []);
+  const trace = shown.length ? `<div class="group-label">${watching() ? (S.done ? "Trace" : "Trace so far") : "The agent's trace on this patient"}</div>
+      <ol class="trace">${shown.map(s => `<li><span>${s.a < K ? "ordered <strong>" + esc(D.tests[s.a].name) + "</strong>"
+        : "diagnosed <strong>" + (s.a === DIAG1 ? "malignant" : "benign") + "</strong>"} <span class="muted">(${pctf(s.prob)})</span></span>
+        <span class="pm">P(mal.) ${fmt(s.pm)}</span></li>`).join("")}</ol>` : "";
+  $("mind-body").innerHTML = `${head}${done ? "" : split}${done ? "" : `<div class="group-label">Order a test</div><div class="acts">${tests}</div>
+      <div class="group-label">Stop and diagnose</div><div class="acts">${dx}</div>${helper}`}${trace}`;
+}
+
+function renderScore() {
+  const s = S.score, n = s.n;
+  const pct = c => (n ? `${Math.round(100 * c / n)}%` : "–");
+  const avg = c => (n ? fmt(c / n) : "–");
+  $("score").innerHTML = `<span></span><span class="who-you">You</span><span class="who-agent">Agent</span>
+    <span class="muted">Patients</span><span class="num">${n}</span><span class="num">${n}</span>
+    <span class="muted">Correct</span><span class="num">${pct(s.you.correct)}</span><span class="num">${pct(s.agent.correct)}</span>
+    <span class="muted">Avg cost</span><span class="num">${avg(s.you.cost)}</span><span class="num">${avg(s.agent.cost)}</span>`;
+}
+
+function pathText(path) { return path.length ? path.map(k => D.tests[k].name).join(" → ") : "no tests"; }
+function dxText(d) { return d === 1 ? "malignant" : "benign"; }
+function pill(ok) { return `<span class="pill ${ok ? "ok" : "bad"}">${ok ? "correct" : "wrong"}</span>`; }
+
+function showVerdict(yourPred) {
+  const p = patient(), ag = agentEpisode(p);
+  const agCost = ag.path.reduce((s, k) => s + D.tests[k].cost, 0);
+  let html = `<div class="row"><span class="muted">Truth</span><span><strong>${dxText(p.y)}</strong>
+    <span class="muted">· full-panel model P(mal.) ${fmt(p.p_full)}</span></span></div>`;
+  if (yourPred !== null) {
+    const yourCost = S.order.reduce((s, k) => s + D.tests[k].cost, 0);
+    html += `<div class="row"><span class="who-you">You</span><span>${dxText(yourPred)} ${pill(yourPred === p.y)}
+      <span class="muted num">cost ${fmt(yourCost)}</span><br><span class="muted">${pathText(S.order)}</span></span></div>`;
+  }
+  html += `<div class="row"><span class="who-agent">Agent</span><span>${dxText(ag.pred)} ${pill(ag.pred === p.y)}
+    <span class="muted num">cost ${fmt(agCost)}</span><br><span class="muted">${pathText(ag.path)}</span></span></div>`;
+  html += `<button class="btn" type="button" id="verdict-next">Next patient</button>`;
+  $("verdict").innerHTML = html;
+  $("verdict").hidden = false;
+  $("verdict-next").addEventListener("click", () => movePatient(1));
+}
+
+// ------------------------------------------------------------------ actions
+function orderTest(k) {
+  if (S.done || S.ordered[k]) return;
+  S.ordered[k] = true; S.order.push(k); render();
+}
+function diagnose(pred) {
+  if (S.done || watching()) return;
+  S.done = true;
+  const p = patient(), ag = agentEpisode(p);
+  S.score.n += 1;
+  S.score.you.correct += pred === p.y ? 1 : 0;
+  S.score.you.cost += S.order.reduce((s, k) => s + D.tests[k].cost, 0);
+  S.score.agent.correct += ag.pred === p.y ? 1 : 0;
+  S.score.agent.cost += ag.path.reduce((s, k) => s + D.tests[k].cost, 0);
+  store.set("omt-score", S.score);
+  render(); showVerdict(pred);
+}
+function agentStep() {
+  if (S.done || !watching()) return;
+  const a = agentAction(patient(), S.ordered);
+  if (a >= K) {
+    S.done = true; clearInterval(S.timer); S.timer = null; $("autoplay").textContent = "Play";
+    render(); showVerdict(null); return;
+  }
+  orderTest(a);
+}
+function movePatient(d) { S.idx = (S.idx + d + D.patients.length) % D.patients.length; resetEpisode(); }
+function toggleAutoplay() {
+  if (S.timer) { clearInterval(S.timer); S.timer = null; $("autoplay").textContent = "Play"; return; }
+  if (S.done) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  $("autoplay").textContent = "Pause";
+  S.timer = setInterval(agentStep, reduce ? 300 : 1100);
+}
+
+// ------------------------------------------------------------------ views (hash routing)
+const VIEWS = ["play", "watch", "results"];
+function setView(v) {
+  if (!VIEWS.includes(v)) v = "play";
+  const changed = v !== S.view;
+  S.view = v;
+  document.querySelectorAll(".views a").forEach(a => {
+    if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  $("bench-view").hidden = v === "results";
+  $("results-view").hidden = v !== "results";
+  if (v === "results") { renderResults(); return; }
+  if (changed) resetEpisode(); else render();
+}
+window.addEventListener("hashchange", () => setView(location.hash.slice(1)));
+
+$("prev").addEventListener("click", () => movePatient(-1));
+$("next").addEventListener("click", () => movePatient(1));
+$("random").addEventListener("click", () => { S.idx = Math.floor(Math.random() * D.patients.length); resetEpisode(); });
+$("restart").addEventListener("click", resetEpisode);
+$("dx-benign").addEventListener("click", () => diagnose(0));
+$("dx-malignant").addEventListener("click", () => diagnose(1));
+$("step").addEventListener("click", agentStep);
+$("autoplay").addEventListener("click", toggleAutoplay);
+$("peek").addEventListener("change", e => { S.peek = e.target.checked; store.set("omt-peek", S.peek); renderMind(); });
+$("reset-score").addEventListener("click", () => {
+  S.score = { n: 0, you: { correct: 0, cost: 0 }, agent: { correct: 0, cost: 0 } };
+  store.set("omt-score", S.score); renderScore();
+});
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || S.view === "results") return;
+  if (e.target.closest && e.target.closest("input, textarea, select")) return;
+  const k = e.key.toLowerCase();
+  if (k === "arrowleft") movePatient(-1);
+  else if (k === "arrowright") movePatient(1);
+  else if (!watching() && KEYS.includes(k)) orderTest(KEYS.indexOf(k));
+  else if (!watching() && k === "b") diagnose(0);
+  else if (!watching() && k === "m") diagnose(1);
+  else if (watching() && k === "s") agentStep();
+  else if (watching() && k === "p") toggleAutoplay();
+  else return;
+  e.preventDefault();
+});
+
+// ------------------------------------------------------------------ results: small SVG chart kit
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs = {}, parent = null) {
+  const n = document.createElementNS(NS, tag);
+  Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v));
+  if (parent) parent.appendChild(n);
+  return n;
+}
+function linear(d0, d1, r0, r1) { return v => r0 + (v - d0) / (d1 - d0) * (r1 - r0); }
+function logScale(d0, d1, r0, r1) { const a = Math.log(d0), b = Math.log(d1); return v => r0 + (Math.log(v) - a) / (b - a) * (r1 - r0); }
+function niceTicks(lo, hi, n = 5) {
+  const step0 = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => s >= step0);
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+function chartFrame(host, W, H, M) {
+  host.innerHTML = "";
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" }, host);
+  const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; host.appendChild(tip);
+  return { svg, tip, x0: M.l, x1: W - M.r, y0: H - M.b, y1: M.t };
+}
+function showTip(host, tip, node, html) {
+  const box = host.getBoundingClientRect(), r = node.getBoundingClientRect();
+  tip.innerHTML = html; tip.hidden = false;
+  let x = r.left + r.width / 2 - box.left;
+  x = Math.max(110, Math.min(box.width - 110, x));
+  tip.style.left = `${x}px`; tip.style.top = `${r.top - box.top}px`;
+  host.querySelectorAll(".hot").forEach(n => n.classList.remove("hot"));
+  node.classList.add("hot");
+}
+function hideTip(host, tip) { tip.hidden = true; host.querySelectorAll(".hot").forEach(n => n.classList.remove("hot")); }
+function hover(host, tip, node, html) {
+  node.setAttribute("tabindex", "0");
+  node.classList.add("pt");
+  const on = () => showTip(host, tip, node, html);
+  node.addEventListener("pointerenter", on);
+  node.addEventListener("pointerdown", on);
+  node.addEventListener("focus", on);
+  node.addEventListener("pointerleave", () => hideTip(host, tip));
+  node.addEventListener("blur", () => hideTip(host, tip));
+}
+function width(host) { return Math.max(300, Math.round(host.clientWidth || 360)); }
+function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function seg(host, items, current, onPick) {
+  host.innerHTML = items.map(([v, label]) => `<button type="button" data-v="${v}" aria-pressed="${String(v) === String(current)}">${label}</button>`).join("");
+  host.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    host.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    onPick(b.dataset.v);
+  }));
+}
+const ci = (a, d = 3) => `${a[0].toFixed(d)} <span class="muted">(${a[1].toFixed(d)}–${a[2].toFixed(d)})</span>`;
+const sgn = (v, d = 3) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(d)}`;
+const sci = (a, d = 3) => `${sgn(a[0], d)} (${sgn(a[1], d)}, ${sgn(a[2], d)})`;
+const pv = p => (p < 0.001 ? "p < 0.001" : `p = ${p.toFixed(p < 0.01 ? 3 : 2)}`);
+
+// ------------------------------------------------------------------ results: content
+const RS = { rho: 1, metric: "sensitivity", diff: "d_expected_cost", q2src: "PPO",
+             show: { PPO: true, B3V: true, B4V: false, SW3: true, SW2: false, SW5: false } };
+const M = { PPO: "PPO", B3V: "B3 (tau chosen on validation)", B4V: "B4 (depth chosen on validation)", B1: "B1 full panel (LR)" };
+let resultsBuilt = false;
+
+function op(method, rho, lam) { return D.results.ops.find(o => o.method === method && o.rho === rho && (lam === undefined || o.lam === lam)); }
+
+function renderResults() {
+  const R = D.results;
+  if (!R) { $("res-intro").textContent = "Results are not available in this build (run the patient analysis first)."; return; }
+  if (!resultsBuilt) {
+    resultsBuilt = true;
+    $("res-intro").innerHTML = `Breast cancer, ${R.n_patients} patients, each held out once in each of ${R.n_seeds}
+      cross-validation seeds. Every knob (confidence-stopping threshold, tree depth, PPO checkpoint) was chosen inside
+      the training folds. Each patient's outcome is averaged over the seeds and intervals are 95% patient-bootstrap
+      intervals. Hover or tap any point for its numbers.`;
+    seg($("rho-seg"), [[1, "Miss = 1× false alarm"], [5, "Miss = 5×"]], RS.rho, v => { RS.rho = Number(v); drawFrontier(); drawForest(); });
+    seg($("metric-seg"), [["sensitivity", "Sensitivity"], ["specificity", "Specificity"]], RS.metric, v => { RS.metric = v; drawFrontier(); });
+    seg($("diff-seg"), [["d_expected_cost", "Expected cost"], ["d_cost", "Test cost"], ["d_sensitivity", "Sensitivity"], ["d_specificity", "Specificity"]],
+        RS.diff, v => { RS.diff = v; drawForest(); });
+    seg($("q2-seg"), [["PPO", "PPO"], ["Exact optimum", "Exact optimum"]], RS.q2src, v => { RS.q2src = v; drawQ2(); });
+    renderKpis(); renderFailed();
+  }
+  drawFrontier(); drawForest(); drawQ2(); drawRef();
+}
+
+function renderKpis() {
+  const p = op(M.PPO, 1, 0.1), f = op(M.B1, 1, 0.1);
+  const pair = D.results.pairs.find(x => x.rho === 1 && x.lam === 0.1 && x.b === M.B3V);
+  const full = D.results.pairs.find(x => x.rho === 1 && x.lam === 0.1 && x.b === M.B1);
+  const q = D.results.q2.find(x => x.source === "PPO" && x.rho === 5);
+  const tie = pair.d_expected_cost[1] < 0 && pair.d_expected_cost[2] > 0;
+  $("kpis").innerHTML = [
+    ["agent", "Test cost", `${Math.round(p.mean_cost[0] * 100)}%`, "of the full panel (PPO, λ = 0.1)", "", ""],
+    ["agent", "Sensitivity", p.sensitivity[0].toFixed(3), `full panel ${f.sensitivity[0].toFixed(3)}`,
+      full.d_sensitivity[2] < 0 ? "down" : "neutral", `${sgn(100 * full.d_sensitivity[0], 1)} pts vs full panel, ${pv(full.p_sensitivity)}`],
+    ["", "PPO vs confidence stopping", sgn(pair.d_expected_cost[0]), "difference in expected cost per patient",
+      tie ? "neutral" : "down", tie ? `no significant difference (${pv(pair.p)})` : pv(pair.p)],
+    ["", "Extra tests at 5× miss penalty", `+${q.q[0][0].toFixed(2)}`, `most ambiguous fifth (clearest fifth +${q.q[4][0].toFixed(2)})`, "up", "targeted at hard cases"],
+  ].map(([cls, l, big, sub, st, stText]) => `<div class="kpi ${cls}"><span class="label">${l}</span><span class="big">${big}</span>
+     <span class="sub">${sub}</span>${st ? `<span class="state ${st}">${stText}</span>` : ""}</div>`).join("");
+}
+
+function drawFrontier() {
+  const R = D.results, host = $("frontier"), metric = RS.metric, rho = RS.rho;
+  const W = width(host), H = Math.round(Math.min(340, Math.max(250, W * 0.45))), F = chartFrame(host, W, H, { l: 50, r: 14, t: 12, b: 40 });
+  const xs = logScale(0.08, 1.15, F.x0, F.x1);
+  const ops = R.ops.filter(o => o.rho === rho && o.lam < 3);
+  const visible = ops.filter(o => (o.method === M.PPO && RS.show.PPO) || (o.method === M.B3V && RS.show.B3V) ||
+                                  (o.method === M.B4V && RS.show.B4V) || o.method === M.B1);
+  const vals = visible.flatMap(o => [o[metric][0], o[metric][1]]).filter(v => v > 0.3);
+  const ylo = Math.max(0.5, Math.floor((Math.min(...vals) - 0.01) * 50) / 50), yhi = 1.0;
+  const ys = linear(ylo, yhi, F.y0, F.y1);
+  niceTicks(ylo, yhi, 5).forEach(v => {
+    el("line", { x1: F.x0, x2: F.x1, y1: ys(v), y2: ys(v), class: "gridline" }, F.svg);
+    el("text", { x: F.x0 - 8, y: ys(v) + 4, "text-anchor": "end" }, F.svg).textContent = v.toFixed(2);
+  });
+  [0.1, 0.2, 0.3, 0.5, 1].forEach(v => {
+    el("line", { x1: xs(v), x2: xs(v), y1: F.y0, y2: F.y1, class: "gridline" }, F.svg);
+    el("text", { x: xs(v), y: F.y0 + 16, "text-anchor": "middle" }, F.svg).textContent = String(v);
+  });
+  el("line", { x1: F.x0, x2: F.x1, y1: F.y0, y2: F.y0, class: "axis" }, F.svg);
+  el("text", { x: (F.x0 + F.x1) / 2, y: H - 4, "text-anchor": "middle" }, F.svg).textContent = "mean test cost per patient (full panel = 1, log scale)";
+  el("text", { x: 12, y: (F.y0 + F.y1) / 2, transform: `rotate(-90 12 ${(F.y0 + F.y1) / 2})`, "text-anchor": "middle" }, F.svg).textContent = metric;
+
+  // descriptive sweeps
+  const sweeps = [["SW3", "B3 confidence stopping", "--b3", "5 4"], ["SW2", "B2 static panel", "--muted", "2 3"], ["SW5", "B5 random order", "--eosin", "1 3"]];
+  sweeps.forEach(([key, m, color, dash]) => {
+    if (!RS.show[key]) return;
+    const pts = R.sweeps.filter(s => s.method === m && s.rho === rho && s.mean_cost >= 0.08 && s[metric] >= ylo).sort((a, b) => a.mean_cost - b.mean_cost);
+    if (pts.length < 2) return;
+    el("path", { d: pts.map((s, i) => `${i ? "L" : "M"}${xs(s.mean_cost).toFixed(1)},${ys(s[metric]).toFixed(1)}`).join(""),
+                 fill: "none", stroke: css(color), "stroke-width": 1.4, "stroke-dasharray": dash, opacity: 0.75 }, F.svg);
+  });
+  // validation-tuned operating points with intervals
+  const series = [["B4V", M.B4V, "--b4", "diamond"], ["B3V", M.B3V, "--b3", "square"], ["PPO", M.PPO, "--hema", "circle"]];
+  series.forEach(([key, m, color, shape]) => {
+    if (!RS.show[key]) return;
+    const c = css(color);
+    const pts = ops.filter(o => o.method === m).sort((a, b) => a.mean_cost[0] - b.mean_cost[0]).filter(o => o[metric][0] >= ylo);
+    if (key === "PPO") el("path", { d: pts.map((o, i) => `${i ? "L" : "M"}${xs(o.mean_cost[0]).toFixed(1)},${ys(o[metric][0]).toFixed(1)}`).join(""),
+                                     fill: "none", stroke: c, "stroke-width": 2.2 }, F.svg);
+    pts.forEach(o => {
+      const x = xs(o.mean_cost[0]), y = ys(o[metric][0]);
+      el("line", { x1: x, x2: x, y1: ys(Math.max(o[metric][1], ylo)), y2: ys(Math.min(o[metric][2], 1)), stroke: c, "stroke-width": 1.2 }, F.svg);
+      el("line", { x1: xs(o.mean_cost[1]), x2: xs(o.mean_cost[2]), y1: y, y2: y, stroke: c, "stroke-width": 1.2 }, F.svg);
+      let node;
+      if (shape === "circle") node = el("circle", { cx: x, cy: y, r: 5.5, fill: c }, F.svg);
+      else if (shape === "square") node = el("rect", { x: x - 5, y: y - 5, width: 10, height: 10, fill: css("--surface"), stroke: c, "stroke-width": 2 }, F.svg);
+      else node = el("path", { d: `M${x},${y - 6.5}L${x + 6.5},${y}L${x},${y + 6.5}L${x - 6.5},${y}Z`, fill: css("--surface"), stroke: c, "stroke-width": 2 }, F.svg);
+      const name = key === "PPO" ? "PPO" : key === "B3V" ? "Confidence stopping (B3)" : "Decision tree (B4)";
+      hover(host, F.tip, node, `<strong>${name}</strong>, λ = ${o.lam}<br>tests ${o.tests.toFixed(2)} · test cost ${o.mean_cost[0].toFixed(3)}<br>
+        sensitivity ${ci(o.sensitivity)}<br>specificity ${ci(o.specificity)}<br>expected cost ${(-o.expected_return[0]).toFixed(3)}`);
+    });
+  });
+  // full panel
+  const f = op(M.B1, rho, 0.1);
+  if (f) {
+    const x = xs(1), y = ys(f[metric][0]), c = css("--full");
+    el("line", { x1: x, x2: x, y1: ys(Math.max(f[metric][1], ylo)), y2: ys(Math.min(f[metric][2], 1)), stroke: c, "stroke-width": 1.2 }, F.svg);
+    const star = el("path", { d: starPath(x, y, 8, 3.6), fill: c }, F.svg);
+    hover(host, F.tip, star, `<strong>Full panel</strong> (logistic regression)<br>all 10 tests · cost 1.000<br>
+      sensitivity ${ci(f.sensitivity)}<br>specificity ${ci(f.specificity)}`);
+  }
+  // legend (toggles)
+  const L = [["PPO", "PPO (one agent per λ)", "--hema", "dot"], ["B3V", "B3, threshold chosen on validation", "--b3", "dot"],
+             ["B4V", "B4, depth chosen on validation", "--b4", "dot"], ["SW3", "B3 threshold sweep (descriptive)", "--b3", ""],
+             ["SW2", "B2 static panel sweep", "--muted", ""], ["SW5", "B5 random order sweep", "--eosin", ""]];
+  $("frontier-legend").innerHTML = L.map(([k, l, c, d]) => `<button type="button" data-k="${k}" aria-pressed="${RS.show[k]}">
+      <i class="${d}" style="background:var(${c})"></i>${l}</button>`).join("") +
+      `<span><i style="background:var(--full);width:9px;height:9px;border-radius:2px;display:inline-block"></i> full panel</span>`;
+  $("frontier-legend").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { RS.show[b.dataset.k] = !RS.show[b.dataset.k]; drawFrontier(); }));
+  const p = op(M.PPO, rho, 0.1), b = op(M.B3V, rho, 0.1);
+  if (!p || !b || !f) return;
+  $("frontier-take").innerHTML = `At λ = 0.1 PPO costs <strong>${p.mean_cost[0].toFixed(2)}</strong> of the full panel with
+    ${metric} <strong>${p[metric][0].toFixed(3)}</strong>; confidence stopping costs ${b.mean_cost[0].toFixed(2)} with
+    ${b[metric][0].toFixed(3)}; the full panel reaches ${f[metric][0].toFixed(3)}. Adaptive testing saves most of the cost
+    but does not quite reach the full panel's sensitivity.`;
+}
+function starPath(cx, cy, R1, R2) {
+  let d = "";
+  for (let i = 0; i < 10; i++) {
+    const r = i % 2 ? R2 : R1, a = Math.PI / 5 * i - Math.PI / 2;
+    d += `${i ? "L" : "M"}${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`;
+  }
+  return d + "Z";
+}
+
+function drawForest() {
+  const R = D.results, host = $("forest"), key = RS.diff, rho = RS.rho;
+  const rows = R.pairs.filter(x => x.b === M.B3V && x.rho === rho).sort((a, b) => a.lam - b.lam);
+  const pct = key === "d_sensitivity" || key === "d_specificity";
+  const v = a => (pct ? a.map(t => 100 * t) : a);
+  const all = rows.flatMap(r => v(r[key]));
+  const lo = Math.min(0, ...all), hi = Math.max(0, ...all), pad = (hi - lo) * 0.12;
+  const W = width(host), H = 46 + rows.length * 34, F = chartFrame(host, W, H, { l: 70, r: 14, t: 10, b: 34 });
+  const xs = linear(lo - pad, hi + pad, F.x0, F.x1);
+  niceTicks(lo - pad, hi + pad, 4).forEach(t => {
+    el("line", { x1: xs(t), x2: xs(t), y1: F.y1, y2: F.y0, class: "gridline" }, F.svg);
+    el("text", { x: xs(t), y: F.y0 + 15, "text-anchor": "middle" }, F.svg).textContent = (pct ? t.toFixed(0) : t.toFixed(2)).replace("-", "−");
+  });
+  el("line", { x1: xs(0), x2: xs(0), y1: F.y1, y2: F.y0, class: "zero" }, F.svg);
+  const unit = { d_expected_cost: "expected cost per patient", d_cost: "test cost per patient", d_sensitivity: "sensitivity, points", d_specificity: "specificity, points" }[key];
+  el("text", { x: (F.x0 + F.x1) / 2, y: H - 2, "text-anchor": "middle" }, F.svg).textContent = `PPO − B3 (${unit})`;
+  const c = css("--hema");
+  rows.forEach((r, i) => {
+    const y = F.y1 + 14 + i * 34, a = v(r[key]);
+    el("text", { x: F.x0 - 10, y: y + 4, "text-anchor": "end" }, F.svg).textContent = `λ = ${r.lam}`;
+    el("line", { x1: xs(a[1]), x2: xs(a[2]), y1: y, y2: y, stroke: c, "stroke-width": 2 }, F.svg);
+    const dot = el("circle", { cx: xs(a[0]), cy: y, r: 5.5, fill: c }, F.svg);
+    hover(host, F.tip, dot, `<strong>λ = ${r.lam}</strong>, miss = ${rho}×<br>expected cost ${sci(r.d_expected_cost)}, ${pv(r.p)}<br>
+      test cost ${sci(r.d_cost)}<br>sensitivity ${sci(r.d_sensitivity.map(t => 100 * t), 1)} pts<br>specificity ${sci(r.d_specificity.map(t => 100 * t), 1)} pts`);
+  });
+  const worse = rows.filter(r => r.d_expected_cost[1] > 0).length, better = rows.filter(r => r.d_expected_cost[2] < 0).length;
+  const cheaper = rows.filter(r => r.d_cost[2] < 0).length;
+  $("forest-take").innerHTML = `Paired on the same patients. Left of zero favours PPO for costs, right of zero for
+    sensitivity and specificity. At miss = ${rho}×, PPO is cheaper in <strong>${cheaper} of ${rows.length}</strong> λ values,
+    and its expected cost is significantly better in ${better} and worse in ${worse}.`;
+}
+
+function drawQ2() {
+  const R = D.results, host = $("q2"), src = RS.q2src;
+  const rows = R.q2.filter(x => x.source === src).sort((a, b) => a.rho - b.rho);
+  const W = width(host), H = 250, F = chartFrame(host, W, H, { l: 40, r: 10, t: 12, b: 46 });
+  const hi = Math.max(...rows.flatMap(r => r.q.map(q => q[2]))) * 1.08;
+  const ys = linear(0, hi, F.y0, F.y1);
+  niceTicks(0, hi, 4).forEach(t => {
+    el("line", { x1: F.x0, x2: F.x1, y1: ys(t), y2: ys(t), class: "gridline" }, F.svg);
+    el("text", { x: F.x0 - 6, y: ys(t) + 4, "text-anchor": "end" }, F.svg).textContent = t.toFixed(1);
+  });
+  el("line", { x1: F.x0, x2: F.x1, y1: F.y0, y2: F.y0, class: "axis" }, F.svg);
+  const band = (F.x1 - F.x0) / 5, bw = band * 0.34;
+  const labels = ["most\nambiguous", "2nd", "3rd", "4th", "clearest"];
+  const colors = { 5: css("--hema-2"), 20: css("--hema") };
+  labels.forEach((l, k) => {
+    l.split("\n").forEach((part, j) => {
+      el("text", { x: F.x0 + band * (k + 0.5), y: F.y0 + 15 + 12 * j, "text-anchor": "middle" }, F.svg).textContent = part;
+    });
+  });
+  rows.forEach((r, j) => {
+    r.q.forEach((q, k) => {
+      const x = F.x0 + band * k + band / 2 + (j - 0.5) * (bw + 3) - bw / 2;
+      const bar = el("rect", { x, y: ys(Math.max(q[0], 0)), width: bw, height: Math.abs(ys(0) - ys(q[0])), fill: colors[r.rho], rx: 2 }, F.svg);
+      el("line", { x1: x + bw / 2, x2: x + bw / 2, y1: ys(Math.max(q[1], 0)), y2: ys(q[2]), stroke: css("--ink"), "stroke-width": 1 }, F.svg);
+      hover(host, F.tip, bar, `<strong>${src}, miss = ${r.rho}×</strong><br>${labels[k].replace("\n", " ")} fifth of patients<br>
+        extra tests per patient ${ci(q, 2)}`);
+    });
+  });
+  $("q2-legend").innerHTML = rows.map(r => `<span><i class="dot" style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${colors[r.rho]}"></i>
+      miss = ${r.rho}× vs 1×</span>`).join("");
+  const r5 = rows.find(r => r.rho === 5);
+  const ctl = R.control.filter(c => c.source === (src === "PPO" ? "PPO" : "Exact optimum"));
+  $("q2-take").innerHTML = `Pricing a missed cancer at 5× sends <strong>+${r5.q[0][0].toFixed(2)}</strong> extra tests to the
+    most ambiguous fifth and +${r5.q[4][0].toFixed(2)} to the clearest (difference ${sci(r5.gap, 2)}). Against a control
+    that keeps the 1× test paths and only moves the threshold, the extra evidence changes expected cost by
+    ${ctl.map(c => `${sci(c.d_expected_cost)} at ${c.rho}× (${pv(c.p)})`).join(" and ")}: no measurable benefit${src === "PPO" ? "" : ", and a loss at 20×"}.`;
+}
+
+function drawRef() {
+  const R = D.results, host = $("ref");
+  const W = width(host), H = 58 + R.ref.length * 44, F = chartFrame(host, W, H, { l: 118, r: 14, t: 10, b: 36 });
+  const all = R.ref.flatMap(r => r.train.concat(r.held_out));
+  const xs = linear(0, Math.max(...all) * 1.08, F.x0, F.x1);
+  niceTicks(0, Math.max(...all) * 1.08, 4).forEach(t => {
+    el("line", { x1: xs(t), x2: xs(t), y1: F.y1, y2: F.y0, class: "gridline" }, F.svg);
+    el("text", { x: xs(t), y: F.y0 + 15, "text-anchor": "middle" }, F.svg).textContent = t.toFixed(2);
+  });
+  el("text", { x: (F.x0 + F.x1) / 2, y: H - 2, "text-anchor": "middle" }, F.svg).textContent = "expected cost per patient (lower is better)";
+  const mean = a => a.reduce((s, v) => s + v, 0) / a.length;
+  R.ref.forEach((r, i) => {
+    const y = F.y1 + 16 + i * 44, c = r.method === "Maskable PPO" ? css("--hema") : r.method.startsWith("Exact") ? css("--full") : css("--muted");
+    el("text", { x: F.x0 - 10, y: y + 4, "text-anchor": "end" }, F.svg).textContent = r.method;
+    r.train.forEach((t, j) => el("line", { x1: xs(t), x2: xs(r.held_out[j]), y1: y + (j - 2) * 2.4, y2: y + (j - 2) * 2.4, stroke: c, "stroke-width": 0.8, opacity: 0.45 }, F.svg));
+    const mt = mean(r.train), mh = mean(r.held_out);
+    el("line", { x1: xs(mt), x2: xs(mh), y1: y, y2: y, stroke: c, "stroke-width": 2.4 }, F.svg);
+    const a = el("circle", { cx: xs(mt), cy: y, r: 5.5, fill: css("--surface"), stroke: c, "stroke-width": 2 }, F.svg);
+    const b = el("circle", { cx: xs(mh), cy: y, r: 5.5, fill: c }, F.svg);
+    const html = `<strong>${r.method}</strong><br>training patients ${mt.toFixed(3)} · held-out ${mh.toFixed(3)}<br>
+      held-out by split: ${r.held_out.map(v => v.toFixed(3)).join(", ")}`;
+    hover(host, F.tip, a, html); hover(host, F.tip, b, html);
+  });
+  $("ref-legend").innerHTML = `<span><i class="dot" style="display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid var(--muted)"></i> on the 400 training patients</span>
+    <span><i class="dot" style="display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted)"></i> on the 169 held-out patients</span>`;
+  const ex = R.ref[0], pp = R.ref.find(r => r.method === "Maskable PPO");
+  $("ref-take").innerHTML = `On a reduced 5-test problem solved exactly, the optimal policy costs ${mean(ex.train).toFixed(3)}
+    on the patients it was computed from and <strong>${mean(ex.held_out).toFixed(3)}</strong> on new ones. PPO is further from
+    that optimum on the training patients but cheaper on new patients in all five splits
+    (${sci(R.ref_ppo_vs_exact.d_expected_cost)} per patient, ${pv(R.ref_ppo_vs_exact.p)}).`;
+}
+
+function renderFailed() {
+  const f = D.results.failed;
+  $("failed").innerHTML = `<p class="takeaway"><strong>${f.n}</strong> patients are misdiagnosed by PPO (λ = 0.1, miss = 1×)
+    in at least two of three seeds: <strong>${f.fn}</strong> missed cancers and ${f.fp} false alarms. The missed cancers
+    stop early, after ${f.fn_tests.toFixed(1)} tests on average, so most are errors of stopping rather than of test choice.
+    Only ${f.fn_also_full} of them are also missed by the full panel, but ${f.fn_also_b3} are also missed by confidence
+    stopping: the two adaptive methods fail on largely the same patients.</p>
+    <p class="note">Try it: in <a href="#watch" style="color:var(--hema)">Watch the agent think</a>, step through patients
+    and look at how confident it is when it stops.</p>`;
+}
+
+// Headline numbers for this agent's fold and the cross-validated study
+(function facts() {
+  const h = D.headline;
+  if (!h) return;
+  const pct = v => `${Math.round(v * 100)}%`;
+  $("facts").innerHTML = [
+    ["Sensitivity", pct(h.ppo.sensitivity), `full panel ${pct(h.full_panel.sensitivity)}`],
+    ["Specificity", pct(h.ppo.specificity), `full panel ${pct(h.full_panel.specificity)}`],
+    ["Tests per patient", fmt(h.ppo.mean_tests, 1), "of 10 available"],
+  ].map(([l, v, s]) => `<div class="fact"><div class="label">${l}</div><div class="big">${v}</div>
+     <div class="note">${s}</div></div>`).join("") +
+    `<p class="note" style="grid-column:1/-1">Held-out patients, ${h.runs} cross-validation runs (5 folds × 3 seeds).</p>`;
+})();
+
+// Redraw charts when the theme or the width changes (charts are drawn at their real pixel width)
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (S.view === "results") renderResults(); });
+new MutationObserver(() => { if (S.view === "results") renderResults(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+let lastW = 0, resizeTimer = null;
+new ResizeObserver(entries => {
+  const w = Math.round(entries[0].contentRect.width);
+  if (S.view !== "results" || Math.abs(w - lastW) < 8) return;
+  lastW = w; clearTimeout(resizeTimer); resizeTimer = setTimeout(renderResults, 120);
+}).observe($("results-view"));
+
+S.view = "";
+setView(location.hash.slice(1) || "play");
+</script>
+</body>
+</html>
